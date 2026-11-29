@@ -2084,5 +2084,9 @@ document.addEventListener('copy',e=>e.preventDefault());
 document.body.style.userSelect='none';
 document.body.style.webkitUserSelect='none';
 </script>
+<script>
+(function(){function openHash(){var id=(location.hash||'').slice(1);if(!/^pe-/.test(id))return;var el=document.getElementById(id);if(!el)return;var p=el.parentElement;while(p){if(p.classList&&(p.classList.contains('subcat')||p.classList.contains('cat'))&&!p.classList.contains('open'))p.classList.add('open');p=p.parentElement;}if(!el.classList.contains('popen'))togglePost(id);setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'start'});},150);}
+window.addEventListener('load',openHash);window.addEventListener('hashchange',openHash);})();
+</script>
 </body>
 </html>
