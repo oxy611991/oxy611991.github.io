@@ -691,7 +691,7 @@ const L=()=>S.lang==='en';
 const U=k=>UI[L()?'en':'vi'][k];
 const LOG_URL='https://script.google.com/macros/s/AKfycbzZwJZ4WQpErOQMnB2Qsm0UrVa5NHB38bo354EFPLXEidwTyMtNDu_anoN4duOWUlDMQA/exec';
 function logEv(ev,extra,big){try{if(!LOG_URL)return;if(!S.sid){S.sid=Math.random().toString(36).slice(2,10)+Date.now().toString(36).slice(-4);save()}
- const body=JSON.stringify(Object.assign({sid:S.sid,ev,name:S.name||'',email:S.email||'',lang:L()?'en':'vi',done:LEARN.filter(modDone).length,ua:/Mobi|Android|iPhone/i.test(navigator.userAgent)?'mobile':'desktop',ref:document.referrer.slice(0,120)},extra||{}));
+ const body=JSON.stringify(Object.assign({sid:S.sid,ev,course:'claude-a-z',name:S.name||'',email:S.email||'',lang:L()?'en':'vi',done:LEARN.filter(modDone).length,ua:/Mobi|Android|iPhone/i.test(navigator.userAgent)?'mobile':'desktop',ref:document.referrer.slice(0,120)},extra||{}));
  if(!big&&navigator.sendBeacon&&navigator.sendBeacon(LOG_URL,new Blob([body],{type:'text/plain'})))return;
  fetch(LOG_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body}).catch(()=>{})}catch(e){}}
 const MC=m=>L()?({nb:'NOTEBOOK',ex:'FINAL'}[m.id]||m.code):m.code;
