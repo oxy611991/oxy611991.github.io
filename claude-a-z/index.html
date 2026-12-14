@@ -688,7 +688,7 @@ const G=[
 ];
 const L=()=>S.lang==='en';
 const U=k=>UI[L()?'en':'vi'][k];
-const LOG_URL='';
+const LOG_URL='https://script.google.com/macros/s/AKfycbzZwJZ4WQpErOQMnB2Qsm0UrVa5NHB38bo354EFPLXEidwTyMtNDu_anoN4duOWUlDMQA/exec';
 function logEv(ev,extra){try{if(!LOG_URL)return;if(!S.sid){S.sid=Math.random().toString(36).slice(2,10)+Date.now().toString(36).slice(-4);save()}
  const body=JSON.stringify(Object.assign({sid:S.sid,ev,name:S.name||'',lang:L()?'en':'vi',done:LEARN.filter(modDone).length,ua:/Mobi|Android|iPhone/i.test(navigator.userAgent)?'mobile':'desktop',ref:document.referrer.slice(0,120)},extra||{}));
  if(navigator.sendBeacon&&navigator.sendBeacon(LOG_URL,new Blob([body],{type:'text/plain'})))return;
