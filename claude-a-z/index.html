@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude từ A đến Z · Khoá học thực hành miễn phí | Oxy Your Breath</title>
+<meta name="description" content="Khoá học thực hành miễn phí giúp người mới dùng Claude: 7 module ngắn, ô luyện viết prompt được chấm điểm ngay, 37 prompt mẫu, mẹo tiết kiệm token, bài thi và chứng nhận. Từ Oxy Your Breath.">
+<meta name="author" content="Oxy Your Breath">
+<meta name="theme-color" content="#101418">
+<link rel="canonical" href="https://oxy611991.github.io/claude-a-z/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oxy Your Breath">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Claude từ A đến Z: khoá học thực hành miễn phí">
+<meta property="og:description" content="Khoá học thực hành miễn phí giúp người mới dùng Claude: 7 module ngắn, ô luyện viết prompt được chấm điểm ngay, 37 prompt mẫu, mẹo tiết kiệm token, bài thi và chứng nhận. Từ Oxy Your Breath.">
+<meta property="og:url" content="https://oxy611991.github.io/claude-a-z/">
+<meta property="og:image" content="https://oxy611991.github.io/claude-a-z/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Claude từ A đến Z · Oxy Your Breath">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Claude từ A đến Z: khoá học thực hành miễn phí">
+<meta name="twitter:description" content="Khoá học thực hành miễn phí giúp người mới dùng Claude: 7 module ngắn, ô luyện viết prompt được chấm điểm ngay, 37 prompt mẫu, mẹo tiết kiệm token, bài thi và chứng nhận. Từ Oxy Your Breath.">
+<meta name="twitter:image" content="https://oxy611991.github.io/claude-a-z/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--soft:light-dark(#4a5560,#a9b3bd);
+--slate:light-dark(#eef1f4,#1a2027);--line:light-dark(#d5dbe1,#2c343d);--yel:#ffd84a;--yink:#101418;
+--card:light-dark(#ffffff,#161c22);--code:light-dark(#f4f6f8,#0c1014);
+--ok:light-dark(#d6f2dc,#1b3d25);--bad:light-dark(#ffd9cf,#4a2219);
+--c1:light-dark(#ffe58a,#5a4a10);--c2:light-dark(#cfe6ff,#173450);--c3:light-dark(#d6f2dc,#1b3d25);--c4:light-dark(#ffd9cf,#4a2219);--c5:light-dark(#e6dcff,#2e2450);--c6:light-dark(#e2e6ea,#2a3138)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1{font-size:clamp(34px,5.4vw,52px);line-height:1.05;margin:0 0 16px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:0 0 12px;font-weight:800;letter-spacing:-.015em}
+h3{font-size:19px;line-height:1.3;margin:22px 0 8px;font-weight:700}
+h4{font-size:16.5px;margin:0 0 6px;font-weight:700}
+p{margin:0 0 12px;max-width:70ch}
+a{color:inherit;text-underline-offset:3px}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+button{font:inherit;color:inherit}
+.btn{font-size:15.5px;font-weight:700;min-height:44px;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.yel{background:var(--yel);color:var(--yink);border-color:var(--yel)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,.mod:focus-visible,.opt:focus-visible,.track:focus-visible,.copy:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+input[type=text],input[type=search],textarea{font:inherit;font-size:16px;width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+textarea{min-height:170px;line-height:1.55;resize:vertical}
+.soft{color:var(--soft)}.small{font-size:14.5px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--slate);margin:0 6px 6px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}}
+.note{border-left:4px solid var(--yel);padding:10px 14px;background:var(--slate);border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch;font-size:15.5px}
+ul.tight{margin:8px 0 12px;padding-left:20px;max-width:78ch}ul.tight li{margin-bottom:6px}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0;max-width:78ch}
+ol.steps li{counter-increment:s;position:relative;padding:4px 0 12px 46px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:800;display:grid;place-items:center;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--soft)}
+.tbl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 6px;margin:10px 0}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 6px;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;font-weight:700;color:var(--soft)}.stack td:empty{display:none}}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:10px 0 16px}
+@media(max-width:700px){.ba{grid-template-columns:minmax(0,1fr)}}
+.ba div{border-radius:12px;padding:14px;font-size:15px}.ba .b{background:var(--c4)}.ba .g{background:var(--c3)}
+#land{padding:clamp(28px,5vw,72px) max(5vw,16px)}
+.lwrap{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+@media(max-width:900px){.lwrap{grid-template-columns:minmax(0,1fr)}}
+.kick{font-size:15px;font-weight:700;color:var(--soft);margin-bottom:10px}
+.lead{font-size:18px;color:var(--soft);max-width:58ch}
+.facts{display:flex;flex-wrap:wrap;gap:12px 26px;margin:20px 0 24px;padding:0;list-style:none}
+.facts li{font-size:14.5px;color:var(--soft)}.facts b{display:block;font-size:21px;color:var(--ink)}
+.start{background:var(--yel);color:var(--yink);border-radius:18px;padding:20px;max-width:520px}
+.start label{font-weight:700;display:block;margin-bottom:8px}
+.start input{background:#fff;color:#101418;border-color:#101418}
+.start .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.start .btn.pri{background:#101418;color:#fff;border-color:#101418}
+.start .small{color:#3b3416}
+.mlist{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.mlist li{display:grid;grid-template-columns:3.8em minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;background:var(--slate)}
+.mlist .c{font-weight:800;font-size:13.5px;color:var(--soft)}
+.mlist .t{font-weight:700}.mlist .d{font-size:14px;color:var(--soft)}
+.mlist li.fin{background:var(--ink);color:var(--bg)}.mlist li.fin .c,.mlist li.fin .d{color:var(--bg);opacity:.8}
+#course{display:none;min-height:100%}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px max(3vw,16px)}
+.top b{font-size:16px}
+.pbar{height:10px;background:var(--slate);border-radius:999px;overflow:hidden;width:min(260px,36vw)}
+.pbar i{display:block;height:100%;width:0;background:var(--yel)}
+.shell{display:grid;grid-template-columns:300px minmax(0,1fr);max-width:1340px;margin:0 auto}
+@media(max-width:900px){.shell{grid-template-columns:minmax(0,1fr)}}
+aside{border-right:1px solid var(--line);padding:16px;position:sticky;top:61px;align-self:start;max-height:calc(100vh - 61px);overflow:auto}
+@media(max-width:900px){aside{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line)}}
+.mod{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:10px;width:100%;text-align:left;padding:10px;border-radius:12px;border:0;background:transparent;cursor:pointer;margin-bottom:4px;min-height:44px}
+.mod:hover,.mod.cur{background:var(--slate)}
+.mod .n{width:2.3em;height:2.3em;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:12.5px;border:2px solid var(--line)}
+.mod.done .n{background:var(--yel);border-color:var(--yel);color:var(--yink)}
+.mod .t{font-weight:700;font-size:15px;line-height:1.3}.mod .d{font-size:13px;color:var(--soft)}
+@media(max-width:900px){.mods{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}.mod{flex:none;width:auto;max-width:240px;grid-template-columns:2.4em auto;padding:8px 12px}.mod .d{display:none}}
+main{padding:clamp(20px,3vw,40px) max(3vw,16px) 80px}
+.lesson{max-width:820px}
+.dots{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 18px}
+.dots i{width:28px;height:6px;border-radius:999px;background:var(--line)}.dots i.on{background:var(--ink)}.dots i.past{background:var(--yel)}
+.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+.prac{background:var(--slate);border-radius:16px;padding:18px;margin:18px 0}
+.prac h4{font-size:17px}
+.prac .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.score{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+@media(max-width:560px){.score{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.score div{border-radius:10px;padding:10px;font-size:14.5px;line-height:1.35}
+.score .y{background:var(--ok)}.score .n{background:var(--bad)}
+.score b{display:block;font-size:14px}
+.verdict{font-weight:800;font-size:18px;margin:14px 0 4px}
+.out{white-space:pre-wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0;font-size:15px;max-height:420px;overflow:auto}
+.hint{font-size:14.5px;color:var(--soft);margin-top:8px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+.q p{font-weight:700;margin-bottom:10px}
+.opts{display:grid;gap:8px}
+.opt{font-size:15.5px;text-align:left;min-height:44px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);cursor:pointer}
+.opt.ok{background:var(--ok);border-color:transparent}.opt.no{background:var(--bad);border-color:transparent}
+.why{font-size:15px;color:var(--soft);margin:10px 0 0}
+.check{list-style:none;padding:0;margin:10px 0;max-width:78ch}
+.check li{margin-bottom:8px}
+.check label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;padding:10px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
+.check input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:#101418}
+.check input:checked+span{color:var(--soft);text-decoration:line-through}
+.tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+@media(max-width:600px){.tracks{grid-template-columns:minmax(0,1fr)}}
+.track{text-align:left;border:2px solid var(--line);background:var(--card);border-radius:14px;padding:16px;cursor:pointer;min-height:44px}
+.track[aria-pressed=true]{border-color:#101418;background:var(--yel);color:var(--yink)}
+.track b{display:block;font-size:17px;margin-bottom:4px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.filters button{font-size:14.5px;font-weight:700;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.plist{display:grid;gap:14px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.pc .hd{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.pc pre{background:var(--code);border-radius:10px;padding:12px;margin:10px 0 0;font:14px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word}
+.copy{flex:none;font-size:14px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:10px;border:0;background:var(--yel);color:var(--yink);cursor:pointer}
+.cert{border:10px solid var(--yel);border-radius:20px;padding:clamp(22px,5vw,48px);text-align:center;background:#fff;color:#101418;max-width:760px;margin:18px 0}
+.cert .k{font-weight:700;color:#4a5560;margin-bottom:6px}
+.cert .nm{font-size:clamp(30px,5vw,48px);font-weight:800;line-height:1.1;margin:14px 0}
+.cert .ln{height:2px;background:#101418;width:60%;margin:18px auto}
+/* thương hiệu và chống sao chép cơ bản */
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;user-select:text}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:-.01em;text-decoration:none}
+.brand .lg{width:34px;height:34px;border-radius:50%;background:var(--yel);color:var(--yink);display:grid;place-items:center;font-size:14px;font-weight:800}
+.brand small{display:block;font-size:12px;font-weight:600;color:var(--soft);letter-spacing:0}
+.lbar{max-width:1240px;margin:0 auto 28px}
+.wm{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden;opacity:.05;color:var(--ink)}
+.wm div{position:absolute;left:-20%;right:-20%;top:-20%;bottom:-20%;transform:rotate(-24deg);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:110px 40px;align-content:start;font-weight:800;font-size:22px;white-space:nowrap}
+footer.cp{text-align:center;font-size:13.5px;color:var(--soft);padding:22px 16px 30px;border-top:1px solid var(--line)}
+.cert .brand{color:#101418;justify-content:center;margin-bottom:12px}
+@media print{body{display:none}}
+</style>
+</head>
+<body>
+
+<section id="land">
+ <div class="lbar"><span class="brand"><span class="lg">OY</span><span>Oxy Your Breath<small>Học Claude cùng Oxy</small></span></span></div>
+ <div class="lwrap">
+  <div>
+   <div class="kick">Khoá học miễn phí cho người mới bắt đầu</div>
+   <h1>Dùng Claude từ A đến Z, học bằng cách làm thật</h1>
+   <p class="lead">Bảy module ngắn đưa bạn từ “Claude là gì” đến lúc giao được việc thật và biết cách đỡ tốn lượt dùng. Mỗi module có ô thực hành viết prompt được chấm ngay trên trang, câu hỏi nhanh, và cuối khoá có bài thi 10 câu kèm chứng nhận.</p>
+   <ul class="facts">
+    <li><b>~2 giờ</b>tổng thời lượng</li>
+    <li><b>7 module</b>kèm bài thực hành</li>
+    <li><b>Sổ tay riêng</b>37 prompt mẫu</li>
+    <li><b>Chứng nhận</b>khi đạt từ 8/10</li>
+   </ul>
+   <form class="start" id="startForm" novalidate>
+    <label for="nm">Bạn muốn được gọi là gì?</label>
+    <input type="text" id="nm" maxlength="40" placeholder="Tên của bạn, sẽ in lên chứng nhận" autocomplete="name">
+    <div class="row">
+     <button class="btn pri" type="submit" id="go">Bắt đầu khoá học</button>
+     <span class="small" id="startMsg">Không cần email. Tiến độ lưu trên trình duyệt của bạn.</span>
+    </div>
+   </form>
+  </div>
+  <div>
+   <h3 style="margin-top:0">Bạn sẽ học được gì</h3>
+   <ul class="mlist" id="landList"></ul>
+  </div>
+ </div>
+</section>
+
+<section id="course">
+ <div class="top">
+  <span class="brand"><span class="lg">OY</span><span>Claude từ A đến Z<small>Oxy Your Breath</small></span></span>
+  <div style="display:flex;gap:10px;align-items:center"><span class="small soft" id="ptxt"></span><div class="pbar"><i id="pfill"></i></div></div>
+ </div>
+ <div class="shell">
+  <aside><div class="mods" id="mods"></div><p class="small soft" style="margin-top:14px" id="hello"></p><button class="btn" type="button" id="home" style="width:100%">Về trang đầu</button></aside>
+  <main><div class="lesson" id="lesson"></div></main>
+ </div>
+</section>
+
+<footer class="cp">© 2026 Oxy Your Breath. Không sao chép khi chưa được phép.</footer>
+<div class="wm" aria-hidden="true"><div id="wmg"></div></div>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let ls=null;try{ls=window.localStorage;ls.setItem('_t','1');ls.removeItem('_t')}catch(e){ls=null}
+const KEY='claude-az-course';
+let S={name:'',cur:'m1',step:{},done:{},q:{},exam:{},track:'',drafts:{},checks:{}};
+try{const v=ls&&ls.getItem(KEY);if(v)S=Object.assign(S,JSON.parse(v))}catch(e){}
+const save=()=>{try{ls&&ls.setItem(KEY,JSON.stringify(S))}catch(e){}};
+let ai=null;
+
+const PARTS=[
+ ['Vai trò','Claude đóng vai ai',/(bạn là|đóng vai|với vai trò|act as|you are|như một)/i],
+ ['Bối cảnh','Tình huống, người đọc, mục đích',/(tôi là|tôi đang|công ty|khách|người đọc|người xem|gửi cho|dành cho|cho người|mục đích|để |vì |bối cảnh|<tai_lieu>|<email>|<ghi_chu>)/i],
+ ['Nhiệm vụ','Một động từ rõ',/(viết|tóm tắt|soạn|lập|so sánh|liệt kê|phân tích|tạo|kiểm tra|rà soát|dịch|giải thích|đề xuất|chấm|sắp xếp|đối chiếu|tính|đổi tên|gom)/i],
+ ['Định dạng','Bảng, gạch đầu dòng, độ dài',/(bảng|gạch đầu dòng|tối đa|dưới \d|\d+\s*(từ|câu|ý|dòng|chữ|ký tự)|đoạn|cột|định dạng|dạng |đánh số|file)/i],
+ ['Giới hạn','Điều cần tránh, giọng văn',/(không |tránh|chỉ dựa|chỉ dùng|chỉ ghi|giọng|lịch sự|thân thiện|trang trọng|ngắn gọn|hạn chót|ghi rõ|hỏi tôi)/i],
+ ['Ví dụ','Mẫu đầu ra bạn thích',/(ví dụ|mẫu|như sau|tham khảo|<vi_du>|giống như|theo kiểu)/i]
+];
+function grade(t){
+ const words=(t.trim().match(/\S+/g)||[]).length;
+ const res=PARTS.map(p=>[p[0],p[1],p[2].test(t)]);
+ return {res,n:res.filter(r=>r[2]).length,words,open:(t.match(/\[[^\]]*\]/g)||[]).length};
+}
+function verdict(g){
+ if(g.words<12)return 'Prompt còn quá ngắn. Thêm bối cảnh và định dạng để Claude khỏi phải đoán.';
+ if(g.n>=5)return 'Rất tốt. Prompt đủ ý, Claude thường làm đúng ngay lần đầu.';
+ if(g.n>=3)return 'Khá. Bổ sung phần còn thiếu để đỡ phải hỏi lại.';
+ return 'Còn thiếu nhiều. Mỗi phần thiếu thường là một lượt hỏi lại, tốn thêm token.';
+}
+
+const prac=(id,title,intro,start)=>({id,title,intro,start});
+const M=[
+{id:'m1',code:'M01',t:'Làm quen với Claude',mins:10,steps:[
+ {t:'Claude là ai, làm được gì',h:`<p>Claude là trợ lý AI của Anthropic. Bạn nhắn tin bằng tiếng Việt như với một đồng nghiệp, và Claude có thể:</p>
+ <ul class="tight"><li><b>Viết và sửa:</b> email, thông báo, báo cáo, bài đăng mạng xã hội.</li><li><b>Đọc và tóm tắt:</b> hợp đồng, biên bản, tài liệu dài, file PDF, Excel bạn đính kèm.</li><li><b>Phân tích:</b> so sánh báo giá, đối chiếu số liệu, giải thích biến động.</li><li><b>Tạo sản phẩm:</b> file Word, Excel có công thức, slide, trang web nhỏ.</li><li><b>Làm việc nhiều bước thay bạn</b> với Cowork: sắp xếp thư mục, làm báo cáo từ nhiều file, thao tác trên trang web.</li></ul>
+ <div class="note">Hãy coi Claude là một đồng nghiệp rất giỏi nhưng mới vào làm ngày đầu. Claude không biết công ty bạn, người đọc là ai hay bạn muốn kết quả dài hay ngắn, trừ khi bạn nói ra.</div>`},
+ {t:'Một tài khoản, nhiều nơi làm việc',h:`<p>Cùng một tài khoản, Claude có nhiều “bề mặt”. Bạn sẽ dùng chủ yếu ba cái đầu, những cái sau học dần ở M06.</p><div class="grid2" id="surf"></div>`},
+ {t:'Kiểm tra nhanh',quiz:[
+  ['Bạn cần Claude theo dõi một mảng việc lâu dài với bộ tài liệu cố định. Nên dùng gì?',['Một cuộc trò chuyện thường, dán lại tài liệu mỗi lần','Một Project','Ứng dụng điện thoại'],1,'Project giữ tài liệu nền và hướng dẫn riêng cho một mảng việc, dùng lại được nhiều lần.'],
+  ['Cowork khác chat thường ở điểm nào?',['Tự lập kế hoạch và làm nhiều bước, làm việc với file thật','Chỉ trả lời ngắn hơn','Không cần tài khoản'],0,'Cowork mang cách làm việc nhiều bước của Claude Code sang các việc văn phòng.']]}
+]},
+{id:'m2',code:'M02',t:'Cài đặt một lần cho đúng',mins:15,steps:[
+ {t:'Tạo tài khoản và chọn gói',h:`<ol class="steps"><li>Vào <a href="https://claude.ai">claude.ai</a>, đăng nhập bằng email hoặc tài khoản Google.</li><li>Cài ứng dụng điện thoại để hỏi nhanh, và ứng dụng máy tính nếu muốn dùng Cowork với file trên máy.</li><li>Bắt đầu với gói Free một tuần. Khi hay chạm giới hạn hoặc cần Cowork, Research, Claude Code thì nâng lên Pro.</li></ol>
+ <div class="tbl scroll"><table class="stack"><thead><tr><th>Gói</th><th>Giá (USD)</th><th>Phù hợp</th></tr></thead><tbody>
+ <tr><td><b>Free</b></td><td>0</td><td>Làm quen, dùng nhẹ. Có Sonnet, Haiku, tối đa 5 Project.</td></tr>
+ <tr><td><b>Pro</b></td><td>20/tháng, hoặc 17/tháng nếu trả năm</td><td>Đa số người đi làm. Thêm Opus, Cowork, Research, Claude Code.</td></tr>
+ <tr><td><b>Max</b></td><td>100/tháng</td><td>Dùng nhiều, gấp 5 lần Pro.</td></tr>
+ <tr><td><b>Ultra</b></td><td>200/tháng</td><td>Dùng rất nhiều, gấp 10 lần Pro mỗi tuần.</td></tr></tbody></table></div>
+ <p class="small soft">Giá theo claude.com/pricing ngày 14/12/2026. Bảng đầy đủ có trong Sổ tay.</p>`},
+ {t:'Dạy Claude về bạn: Instructions for Claude',h:`<p>Bấm tên tài khoản ở góc dưới bên trái, chọn <b>Settings</b>, rồi <b>Your Claude</b>, ô <b>Instructions</b>. Những gì bạn viết ở đây áp dụng cho mọi cuộc trò chuyện, nên bạn không phải nhắc lại mỗi lần. Đây là cách tiết kiệm token đầu tiên.</p>`,
+  prac:prac('p-ins','Thực hành: viết phần hướng dẫn của bạn','Sửa mẫu cho đúng với bạn, thay hết phần trong ngoặc vuông, rồi bấm Chấm.',`Tôi là [nghề nghiệp], làm tại [loại công ty] ở Việt Nam.
+- Luôn trả lời bằng tiếng Việt, gọi tôi là "[cách xưng hô]".
+- Trả lời thẳng vào ý chính trước, tối đa 200 từ trừ khi tôi yêu cầu dài hơn.
+- Dùng bảng khi so sánh từ 3 mục trở lên.
+- Khi nói về luật, thuế, số liệu: ghi nguồn hoặc ghi "cần kiểm tra lại".
+- Nếu yêu cầu chưa rõ, hỏi tôi tối đa 2 câu trước khi làm.`)},
+ {t:'Bật đủ tính năng và theo dõi mức dùng',checks:['Bật Code execution trong cài đặt tính năng. Skills, tạo file Word, Excel, PowerPoint và tự tóm tắt cuộc trò chuyện dài đều cần nó.','Mở Settings > Usage (gói trả phí) để xem thanh tiến độ phiên 5 giờ và giới hạn tuần.','Dán phần hướng dẫn vừa viết vào ô Instructions.']}
+]},
+{id:'m3',code:'M03',t:'Prompt đầu tiên của bạn',mins:25,steps:[
+ {t:'Công thức 6 phần',h:`<p>Một prompt tốt nói đủ sáu điều ngay trong tin đầu tiên. Thiếu điều nào, Claude phải đoán hoặc hỏi lại, và mỗi lượt hỏi lại tốn thêm token.</p><div class="grid3" id="six"></div>`},
+ {t:'Trước và sau',h:`<div class="ba"><div class="b"><b>Mơ hồ, thường phải hỏi lại 3–4 lần</b><br>Viết giúp tôi email nhắc khách thanh toán.</div><div class="g"><b>Đủ ý, thường xong trong 1 lần</b><br>Viết email nhắc khách hàng doanh nghiệp thanh toán hoá đơn số 0125 trị giá 18.500.000 đ, quá hạn 10 ngày. Khách lâu năm nên cần lịch sự nhưng rõ hạn mới là 20/12. Dưới 120 từ, có tiêu đề, ký tên Phòng Kế toán.</div></div>
+ <h3>Sáu nguyên tắc từ hướng dẫn của Anthropic</h3><ul class="tight"><li><b>Rõ ràng, trực tiếp.</b> Muốn nhiều hơn mức tối thiểu thì nói ra.</li><li><b>Nói lý do.</b> “Bài sẽ được đọc thành tiếng nên tránh ký hiệu” hiệu quả hơn một lệnh cấm trống.</li><li><b>Cho ví dụ.</b> Vài ví dụ đúng ý là cách chắc nhất để Claude theo đúng giọng.</li><li><b>Tách phần bằng thẻ,</b> như &lt;tai_lieu&gt;…&lt;/tai_lieu&gt;, để Claude không lẫn tài liệu với lệnh.</li><li><b>Tài liệu dài đặt trước, câu hỏi để cuối.</b></li><li><b>Nói điều cần làm thay vì điều cấm:</b> “viết thành đoạn văn liền mạch” tốt hơn “đừng dùng gạch đầu dòng”.</li></ul>`},
+ {t:'Thực hành: sửa một prompt mơ hồ',h:`<p>Prompt gốc: <b>“Tóm tắt cuộc họp hôm qua.”</b> Hãy viết lại cho đủ 6 phần. Cứ thêm chi tiết cho hợp lý, mục tiêu là luyện cấu trúc.</p>`,
+  prac:prac('p-fix','Viết lại prompt','Bấm Chấm để xem prompt đã đủ những phần nào. Cố đạt 5/6 trở lên.','Tóm tắt cuộc họp hôm qua.')},
+ {t:'Ba câu giúp đỡ sửa đi sửa lại',h:`<ul class="tight"><li><b>“Nếu thiếu thông tin, hỏi tôi tối đa 3 câu trước khi làm.”</b> Hỏi trước rẻ hơn làm sai rồi làm lại.</li><li><b>“Đưa dàn ý trước, chờ tôi duyệt rồi mới viết đầy đủ.”</b> Sửa dàn ý 5 dòng rẻ hơn sửa bài 1.000 chữ.</li><li><b>“Chỉ trả về phần đã sửa.”</b> Claude không phải chép lại cả văn bản dài.</li></ul>`,
+ quiz:[['Câu nào là cách viết tốt hơn?',['Đừng dùng gạch đầu dòng','Viết thành các đoạn văn liền mạch','KHÔNG ĐƯỢC liệt kê'],1,'Nói điều cần làm thay vì điều cấm.'],['Với tài liệu dài, câu hỏi nên đặt ở đâu?',['Trước tài liệu','Sau tài liệu, ở cuối','Ở giữa'],1,'Anthropic khuyên đặt tài liệu dài lên trên, yêu cầu ở cuối.']]}
+]},
+{id:'m4',code:'M04',t:'Thắng lợi thực tế (chọn một)',mins:30,steps:[
+ {t:'Chọn một hướng',h:`<p>Chọn việc gần với công việc của bạn nhất. Bạn có thể quay lại làm hướng khác bất cứ lúc nào.</p><div class="tracks" id="tracks"></div>`},
+ {t:'Bài tập của bạn',dyn:'track'},
+ {t:'Nâng cấp kết quả',h:`<p>Khi Claude đã trả lời, đừng viết lại cả prompt. Hãy góp ý đúng chỗ cần sửa trong một tin nhắn:</p>
+ <ul class="tight"><li>“Giữ nguyên bố cục, rút phần 2 còn 3 ý, giọng trang trọng hơn.”</li><li>“Bảng thiếu cột hạn chót, thêm vào và chỉ trả về bảng.”</li><li>“Ý 3 chưa đúng vì [lý do]. Sửa ý 3, không đổi phần khác.”</li></ul>
+ <p>Nếu bạn gõ sai yêu cầu, hãy bấm biểu tượng sửa trên tin của chính bạn thay vì gửi thêm tin đính chính. Claude trả lời lại từ đó và không phải đọc thêm một lượt sai.</p>`,
+ checks:['Tôi đã chạy prompt của mình trên Claude','Tôi đã góp ý sửa một lần theo kiểu “chỉ sửa phần cần sửa”','Tôi đã lưu prompt này lại để dùng lần sau']}
+]},
+{id:'m5',code:'M05',t:'Tiết kiệm token và giới hạn dùng',mins:20,steps:[
+ {t:'Vì sao lượt dùng hết nhanh',h:`<p><b>Token</b> là những mẩu chữ Claude đọc và viết. Mỗi lần bạn gửi tin mới, Claude đọc lại toàn bộ cuộc trò chuyện trước đó. Vì vậy cuộc trò chuyện càng dài, càng nhiều file dán vào, thì mỗi tin sau càng tốn hơn tin trước.</p>
+ <ul class="tight"><li><b>Giới hạn phiên:</b> tính từ tin nhắn đầu tiên, đặt lại sau 5 giờ.</li><li><b>Giới hạn tuần:</b> áp dụng cho mọi model, đặt lại theo giờ cố định của tài khoản.</li><li><b>Dùng chung:</b> claude.ai, ứng dụng máy tính và Claude Code trừ vào cùng một hạn mức.</li><li><b>Yếu tố làm tốn,</b> theo Anthropic: độ dài và độ phức tạp của cuộc trò chuyện, tính năng bật, model chọn và mức suy nghĩ.</li></ul>`},
+ {t:'Tám thói quen quan trọng nhất',h:`<ol class="steps"><li><b>Gom việc giống nhau vào một tin</b> thay vì gửi nhiều tin lẻ.</li><li><b>Đọc lại prompt trước khi gửi,</b> một tin đủ ý tránh 2–3 tin bổ sung.</li><li><b>Để tài liệu dùng nhiều lần trong Project.</b> Tài liệu ở đó được lưu đệm, dùng lại tính ít hơn nội dung mới.</li><li><b>Mở cuộc trò chuyện mới khi đổi chủ đề</b> hoặc khi cuộc cũ đã quá dài.</li><li><b>Tắt connector và tìm web</b> khi việc không cần.</li><li><b>Tắt suy nghĩ mở rộng hoặc chọn effort thấp</b> cho việc thường ngày.</li><li><b>Yêu cầu độ dài đầu ra:</b> “tối đa 5 gạch đầu dòng, không lời mở đầu”.</li><li><b>Biến hướng dẫn lặp lại thành skill</b> để khỏi dán lại mỗi lần.</li></ol><p class="small soft">Đủ 15 thói quen và nguồn có trong Sổ tay.</p>`},
+ {t:'Thực hành: gom ba câu hỏi thành một',h:`<p>Bạn định hỏi Claude ba câu riêng: “Tóm tắt báo cáo này”, “Rút ra 3 rủi ro”, “Viết email gửi sếp về rủi ro đó”. Hãy viết một prompt duy nhất làm cả ba, có giới hạn độ dài cho từng phần.</p>`,
+  prac:prac('p-batch','Một prompt cho ba việc','Gợi ý: đánh số 1, 2, 3, đặt tài liệu trong thẻ, ghi số từ tối đa cho từng phần.',`<tai_lieu>
+[dán báo cáo]
+</tai_lieu>
+`)},
+ {t:'Thực hành: bàn giao sang cuộc trò chuyện mới',h:`<p>Khi cuộc trò chuyện đã dài, đừng kéo tiếp. Dán prompt dưới đây vào cuối cuộc cũ, rồi mang bản tóm tắt sang cuộc mới.</p><div class="out">Tóm tắt cuộc trò chuyện này thành một bản bàn giao dưới 200 từ để tôi dán sang cuộc trò chuyện mới. Gồm: mục tiêu cuối cùng; những gì đã quyết định (kèm số liệu, tên, ngày cụ thể); phiên bản mới nhất của sản phẩm đang làm; việc còn dở và bước tiếp theo. Không giải thích, không lời dẫn.</div><button class="btn yel" type="button" data-copy="handoff">Sao chép prompt</button>`,
+ quiz:[['Vì sao tin thứ 30 thường tốn hơn tin thứ 1?',['Vì Claude chậm dần','Vì mỗi tin mới Claude đọc lại cả cuộc trò chuyện trước đó','Vì phí tăng theo giờ'],1,'Toàn bộ ngữ cảnh được xử lý lại mỗi lượt.'],['Phiên dùng đặt lại sau bao lâu?',['5 giờ kể từ tin nhắn đầu tiên','Nửa đêm','24 giờ'],0,'Ngoài giới hạn phiên 5 giờ còn có giới hạn tuần.']]}
+]},
+{id:'m6',code:'M06',t:'Công cụ mạnh: Projects, Skills, Connectors, Cowork',mins:20,steps:[
+ {t:'Projects: một mảng việc, một không gian',h:`<ol class="steps"><li>Ở thanh bên, chọn Projects, tạo Project mới, đặt tên theo mảng việc, ví dụ “Kế toán tháng” hay “Ôn IELTS”.</li><li>Tải lên tài liệu nền dùng nhiều lần: mẫu báo cáo, quy định, danh mục tài khoản.</li><li>Viết hướng dẫn Project ngắn, dưới 150 từ: Project dùng cho việc gì, file nào để làm gì, định dạng mặc định.</li></ol><div class="note">Gói Free được tối đa 5 Project. Gói trả phí tự bật chế độ truy xuất khi tài liệu lớn, mở rộng sức chứa đến khoảng 10 lần.</div>`},
+ {t:'Connectors và Skills',h:`<div class="grid2"><div class="card"><h4>Connectors</h4><p>Nối Claude với Gmail, Google Drive, Calendar, Notion, Slack… để Claude tự tìm và đọc dữ liệu, bạn khỏi tải về rồi dán vào.</p><ol class="steps"><li>Bấm <b>Plugins</b> ở thanh bên (trước đây là Customize).</li><li>Chọn ứng dụng, bấm Connect và đăng nhập.</li><li>Trong cuộc trò chuyện, bấm “+”, chỉ bật connector cần cho việc đó.</li></ol><p class="small">Chọn quyền “Always ask” cho thao tác gửi, xoá, sửa.</p></div>
+ <div class="card"><h4>Skills</h4><p>Gói hướng dẫn cho một loại việc lặp lại. Claude chỉ nạp skill khi việc cần đến, nên đỡ tốn hơn dán lại hướng dẫn dài mỗi lần.</p><ol class="steps"><li>Bật Code execution.</li><li>Vào Plugins, mục Skills, bật skill có sẵn (Word, Excel, PowerPoint, PDF).</li><li>Tạo skill riêng bằng cách trò chuyện, xem prompt “Tạo skill từ quy trình của tôi” trong Sổ tay.</li></ol></div></div>`},
+ {t:'Cowork: giao việc nhiều bước',h:`<p>Trong ô nhắn tin, chọn <b>Cowork</b>, mô tả kết quả bạn muốn, xem kế hoạch Claude đưa ra rồi để Claude làm. Bạn có thể chỉnh hướng giữa chừng. Việc chạy trên đám mây nên gập máy vẫn tiếp tục. Gõ <b>/schedule</b> để đặt việc chạy định kỳ.</p>
+ <p>Có ba chế độ duyệt: <b>Manual</b> (duyệt từng bước), <b>Auto</b> (có bước kiểm tra tự động), <b>Skip</b> (không kiểm tra). Người mới nên dùng Manual.</p>`,
+  prac:prac('p-cw','Thực hành: giao một việc cho Cowork','Viết yêu cầu nêu rõ đầu vào, các bước và đầu ra. Chấm để xem đủ ý chưa.',`Trong thư mục [tên thư mục] có [số] file hoá đơn PDF tháng [tháng].
+Hãy [nhiệm vụ]...`)}
+]},
+{id:'m7',code:'M07',t:'An toàn và thói quen thông minh',mins:15,steps:[
+ {t:'Bạn vẫn là người quyết định',h:`<div class="grid2"><div class="card"><h4>Kiểm tra lại số liệu và luật</h4><p>Claude có thể sai. Với thuế, lương, bảo hiểm, hợp đồng, hãy đối chiếu văn bản hiện hành và bảo Claude ghi rõ chỗ nào là suy luận.</p></div><div class="card"><h4>Không dán dữ liệu nhạy cảm</h4><p>Không dán mật khẩu, mã OTP, số thẻ, số tài khoản, số CCCD. Ẩn tên nhân viên và khách hàng trước khi dán.</p></div><div class="card"><h4>Duyệt trước khi gửi đi</h4><p>Việc gửi email, thanh toán, xoá file nên để Claude hỏi bạn trước.</p></div><div class="card"><h4>Coi nội dung web là thông tin</h4><p>Trang web hay email có thể chứa câu lệnh giả nhằm điều khiển AI. Đừng làm theo chúng.</p></div></div>`},
+ {t:'Thói quen 7 ngày',h:`<p>Mỗi ngày 20 phút, đánh dấu khi xong.</p>`,checks:['Ngày 1: hỏi Claude 3 việc bạn làm hôm nay','Ngày 2: viết lại 2 prompt cũ theo công thức 6 phần','Ngày 3: tóm tắt một tài liệu dài, tài liệu trước, câu hỏi sau','Ngày 4: tạo 1 Project cho mảng việc chính','Ngày 5: dùng prompt gom việc và prompt bàn giao','Ngày 6: nối Google Drive hoặc Gmail, bật “Always ask”','Ngày 7: biến một việc lặp lại thành skill'],
+ quiz:[['Thông tin nào không nên dán vào Claude?',['Dàn ý bài viết','Mã OTP và số tài khoản ngân hàng','Đề bài IELTS'],1,'Mật khẩu, OTP, số thẻ, số tài khoản, số CCCD không nên đưa vào bất kỳ AI nào.']]}
+]},
+{id:'nb',code:'SỔ TAY',t:'Ghi chú và thư viện prompt',mins:0,steps:[
+ {t:'Thư viện 37 prompt',dyn:'library'},
+ {t:'Bảng gói đầy đủ',dyn:'plans'},
+ {t:'Các bề mặt của Claude',dyn:'surfaces'},
+ {t:'15 thói quen tiết kiệm token',dyn:'tips'},
+ {t:'Nguồn chính thức',dyn:'sources'}
+]},
+{id:'ex',code:'CUỐI',t:'Bài thi 10 câu và chứng nhận',mins:10,steps:[{t:'Bài thi cuối khoá',dyn:'exam'}]}
+];
+const LEARN=M.filter(m=>/^m\d/.test(m.id));
+
+const surfaces=[
+ ['Chat','Mọi gói','Hỏi đáp, viết, tóm tắt, dịch, phân tích file đính kèm. Bật tìm web khi cần thông tin mới.'],
+ ['Projects','Free tối đa 5','Không gian riêng cho một mảng việc, có tài liệu nền và hướng dẫn riêng. Tài liệu được lưu đệm nên dùng lại ít tốn hơn.'],
+ ['Artifacts','Mọi gói','Claude tạo trang web nhỏ, biểu đồ, công cụ tính toán hiển thị cạnh cuộc trò chuyện, chia sẻ được bằng link.'],
+ ['Research','Pro trở lên','Claude tự tìm nhiều nguồn trên web và trong ứng dụng đã nối, rồi tổng hợp có trích nguồn.'],
+ ['Cowork','Máy tính: mọi gói trả phí. Web, điện thoại: Pro, Max, Ultra, Team','Bạn mô tả kết quả, Claude tự lập kế hoạch và làm nhiều bước với file, Excel, slide, trang web. Gõ /schedule để chạy định kỳ.'],
+ ['Claude Code','Pro trở lên','Làm việc với mã nguồn trong cửa sổ dòng lệnh hoặc trình soạn mã. Dùng chung hạn mức với claude.ai.'],
+ ['Claude in Chrome','Gói trả phí','Tiện ích trình duyệt cho Claude đọc và thao tác trên Chrome của bạn.'],
+ ['Claude Duet','Pro, Max, Ultra, Team ở các nước được hỗ trợ','Ứng dụng nhắn tin với Claude như trợ lý riêng: bản tin buổi sáng, danh sách việc, routine định kỳ. Hỏi bạn trước khi gửi email hay thanh toán.'],
+ ['Ứng dụng điện thoại','Mọi gói','Hỏi nhanh, gửi ảnh chụp tài liệu, nói bằng giọng. Lịch sử đồng bộ với web.']
+];
+const six=[['c1','Vai trò','“Bạn là kế toán trưởng 10 năm kinh nghiệm…”'],['c2','Bối cảnh','“Báo cáo gửi giám đốc không chuyên tài chính…”'],['c3','Nhiệm vụ','“So sánh 3 báo giá và đề xuất 1…”'],['c4','Định dạng','“Bảng 4 cột, tối đa 150 từ phần nhận xét…”'],['c5','Giới hạn','“Chỉ dựa trên tài liệu, ghi rõ chỗ suy luận…”'],['c6','Ví dụ','“Trình bày giống ví dụ này: …”']];
+const TRACKS={
+ vp:['Văn phòng','Biên bản họp từ ghi chú lộn xộn',`<ghi_chu>
+[dán ghi chú cuộc họp]
+</ghi_chu>
+Bạn là thư ký cuộc họp. Soạn biên bản gồm: thông tin cuộc họp, các quyết định, bảng việc cần làm (việc / người phụ trách / hạn chót), vấn đề còn mở.
+Chỉ ghi những gì có trong ghi chú. Chỗ nào thiếu người phụ trách hoặc hạn chót, ghi "chưa rõ". Tối đa 250 từ, trình bày theo mẫu biên bản: [dán một biên bản cũ làm ví dụ].`],
+ kt:['Kế toán và nhân sự','Giải thích biến động chi phí cho giám đốc',`Bạn là kế toán quản trị. Đây là chi phí theo khoản mục của [tháng này] so với [tháng trước]:
+[dán bảng]
+Chọn 3 khoản biến động lớn nhất theo số tiền. Với mỗi khoản: mức biến động, nguyên nhân có thể (ghi rõ là giả thuyết), câu hỏi cần xác minh.
+Viết cho giám đốc không chuyên tài chính, dạng gạch đầu dòng, tối đa 200 từ. Ví dụ một ý: "Chi phí quảng cáo tăng 35 triệu (40%), có thể do chạy chiến dịch tuyển sinh. Cần hỏi Marketing số đơn thu được."`],
+ ht:['Học tập','Lộ trình học có mốc rõ ràng',`Bạn là gia sư luyện thi. Tôi muốn đạt [mục tiêu, ví dụ IELTS 7.0] vào [tháng/năm]. Trình độ hiện tại: [mô tả].
+Tôi học được [số] giờ mỗi tuần, chủ yếu vào [buổi], vì đi làm toàn thời gian.
+Lập lộ trình theo tháng dạng bảng: mục tiêu, nội dung trọng tâm, cách tự kiểm tra cuối tháng. Kèm 3 nguyên tắc giữ đều đặn, không quá 250 từ.`],
+ mxh:['Nội dung mạng xã hội','Caption cho ba nền tảng',`Bạn là người viết nội dung mạng xã hội. Nội dung bài: [mô tả ngắn hoặc dán kịch bản]. Người xem: [mô tả].
+Viết caption cho:
+1. TikTok: dưới 150 ký tự, có câu mở đầu gây tò mò, 3–5 hashtag.
+2. Facebook Reels: 3–4 câu, kể chuyện, 1 câu hỏi cuối bài.
+3. YouTube Shorts: tiêu đề dưới 100 ký tự và mô tả 2 câu.
+Giọng gần gũi, không hứa hẹn quá mức. Ví dụ giọng văn tôi thích: [dán 1 bài cũ].`]
+};
+const tips=[
+ [1,'Lên kế hoạch trước khi gõ','Nghĩ xong mình cần gì, gom các câu hỏi liên quan, đưa bối cảnh ngay từ đầu.'],
+ [1,'Gom việc giống nhau vào một tin','“Làm 3 việc sau trong một lần trả lời” rẻ hơn 3 tin riêng.'],
+ [1,'Đọc lại prompt trước khi gửi','Một tin đủ ý tránh được 2–3 tin bổ sung.'],
+ [1,'Dùng Projects cho tài liệu dùng nhiều lần','Tài liệu được lưu đệm, dùng lại tính ít hơn nội dung mới. Bộ đệm hết hạn khi lâu không dùng.'],
+ [1,'Giữ hướng dẫn Project ngắn gọn','Xoá file không còn cần khỏi Project.'],
+ [1,'Tắt suy nghĩ mở rộng khi không cần','Hoặc chọn mức effort thấp cho việc thường ngày.'],
+ [1,'Tắt connector không dùng','Và tránh bật tìm web khi câu hỏi không cần thông tin mới.'],
+ [1,'Mở cuộc trò chuyện mới khi đã quá dài','Mang theo bản tóm tắt bàn giao thay vì kéo dài mãi.'],
+ [1,'Nhắc lại thay vì dán lại','“Như đã nói ở trên…”. Gói trả phí có thể bảo Claude tìm trong cuộc trò chuyện cũ hoặc dùng memory.'],
+ [0,'Chọn model vừa việc','Haiku hoặc Sonnet cho việc đơn giản, Opus cho phân tích khó.'],
+ [0,'Yêu cầu độ dài đầu ra','“Tối đa 5 gạch đầu dòng, không mở đầu, không nhắc lại câu hỏi.”'],
+ [0,'Sửa tin nhắn thay vì gửi tin đính chính','Bấm biểu tượng sửa trên tin của bạn, Claude trả lời lại từ đó.'],
+ [0,'Chỉ dán phần cần thiết','Đúng sheet, đúng chương, đúng cột. Bỏ dòng trống, chữ ký email, phần lặp.'],
+ [0,'Xin dàn ý trước bài dài','Duyệt dàn ý rồi mới viết đủ.'],
+ [0,'Biến hướng dẫn lặp lại thành skill','Skill chỉ nạp khi cần, khỏi dán lại mỗi lần.']
+];
+const cats=['Tất cả','Cài đặt','Tiết kiệm token','Văn phòng','Kế toán và nhân sự','Học tập','Mạng xã hội'];
+const P=[
+['Cài đặt','Instructions for Claude cho tài khoản','Dán vào Settings > Your Claude > Instructions.',`Tôi là [nghề nghiệp], làm tại [loại công ty], ở Việt Nam.
+- Luôn trả lời bằng tiếng Việt, xưng "tôi", gọi tôi là "[cách xưng hô]".
+- Trả lời thẳng vào ý chính trước, sau đó mới giải thích nếu cần.
+- Mặc định ngắn gọn: tối đa 200 từ trừ khi tôi yêu cầu dài hơn.
+- Dùng bảng khi so sánh từ 3 mục trở lên.
+- Khi nói về luật, thuế, số liệu: ghi rõ nguồn hoặc ghi "cần kiểm tra lại".
+- Nếu yêu cầu của tôi chưa rõ, hỏi tối đa 2 câu trước khi làm.
+- Tiền tệ viết dạng 1.250.000 đ, ngày dạng dd/mm/yyyy.`],
+['Cài đặt','Hướng dẫn cho một Project','Dán vào phần Instructions của Project. Giữ dưới 150 từ.',`Project này dùng cho: [mảng việc].
+Tài liệu nền: [tên file và mỗi file dùng để làm gì].
+Quy tắc:
+1. Chỉ dựa trên tài liệu trong Project. Nếu không có, nói "không có trong tài liệu".
+2. Khi trích số liệu, ghi tên file và vị trí (sheet, trang).
+3. Định dạng mặc định: [bảng / gạch đầu dòng / văn bản hành chính].
+4. Người đọc kết quả: [ai], giọng [trang trọng / thân thiện].`],
+['Cài đặt','Phỏng vấn tôi để viết hướng dẫn cá nhân','Để Claude hỏi bạn rồi tự soạn phần Instructions.',`Hãy phỏng vấn tôi để viết "Instructions for Claude" cho tài khoản của tôi.
+Hỏi lần lượt từng câu một, tối đa 8 câu, về: công việc, người tôi hay viết cho, giọng văn ưa thích, độ dài ưa thích, những điều tôi không thích trong câu trả lời của AI.
+Sau câu cuối, viết bản hướng dẫn dưới 150 từ, dạng gạch đầu dòng.`],
+['Tiết kiệm token','Bàn giao sang cuộc trò chuyện mới','Dùng khi cuộc trò chuyện đã dài.',`Tóm tắt cuộc trò chuyện này thành một bản bàn giao dưới 200 từ để tôi dán sang cuộc trò chuyện mới. Gồm:
+- Mục tiêu cuối cùng
+- Những gì đã quyết định (kèm số liệu, tên, ngày cụ thể)
+- Phiên bản mới nhất của sản phẩm đang làm (chỉ phần cần thiết)
+- Việc còn dở và bước tiếp theo
+Không giải thích, không lời dẫn.`],
+['Tiết kiệm token','Gom nhiều việc trong một lần','Thay cho việc gửi từng câu hỏi riêng lẻ.',`Làm cả [số] việc sau trong một lần trả lời, đánh số theo đúng thứ tự:
+1. [việc 1]
+2. [việc 2]
+3. [việc 3]
+Mỗi phần tối đa [số] từ. Không lời mở đầu, không kết luận chung.`],
+['Tiết kiệm token','Trả lời ngắn, đúng trọng tâm','Thêm vào cuối bất kỳ câu hỏi nào.',`Trả lời trong tối đa [5] gạch đầu dòng, mỗi dòng dưới 20 từ. Không nhắc lại câu hỏi, không lời mở đầu, không đề xuất thêm việc khác.`],
+['Tiết kiệm token','Hỏi trước, làm sau','Cho việc lớn, tránh làm sai rồi làm lại.',`Trước khi làm, đọc yêu cầu bên dưới và hỏi tôi tối đa 3 câu cho những điểm còn thiếu, kèm phương án mặc định bạn sẽ chọn cho từng câu. Nếu không thiếu gì, làm luôn.
+<yeu_cau>
+[mô tả việc]
+</yeu_cau>`],
+['Tiết kiệm token','Chỉ sửa phần cần sửa','Khi văn bản dài và bạn chỉ muốn đổi một đoạn.',`Chỉ viết lại [đoạn 2 / phần Quyền lợi / bảng thứ 3] theo hướng: [thay đổi mong muốn].
+Chỉ trả về phần đã sửa, không chép lại phần giữ nguyên.`],
+['Tiết kiệm token','Dàn ý trước, viết sau','Cho bài viết, báo cáo, slide dài.',`Tôi cần [loại văn bản] về [chủ đề] cho [người đọc], khoảng [số] từ.
+Bước 1: chỉ đưa dàn ý gồm các đề mục và 1 câu mô tả cho mỗi mục. Dừng lại chờ tôi duyệt.
+Bước 2 (sau khi tôi duyệt): viết đầy đủ theo dàn ý.`],
+['Tiết kiệm token','Tạo skill từ quy trình của tôi','Biến việc lặp lại thành skill. Cần bật Code execution.',`Tôi muốn tạo một skill cho việc: [tên việc lặp lại].
+Quy trình hiện tại của tôi: [các bước].
+Đầu vào thường là: [loại file / dữ liệu]. Đầu ra mong muốn: [mẫu kết quả].
+Hãy hỏi tôi những điểm còn thiếu (tối đa 5 câu), rồi tạo skill hoàn chỉnh với phần mô tả nêu rõ khi nào nên dùng skill này.`],
+['Văn phòng','Trả lời email','Dán email nhận được vào giữa hai thẻ.',`<email>
+[dán email]
+</email>
+Viết thư trả lời với ý chính: [đồng ý / từ chối / hẹn lại ngày…].
+Giọng [lịch sự, thân thiện]. Dưới 120 từ. Có dòng tiêu đề nếu là email mới. Ký tên: [tên].`],
+['Văn phòng','Biên bản họp từ ghi chú','Dán ghi chú lộn xộn hoặc bản ghi lời nói.',TRACKS.vp[2]],
+['Văn phòng','Tóm tắt tài liệu dài','Tài liệu trước, câu hỏi sau.',`<tai_lieu>
+[dán tài liệu hoặc đính kèm file]
+</tai_lieu>
+Tôi là [vai trò], cần nắm tài liệu này để [mục đích].
+Tóm tắt trong 5 gạch đầu dòng quan trọng nhất với tôi, rồi liệt kê tối đa 3 việc tôi cần làm. Trích nguyên văn câu gốc cho số liệu quan trọng.`],
+['Văn phòng','So sánh phương án và đề xuất','Báo giá, nhà cung cấp, phần mềm.',`So sánh các phương án sau cho [mục đích]:
+[dán thông tin từng phương án]
+Tiêu chí ưu tiên, theo thứ tự: [giá, chất lượng, thời gian giao…].
+Trả về: 1 bảng so sánh theo tiêu chí, rồi 1 đề xuất và lý do trong tối đa 3 câu. Nêu rủi ro lớn nhất của phương án được chọn.`],
+['Văn phòng','Kế hoạch tuần','Sắp xếp việc theo mức ưu tiên.',`Đây là danh sách việc tuần này của tôi:
+[dán danh sách, kèm hạn chót nếu có]
+Lịch cố định: [các buổi họp, giờ đón con…].
+Xếp thành kế hoạch từ thứ Hai đến thứ Sáu, mỗi ngày tối đa [3] việc chính, việc gấp và quan trọng lên trước. Bảng ngày / việc / thời lượng ước tính.`],
+['Văn phòng','Công thức Excel','Mô tả dữ liệu thay vì dán cả file.',`Trong Excel, sheet "[tên]" có các cột: A = [nội dung], B = [nội dung], C = [nội dung]. Dữ liệu từ dòng 2 đến dòng [số].
+Tôi cần ở cột [D]: [mô tả kết quả].
+Đưa công thức cho ô D2, giải thích 1 câu, và 1 lưu ý nếu có ô trống hoặc lỗi.`],
+['Văn phòng','Dàn ý slide thuyết trình','Sau đó có thể nhờ Cowork làm file PowerPoint.',`Soạn dàn ý bài thuyết trình [số] slide về [chủ đề] cho [người nghe], thời lượng [số] phút.
+Mỗi slide: tiêu đề nêu thông điệp chính (một câu đầy đủ), tối đa 3 ý, và gợi ý 1 hình hoặc biểu đồ.
+Slide cuối là việc cần người nghe quyết định.`],
+['Kế toán và nhân sự','Mô tả công việc (JD)','Viết JD đủ ý trong một lần.',`Bạn là chuyên viên tuyển dụng tại Việt Nam.
+Viết mô tả công việc cho vị trí [tên vị trí] tại [loại công ty, quy mô].
+Yêu cầu bắt buộc: [kinh nghiệm, chứng chỉ, kỹ năng].
+Gồm: Mô tả ngắn, Trách nhiệm (tối đa 7 ý), Yêu cầu, Quyền lợi, Cách ứng tuyển.
+Dưới 300 từ, giọng thân thiện, không nêu mức lương.`],
+['Kế toán và nhân sự','Bộ câu hỏi phỏng vấn có thang điểm','Đánh giá ứng viên công bằng hơn.',`Dựa trên JD sau:
+<jd>[dán JD]</jd>
+Soạn 8 câu hỏi phỏng vấn theo năng lực (hỏi về tình huống đã làm). Với mỗi câu: năng lực cần đánh giá, câu trả lời tốt trông thế nào, dấu hiệu đáng lo, thang điểm 1–5.
+Trình bày dạng bảng. Không hỏi về tuổi, hôn nhân, tôn giáo, sức khoẻ.`],
+['Kế toán và nhân sự','Đối chiếu hai danh sách','Sao kê với hoá đơn, bảng lương với chấm công.',`Đối chiếu hai bảng dưới đây theo [số tiền / mã nhân viên / số hoá đơn].
+<bang_A>[dán dữ liệu, mỗi dòng một bản ghi]</bang_A>
+<bang_B>[dán dữ liệu]</bang_B>
+Trả về 3 danh sách: khớp, chỉ có ở A, chỉ có ở B. Với dòng lệch số tiền, ghi chênh lệch. Cuối cùng tóm tắt 1 câu.`],
+['Kế toán và nhân sự','Giải thích biến động chi phí','Phần nhận xét cho báo cáo quản trị.',TRACKS.kt[2]],
+['Kế toán và nhân sự','Rà soát hợp đồng lao động','Luôn đối chiếu lại văn bản pháp luật hiện hành.',`<hop_dong>[dán hợp đồng, đã ẩn tên và số giấy tờ]</hop_dong>
+Rà soát hợp đồng lao động trên theo Bộ luật Lao động Việt Nam. Liệt kê tối đa 6 điểm cần lưu ý: trích câu gốc, vấn đề, điều luật liên quan, gợi ý sửa.
+Ghi rõ mức độ chắc chắn và nhắc tôi kiểm tra văn bản pháp luật mới nhất cho từng điểm.`],
+['Kế toán và nhân sự','Quy trình onboarding nhân viên mới','Checklist cho tuần đầu tiên.',`Soạn checklist onboarding cho nhân viên mới vị trí [vị trí] tại [loại công ty, số người].
+Chia theo: trước ngày đầu, ngày đầu, tuần đầu, 30 ngày đầu. Mỗi việc ghi người phụ trách (HR / quản lý / IT / đồng nghiệp hướng dẫn).
+Dạng bảng, tối đa 25 việc.`],
+['Kế toán và nhân sự','Thông báo nội bộ','Chính sách mới, lịch nghỉ lễ, thay đổi quy trình.',`Viết thông báo nội bộ về [nội dung] gửi [toàn công ty / phòng ban].
+Thông tin chính: [ngày áp dụng, ai bị ảnh hưởng, cần làm gì].
+Câu đầu nêu ngay điều quan trọng nhất. Dưới 150 từ, giọng rõ ràng và tôn trọng. Có đầu mối liên hệ: [tên, phòng].`],
+['Học tập','Lộ trình học có mốc','ACCA, IELTS hay bất kỳ chứng chỉ nào.',TRACKS.ht[2]],
+['Học tập','Giải thích như cho người mới','Hiểu nhanh một khái niệm khó.',`Giải thích [khái niệm] cho người mới học [môn].
+Cấu trúc: định nghĩa 1 câu đơn giản; một ví dụ đời thường ở Việt Nam; một ví dụ trong đề thi; lỗi hiểu sai phổ biến nhất.
+Tối đa 200 từ. Cuối cùng hỏi tôi 1 câu để tự kiểm tra.`],
+['Học tập','Đề tự kiểm tra từ tài liệu','Học chủ động thay vì đọc lại.',`<tai_lieu>[dán phần bài học]</tai_lieu>
+Chỉ dựa trên tài liệu trên, tạo [10] câu trắc nghiệm 4 đáp án, từ dễ đến khó.
+Hỏi từng câu một, chờ tôi trả lời rồi mới chấm, giải thích ngắn và hỏi câu tiếp theo. Cuối cùng tổng kết điểm yếu của tôi.`],
+['Học tập','Chấm bài IELTS Writing','Dán đề và bài làm.',`Act as an IELTS examiner.
+<task>[dán đề Task 1 hoặc Task 2]</task>
+<essay>[dán bài viết]</essay>
+Chấm theo 4 tiêu chí (Task Response/Achievement, Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy), mỗi tiêu chí: band ước tính và 2 lỗi cụ thể có trích câu gốc.
+Sau đó viết lại 1 đoạn yếu nhất ở mức band [7]. Phần nhận xét viết bằng tiếng Việt.`],
+['Học tập','Flashcard từ vựng','Dán vào Anki hoặc Quizlet.',`Từ đoạn văn sau, chọn [15] từ hoặc cụm từ hữu ích cho trình độ [B2]:
+<doan_van>[dán đoạn văn]</doan_van>
+Trả về bảng 4 cột: từ / nghĩa tiếng Việt / câu ví dụ mới / từ đồng nghĩa. Không thêm giải thích ngoài bảng.`],
+['Học tập','Phiếu ôn tập cho con','Phụ huynh soạn bài ôn theo chủ đề.',`Soạn phiếu ôn tập [môn] lớp [số] theo chương trình Việt Nam, chủ đề [chủ đề].
+Gồm [10] bài từ dễ đến khó, có 2 bài toán có lời văn gần gũi với trẻ. Kèm đáp án riêng ở cuối.
+Ngôn ngữ đơn giản, phù hợp trẻ [tuổi] tuổi.`],
+['Mạng xã hội','Lịch nội dung 30 ngày','Fanpage, TikTok, YouTube.',`Kênh của tôi: [tên, chủ đề], người xem: [mô tả], mục tiêu: [tăng theo dõi / bán hàng].
+Lập lịch nội dung 30 ngày, [số] bài mỗi tuần, xen kẽ: chia sẻ kinh nghiệm, mẹo nhanh, câu chuyện, tương tác.
+Bảng: ngày / dạng bài / tiêu đề / câu mở đầu / lời kêu gọi hành động.`],
+['Mạng xã hội','Caption cho nhiều nền tảng','Một nội dung, ba phiên bản.',TRACKS.mxh[2]],
+['Mạng xã hội','Kịch bản video ngắn 30 giây','Có lời thoại và gợi ý cảnh quay.',`Viết kịch bản video dọc 30 giây về [chủ đề] cho [người xem].
+Bảng 3 cột: giây / hình ảnh / lời thoại hoặc chữ trên màn hình.
+3 giây đầu phải có câu gây tò mò. Kết thúc bằng một lời kêu gọi duy nhất. Lời thoại tổng cộng dưới 80 từ.`],
+['Mạng xã hội','Viết theo giọng thương hiệu','Đưa ví dụ để Claude bắt đúng giọng.',`Đây là 3 bài tôi đã viết, thể hiện giọng văn của kênh:
+<vi_du>[dán 3 bài]</vi_du>
+Mô tả giọng văn này trong 5 gạch đầu dòng. Sau đó viết bài mới về [chủ đề] theo đúng giọng đó, độ dài tương đương.`],
+['Mạng xã hội','Review sản phẩm affiliate trung thực','Giữ uy tín kênh.',`Viết bài review [sản phẩm] mà tôi đã dùng [thời gian].
+Trải nghiệm thật của tôi: [điểm thích, điểm chưa thích].
+Cấu trúc: câu mở đầu, 3 điểm cộng, 1 điểm trừ thật, hợp với ai, không hợp với ai.
+Có dòng ghi rõ "bài viết có chứa link tiếp thị liên kết". Không phóng đại công dụng, không cam kết kết quả. Dưới 180 từ.`],
+['Mạng xã hội','10 câu mở đầu video','Thử nhiều câu mở đầu trước khi quay.',`Chủ đề video: [chủ đề]. Người xem: [mô tả].
+Viết 10 câu mở đầu khác nhau, mỗi câu dưới 12 từ, theo 5 kiểu (câu hỏi, con số, sai lầm phổ biến, trước và sau, bí mật nhỏ), mỗi kiểu 2 câu.
+Đánh dấu 2 câu mạnh nhất và lý do trong 1 câu.`],
+['Mạng xã hội','Trả lời bình luận','Giữ giọng nhất quán.',`Đây là các bình luận trên bài của tôi:
+[dán bình luận, mỗi dòng một bình luận]
+Viết câu trả lời cho từng bình luận, dưới 30 từ mỗi câu, giọng [thân thiện]. Với bình luận tiêu cực: ghi nhận, không tranh cãi, mời nhắn tin riêng nếu cần. Bình luận rác ghi "bỏ qua".`]
+];
+const EXAM=[
+ ['Giới hạn phiên dùng của Claude đặt lại sau bao lâu?',['1 giờ','5 giờ kể từ tin nhắn đầu tiên','Nửa đêm mỗi ngày','24 giờ'],1,'Phiên đặt lại sau 5 giờ, ngoài ra còn giới hạn tuần.'],
+ ['Vì sao cuộc trò chuyện càng dài thì mỗi tin càng tốn?',['Mỗi tin mới Claude đọc lại cả cuộc trò chuyện trước đó','Claude chậm dần','Phí tăng theo giờ','Mọi tin tốn như nhau'],0,'Nên mở cuộc trò chuyện mới khi đổi chủ đề.'],
+ ['Tài liệu dùng đi dùng lại nhiều lần nên để ở đâu?',['Dán lại mỗi lần','Gửi qua email','Trong một Project','Trong tên cuộc trò chuyện'],2,'Tài liệu trong Project được lưu đệm, dùng lại tính ít hơn.'],
+ ['Với tài liệu dài, câu hỏi nên đặt ở đâu?',['Trước tài liệu','Ở giữa','Không quan trọng','Cuối, sau tài liệu'],3,'Tài liệu trên, yêu cầu ở cuối.'],
+ ['Câu nào là cách viết tốt hơn?',['Viết thành các đoạn văn liền mạch','Đừng dùng gạch đầu dòng','KHÔNG ĐƯỢC liệt kê','Tránh định dạng'],0,'Nói điều cần làm thay vì điều cấm.'],
+ ['Skill tiết kiệm token vì sao?',['Skill miễn phí','Skill nén chữ lại','Claude chỉ nạp skill khi việc cần đến','Skill tắt suy nghĩ'],2,'Skill chỉ được đưa vào khi việc liên quan.'],
+ ['Connector không dùng tới thì nên làm gì?',['Để bật cho tiện','Bật thêm nhiều hơn','Đổi mật khẩu','Tắt hoặc ngắt kết nối'],3,'Vừa an toàn vừa đỡ tốn.'],
+ ['Người mới dùng Cowork nên chọn chế độ duyệt nào?',['Manual, duyệt từng bước','Skip, không kiểm tra','Tuỳ, không quan trọng','Tắt Cowork'],0,'Manual cho bạn xem từng thao tác trước khi Claude làm.'],
+ ['Thông tin nào không nên dán vào Claude?',['Dàn ý bài viết','Bảng chi phí đã ẩn tên','Mã OTP và số tài khoản ngân hàng','Đề bài IELTS'],2,'Mật khẩu, OTP, số thẻ, số tài khoản, số CCCD không đưa vào AI.'],
+ ['Câu nào giúp tránh làm sai rồi làm lại?',['Làm nhanh lên','Viết càng dài càng tốt','Đừng hỏi gì cả','Nếu thiếu thông tin, hỏi tôi tối đa 3 câu trước khi làm'],3,'Vài câu hỏi trước tốn ít hơn làm lại cả sản phẩm.']
+];
+const SOURCES=[['Bảng giá các gói Claude','https://claude.com/pricing'],['Usage limit best practices','https://support.claude.com/en/articles/9797557-usage-limit-best-practices'],['How do usage and length limits work?','https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work'],['What are projects?','https://support.claude.com/en/articles/9517075-what-are-projects'],['Get started with Claude Cowork','https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork'],['Get started with Claude Duet','https://support.claude.com/en/articles/17631495-get-started-with-claude-duet'],['What are skills?','https://support.claude.com/en/articles/12512176-what-are-skills'],['Use connectors to extend Claude\'s capabilities','https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities'],['Manage plugins, skills, and connectors from one Plugins page','https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page'],['Use Claude\'s personalization features','https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features'],['Prompting best practices','https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices']];
+const COPY={handoff:P[3][3]};
+
+const $=id=>document.getElementById(id);
+const modDone=m=>!!S.done[m.id];
+function progress(){const n=LEARN.filter(modDone).length;$('pfill').style.width=(n/LEARN.length*100)+'%';$('ptxt').textContent=`${n}/${LEARN.length} module`}
+function copyText(text,btn){
+ const label=btn.textContent;
+ const ok=m=>{btn.textContent=m;setTimeout(()=>{btn.textContent=label},1800)};
+ allowCopy=true;try{navigator.clipboard.writeText(text).then(()=>ok('Đã chép')).catch(()=>ok('Chưa chép được, thử lại'))}catch(e){ok('Chưa chép được, thử lại')}finally{setTimeout(()=>{allowCopy=false},500)}
+}
+function quizHTML(list,key){
+ return list.map((q,i)=>{const a=S.q[key+i];return `<div class="q"><p>${esc(q[0])}</p><div class="opts">${q[1].map((o,j)=>{let c='';if(a!==undefined){if(j===q[2])c=' ok';else if(j===a)c=' no'}return `<button type="button" class="opt${c}" data-qk="${key+i}" data-o="${j}">${esc(o)}</button>`}).join('')}</div>${a!==undefined?`<p class="why">${a===q[2]?'Đúng. ':'Chưa đúng. '}${esc(q[3])}</p>`:''}</div>`}).join('');
+}
+function pracHTML(p){
+ const v=S.drafts[p.id]??p.start;
+ return `<div class="prac"><h4>${esc(p.title)}</h4><p class="small">${esc(p.intro)}</p>
+ <label class="small soft" for="ta-${p.id}">Prompt của bạn</label>
+ <textarea id="ta-${p.id}" data-pid="${p.id}">${esc(v)}</textarea>
+ <div class="row"><button class="btn pri" type="button" data-act="grade" data-pid="${p.id}">Chấm prompt</button><button class="btn" type="button" data-act="copy" data-pid="${p.id}">Sao chép</button>${ai?`<button class="btn yel" type="button" data-act="ask" data-pid="${p.id}">Thử với Claude</button>`:`<button class="btn yel" type="button" data-act="open" data-pid="${p.id}">Mở trong Claude</button>`}<button class="btn" type="button" data-act="reset" data-pid="${p.id}">Về mẫu ban đầu</button></div>
+ <div id="res-${p.id}" aria-live="polite"></div>
+ <p class="hint">${ai?'“Thử với Claude” dùng tài khoản Claude của chính bạn và trừ vào lượt dùng của bạn.':'Bấm “Mở trong Claude”: trang chép prompt của bạn và mở claude.ai ở tab mới bằng tài khoản Claude của chính bạn. Nếu ô chat còn trống, bạn bấm Ctrl+V (điện thoại: giữ ô chat rồi chọn Dán) rồi gửi.'}</p></div>`;
+}
+function showGrade(pid){
+ const g=grade($('ta-'+pid).value);
+ $('res-'+pid).innerHTML=`<p class="verdict">${g.n}/6 phần · ${esc(verdict(g))}</p>${g.open?`<p class="small">Còn ${g.open} chỗ trong [ngoặc vuông] chưa điền.</p>`:''}<div class="score">${g.res.map(r=>`<div class="${r[2]?'y':'n'}"><b>${r[2]?'Có':'Thiếu'}: ${esc(r[0])}</b>${esc(r[1])}</div>`).join('')}</div><p class="small soft">Độ dài: ${g.words} từ. Bộ chấm dựa trên từ khoá nên chỉ mang tính gợi ý.</p>`;
+}
+const card=s=>`<div class="card"><span class="tag">${esc(s[1])}</span><h4>${esc(s[0])}</h4><p class="small">${esc(s[2])}</p></div>`;
+function dynHTML(kind){
+ if(kind==='track'){
+  if(!S.track)return `<p>Bạn chưa chọn hướng. Bấm Quay lại để chọn một trong bốn hướng.</p>`;
+  const tr=TRACKS[S.track];
+  return `<p><span class="tag">${esc(tr[0])}</span></p><p><b>Việc thật:</b> ${esc(tr[1])}. Đây là prompt mẫu đủ 6 phần. Điền phần trong [ngoặc vuông] bằng thông tin thật của bạn, chấm lại, rồi chạy trên Claude.</p>`+pracHTML({id:'p-tr-'+S.track,title:'Điền và chạy prompt',intro:'Thay hết phần trong ngoặc vuông. Nếu bạn lỡ xoá mất một phần, bộ chấm sẽ báo thiếu.',start:tr[2]});
+ }
+ if(kind==='plans')return `<p class="small soft">Theo claude.com/pricing ngày 14/12/2026, tính bằng USD. Giá có thể đổi, hãy xem lại trước khi mua.</p><div class="tbl scroll"><table class="stack"><thead><tr><th>Gói</th><th>Giá</th><th>Lượt dùng</th><th>Đáng chú ý</th></tr></thead><tbody>
+ <tr><td><b>Free</b></td><td>0</td><td>Giới hạn theo 5 giờ và theo tuần</td><td>Sonnet, Haiku, tối đa 5 Project, memory, connectors, skills, artifacts, tìm web. Chưa có Research, Claude Code.</td></tr>
+ <tr><td><b>Pro</b></td><td>20/tháng, 17/tháng nếu trả năm</td><td>Mức chuẩn “1x Pro”</td><td>Thêm Opus, Claude Code, Research, Cowork, Claude Duet, Claude in Chrome.</td></tr>
+ <tr><td><b>Max</b></td><td>100/tháng</td><td>Gấp 5 lần Pro</td><td>Có Fable đến một nửa giới hạn tuần, ưu tiên khi đông.</td></tr>
+ <tr><td><b>Ultra</b></td><td>200/tháng</td><td>Gấp 10 lần Pro mỗi tuần</td><td>Tài khoản đã xác minh không bị giới hạn 5 giờ.</td></tr>
+ <tr><td><b>Team</b></td><td>25/người/tháng, 20 nếu trả năm</td><td>Theo từng ghế</td><td>2 đến 150 người, chia sẻ Projects, quản trị tập trung.</td></tr>
+ <tr><td><b>Enterprise</b></td><td>20/ghế/tháng cộng phí dùng theo giá API</td><td>Theo mức dùng</td><td>Tối thiểu 20 ghế, bảo mật và kiểm soát cho doanh nghiệp.</td></tr></tbody></table></div>`;
+ if(kind==='surfaces')return `<div class="grid2">${surfaces.map(card).join('')}</div><div class="note">Mọi bề mặt dùng chung một hạn mức.</div>`;
+ if(kind==='tips')return `<p class="small soft">Mục “Anthropic” lấy từ trang trợ giúp chính thức, mục “Kinh nghiệm” là thực hành.</p><div class="grid2">${tips.map(t=>`<div class="card"><span class="tag">${t[0]?'Anthropic':'Kinh nghiệm'}</span><h4>${esc(t[1])}</h4><p class="small">${esc(t[2])}</p></div>`).join('')}</div>`;
+ if(kind==='library')return `<p>Mỗi prompt đã có vai trò, bối cảnh, nhiệm vụ, định dạng và giới hạn độ dài. Thay phần trong [ngoặc vuông] bằng thông tin của bạn.</p><label class="small soft" for="lq">Tìm prompt</label><input type="search" id="lq" placeholder="Ví dụ: email, IELTS, caption" autocomplete="off" style="max-width:420px"><div class="filters" id="lcats"></div><p class="small soft" id="lcount" aria-live="polite"></p><div class="plist" id="plist"></div>`;
+ if(kind==='sources')return `<p>Thông tin về gói, giới hạn và tính năng đã đối chiếu với trang chính thức của Anthropic ngày 14/12/2026. Khi thấy khác, hãy theo trang chính thức.</p><ul class="tight">${SOURCES.map(s=>`<li><a href="${s[1]}">${esc(s[0])}</a></li>`).join('')}</ul>`;
+ if(kind==='exam'){
+  const n=EXAM.filter((q,i)=>S.q['ex'+i]===q[2]).length,m=EXAM.filter((q,i)=>S.q['ex'+i]!==undefined).length;
+  let tail='';
+  if(m===EXAM.length){
+   if(n>=8){if(!S.exam.date){S.exam.date=new Date().toLocaleDateString('vi-VN')}S.done.ex=true;save();
+    tail=`<div class="cert"><div class="brand"><span class="lg">OY</span><span>Oxy Your Breath</span></div><div class="k">Chứng nhận hoàn thành</div><div>Khoá học thực hành</div><div style="font-size:24px;font-weight:800;margin-top:4px">Dùng Claude từ A đến Z</div><div class="ln"></div><div class="k">Trao cho</div><div class="nm">${esc(S.name||'Học viên')}</div><div>Đạt ${n}/10 câu bài thi cuối khoá</div><div class="k" style="margin-top:14px">Ngày ${esc(S.exam.date)} · Cấp bởi Oxy Your Breath</div></div><p class="small soft">Chụp màn hình để lưu chứng nhận.</p>`}
+   else tail=`<div class="note">Bạn đạt ${n}/10. Cần từ 8/10 để nhận chứng nhận. Xem lại M03 và M05 rồi làm lại nhé.</div>`;
+  }
+  return `<p>Đạt từ 8/10 để nhận chứng nhận có tên bạn. Bạn đã trả lời ${m}/10 câu, đúng ${n} câu.</p>${quizHTML(EXAM,'ex')}${tail}<button class="btn" type="button" id="exreset">Làm lại bài thi</button>`;
+ }
+ return '';
+}
+function renderLand(){
+ $('landList').innerHTML=M.map(m=>`<li class="${m.id==='ex'?'fin':''}"><span class="c">${esc(m.code)}</span><span class="t">${esc(m.t)}</span><span class="d">${m.mins?m.mins+' phút':'tra cứu'}</span></li>`).join('');
+ if(S.name){$('nm').value=S.name;$('go').textContent='Học tiếp'}
+}
+function renderMods(){
+ $('mods').innerHTML=M.map(m=>`<button type="button" class="mod${m.id===S.cur?' cur':''}${modDone(m)?' done':''}" data-m="${m.id}"><span class="n">${m.id==='nb'?'ST':m.id==='ex'?'Thi':m.code.slice(1)}</span><span><span class="t">${esc(m.t)}</span><br><span class="d">${m.mins?m.mins+' phút':'Ghi chú tra cứu'}${modDone(m)?' · đã xong':''}</span></span></button>`).join('');
+ $('hello').textContent=S.name?`Chào ${S.name}. Bạn có thể học theo thứ tự hoặc mở module bất kỳ.`:'';
+}
+function renderLesson(){
+ const m=M.find(x=>x.id===S.cur)||M[0];
+ const i=Math.min(S.step[m.id]||0,m.steps.length-1);
+ const st=m.steps[i];
+ let h=`<div class="kick">${esc(m.code)} · ${esc(m.t)} · bước ${i+1}/${m.steps.length}</div><h2>${esc(st.t)}</h2><div class="dots">${m.steps.map((_,k)=>`<i class="${k===i?'on':k<i?'past':''}"></i>`).join('')}</div>`;
+ h+=st.dyn?dynHTML(st.dyn):(st.h||'');
+ if(st.prac)h+=pracHTML(st.prac);
+ if(st.checks)h+=`<ul class="check">${st.checks.map((c,k)=>`<li><label><input type="checkbox" id="ck-${m.id}-${i}-${k}"><span>${esc(c)}</span></label></li>`).join('')}</ul>`;
+ if(st.quiz)h+=`<h3>Kiểm tra nhanh</h3>`+quizHTML(st.quiz,m.id+'s'+i+'_');
+ const last=i===m.steps.length-1,isLearn=/^m\d/.test(m.id),mi=M.indexOf(m);
+ h+=`<div class="nav"><button class="btn" type="button" id="prev" ${i===0?'disabled':''}>Quay lại</button>`;
+ if(!last)h+=`<button class="btn pri" type="button" id="next">Tiếp tục</button>`;
+ else if(isLearn)h+=`<button class="btn pri" type="button" id="finish">${modDone(m)?'Sang module tiếp':'Hoàn thành module'}</button>`;
+ else if(mi<M.length-1)h+=`<button class="btn pri" type="button" id="finish">Sang ${esc(M[mi+1].t.toLowerCase())}</button>`;
+ h+=`</div>`;
+ $('lesson').innerHTML=h;
+ if(st.dyn==='library')drawLib();
+ if($('surf'))$('surf').innerHTML=surfaces.slice(0,6).map(card).join('');
+ if($('six'))$('six').innerHTML=six.map(s=>`<div class="card" style="border:0;background:var(--${s[0]})"><h4>${esc(s[1])}</h4><p class="small">${esc(s[2])}</p></div>`).join('');
+ if($('tracks'))$('tracks').innerHTML=Object.entries(TRACKS).map(([k,v])=>`<button type="button" class="track" data-track="${k}" aria-pressed="${S.track===k}"><b>${esc(v[0])}</b>${esc(v[1])}</button>`).join('');
+ document.querySelectorAll('#lesson .check input').forEach(c=>{c.checked=!!S.checks[c.id]});
+}
+function render(){progress();if(document.body.dataset.view==='course'){renderMods();renderLesson()}else renderLand()}
+function show(view){document.body.dataset.view=view;$('land').style.display=view==='course'?'none':'';$('course').style.display=view==='course'?'block':'none';render();window.scrollTo(0,0)}
+
+let lcat='Tất cả';
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d');
+function drawLib(){
+ const lq=$('lq');if(!lq)return;
+ $('lcats').innerHTML=cats.map(c=>`<button type="button" data-lc="${esc(c)}" aria-pressed="${c===lcat}">${esc(c)}</button>`).join('');
+ const q=norm(lq.value.trim());
+ const items=P.map((p,i)=>[p,i]).filter(([p])=>(lcat==='Tất cả'||p[0]===lcat)&&(!q||norm(p.join(' ')).includes(q)));
+ $('lcount').textContent=items.length+' prompt';
+ $('plist').innerHTML=items.map(([p,i])=>`<article class="pc"><div class="hd"><div><span class="tag">${esc(p[0])}</span><h4>${esc(p[1])}</h4></div><button class="copy" type="button" data-pi="${i}">Sao chép</button></div><p class="small soft">${esc(p[2])}</p><pre>${esc(p[3])}</pre></article>`).join('')||'<p>Không tìm thấy prompt phù hợp.</p>';
+}
+
+$('startForm').addEventListener('submit',e=>{e.preventDefault();const v=$('nm').value.trim();if(!v){$('startMsg').textContent='Vui lòng nhập tên của bạn trước.';$('nm').focus();return}S.name=v;save();show('course')});
+$('home').addEventListener('click',()=>show('land'));
+$('mods').addEventListener('click',e=>{const b=e.target.closest('.mod');if(!b)return;S.cur=b.dataset.m;save();renderMods();renderLesson();window.scrollTo(0,0)});
+$('lesson').addEventListener('input',e=>{const t=e.target;if(t.matches('textarea[data-pid]')){S.drafts[t.dataset.pid]=t.value;save()}if(t.id==='lq')drawLib()});
+$('lesson').addEventListener('change',e=>{const t=e.target;if(t.matches('.check input')){S.checks[t.id]=t.checked;save()}});
+$('lesson').addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;
+ const m=M.find(x=>x.id===S.cur)||M[0];const i=S.step[m.id]||0;
+ if(t.id==='next'){S.step[m.id]=i+1;save();renderLesson();window.scrollTo(0,0);return}
+ if(t.id==='prev'){S.step[m.id]=Math.max(0,i-1);save();renderLesson();window.scrollTo(0,0);return}
+ if(t.id==='finish'){if(/^m\d/.test(m.id))S.done[m.id]=true;const mi=M.indexOf(m);if(mi<M.length-1)S.cur=M[mi+1].id;save();progress();renderMods();renderLesson();window.scrollTo(0,0);return}
+ if(t.id==='exreset'){EXAM.forEach((_,k)=>delete S.q['ex'+k]);save();renderLesson();return}
+ if(t.dataset.track){S.track=t.dataset.track;save();renderLesson();return}
+ if(t.dataset.qk){if(S.q[t.dataset.qk]!==undefined)return;S.q[t.dataset.qk]=+t.dataset.o;save();renderLesson();return}
+ if(t.dataset.lc){lcat=t.dataset.lc;drawLib();return}
+ if(t.dataset.pi){copyText(P[+t.dataset.pi][3],t);return}
+ if(t.dataset.copy){copyText(COPY[t.dataset.copy],t);return}
+ const pid=t.dataset.pid;if(!pid)return;
+ const ta=$('ta-'+pid);
+ if(t.dataset.act==='grade')showGrade(pid);
+ if(t.dataset.act==='copy')copyText(ta.value,t);
+ if(t.dataset.act==='reset'){delete S.drafts[pid];save();renderLesson()}
+ if(t.dataset.act==='open'){const q=ta.value+'\n\n(Trả lời bằng tiếng Việt, tối đa 300 từ. Nếu prompt còn chỗ trong ngoặc vuông, hãy tự dùng ví dụ hợp lý thay vào.)';copyText(q,t);const u='https://claude.ai/new'+(q.length<6000?'?q='+encodeURIComponent(q):'');window.open(u,'_blank','noopener');return}
+ if(t.dataset.act==='ask'&&ai){
+  const box=$('res-'+pid);box.innerHTML='';const out=document.createElement('div');out.className='out';out.textContent='Claude đang trả lời…';box.appendChild(out);t.disabled=true;
+  ai(ta.value+'\n\n(Trả lời bằng tiếng Việt, tối đa 300 từ. Nếu prompt còn chỗ trong ngoặc vuông, hãy tự dùng ví dụ hợp lý thay vào.)',{modelTier:'quick',cache:false,onText:({text})=>{out.textContent=text}})
+   .then(r=>{if(r&&r.text)out.textContent=r.text})
+   .catch(err=>{out.textContent=err&&err.code==='rate_limited'?'Bạn đã dùng nhiều, hãy thử lại sau ít phút.':'Chưa gọi được Claude. Bạn có thể bấm Sao chép rồi dán vào claude.ai.'})
+   .finally(()=>{t.disabled=false});
+ }
+});
+
+$('wmg').innerHTML=Array.from({length:48},()=>'<span>Oxy Your Breath</span>').join('');
+let allowCopy=false;
+const inField=t=>t&&t.closest&&t.closest('input,textarea');
+['copy','cut'].forEach(ev=>document.addEventListener(ev,e=>{if(!allowCopy&&!inField(e.target))e.preventDefault()}));
+document.addEventListener('contextmenu',e=>{if(!inField(e.target))e.preventDefault()});
+document.addEventListener('dragstart',e=>{if(!inField(e.target))e.preventDefault()});
+document.addEventListener('keydown',e=>{const k=(e.key||'').toLowerCase();if((e.ctrlKey||e.metaKey)&&(k==='s'||k==='p'||k==='u'))e.preventDefault()});
+show('land');
+try{const u=window.claude&&window.claude.use;if(u)u('sample').then(x=>{ai=x||null;if(ai&&document.body.dataset.view==='course')renderLesson()}).catch(()=>{})}catch(e){}
+}
+</script>
+</body>
+</html>
