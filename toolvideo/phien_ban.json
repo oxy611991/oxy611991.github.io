@@ -1,0 +1,49 @@
+{
+ "app": "toolvideo",
+ "ten": "ToolVideo",
+ "phien_ban": "1.14.4",
+ "ngay": "2026-12-16",
+ "link": "https://oxy611991.github.io/toolvideo/ban-moi/1b71970648be429c/ToolVideo-1.14.4.zip",
+ "trang": "https://oxy611991.github.io/toolvideo/",
+ "lich_su": [
+  {
+   "phien_ban": "1.14.4",
+   "ngay": "2026-12-16",
+   "thay_doi": "Video dài: thêm video ngắn bản cho bố mẹ (không dành cho trẻ em): ghi số tập vào \"short_bo_me_tu_ep\" trong series.json (vd 8) thì từ tập đó video ngắn có khung kem, nhãn chủ đề đen, logo và tên kênh, chữ Montserrat có đủ dấu tiếng Việt, phụ đề song ngữ ngay dưới video, thẻ KEY IDEA hoặc WHAT YOU NEED, ảnh bìa riêng từng short và caption TikTok, Reels, YT Shorts viết cho bố mẹ kèm checklist. Tên file có _Parents. Mặc định tắt (0). Lọc giọng sạch cho video dài bật sẵn, tốc độ nói mặc định 1,3 lần. Không đổi màu, không làm nét.",
+   "ghi_chu_ngan": [
+    "Thêm kiểu video ngắn dành cho bố mẹ, bật trong phần cài đặt series nếu bạn cần."
+   ]
+  },
+  {
+   "phien_ban": "1.14.3",
+   "ngay": "2026-12-16",
+   "thay_doi": "Video làm từ nhiều ảnh (vd 8 ảnh) không còn chạy lại các ảnh thêm 1 lượt khi chọn phong cách, để app tự chọn phong cách, hoặc lời đọc dài: mỗi ảnh hiện đúng 1 lần theo thứ tự, thời gian chia đều cho đủ ảnh, vẫn khớp nhịp nhạc. Thêm hướng dẫn cập nhật bản mới (mục Cập nhật bản mới): kéo file zip mới thả vào CAP_NHAT.bat, giữ nguyên cài đặt, key và video của bạn.",
+   "ghi_chu_ngan": [
+    "Làm video từ nhiều ảnh: mỗi ảnh chỉ hiện 1 lần, không còn chạy lại 2 lượt."
+   ]
+  },
+  {
+   "phien_ban": "1.14.2",
+   "ngay": "2026-12-16",
+   "thay_doi": "Thả file ý tưởng vào THA_Y_TUONG nay dùng ngay key Gemini, Pexels, Pixabay đang có trong app (trước đây phải bấm Lưu cài đặt thì mới nhận, nếu chưa lưu app báo \"Chưa có Gemini API key\" và bỏ qua ý tưởng). CAI_DAT.bat tự nhận ra khi bị mở thẳng trong file zip hoặc WinRAR và hướng dẫn giải nén trước, thay vì báo lỗi khó hiểu.",
+   "ghi_chu_ngan": [
+    "Dán key Gemini, Pexels xong là dùng được ngay, không cần bấm Lưu.",
+    "Lỡ mở file cài đặt ngay trong WinRAR, app sẽ nhắc bạn giải nén trước."
+   ]
+  },
+  {
+   "phien_ban": "1.14.1",
+   "ngay": "2026-12-15",
+   "thay_doi": "Sửa lỗi xuất video dài báo \"Position, size or thickness out of range\" rồi dừng (Hoàn tất: 0 video, 1 lỗi), gặp với FFmpeg bản mới, nhất là khi xuất 4K và mã hoá Intel QSV. Nguyên nhân: thanh tiến độ dưới đáy video dùng sai biến nên FFmpeg mới tính ra chiều rộng khổng lồ. Nay thanh tiến độ chạy dần theo thời gian thật (trước đây nó đứng yên kín cả chiều ngang), dùng được với mọi khổ 1080 và 4K, dọc và ngang, mọi bộ mã hoá (CPU, NVIDIA, Intel). Viền trắng và dải đen điện ảnh không bao giờ dày quá khung. Không đổi màu, không làm nét. Video lỗi lần trước tự làm lại khi bấm CHẠY.",
+   "ghi_chu_ngan": [
+    "Video dài xuất 4K hết bị dừng giữa chừng."
+   ]
+  },
+  {
+   "phien_ban": "1.14",
+   "ngay": "2026-12-15",
+   "thay_doi": "Bản chia sẻ ToolVideo · Oxy Your Breath. Làm video ngắn 9:16, video dài 16:9, video hàng loạt, sửa từ video gốc và Ý tưởng → Video (app tự viết lời bằng Gemini miễn phí, tự tìm video và ảnh miễn phí bản quyền trên Pexels, Pixabay). Cài đặt lần đầu tự động (CAI_DAT.bat), hộp Bắt đầu nhanh trong app, hướng dẫn có hình HUONG_DAN_CO_HINH.html.",
+   "ghi_chu_ngan": []
+  }
+ ]
+}
