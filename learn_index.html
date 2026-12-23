@@ -2,6 +2,12 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
+<link rel="alternate" hreflang="vi" href="https://oxy611991.github.io/">
+<link rel="alternate" hreflang="en" href="https://oxy611991.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://oxy611991.github.io/">
+<link rel="canonical" href="https://oxy611991.github.io/">
+<script>(function(){try{var L='vi',p=localStorage.getItem('oxy_lang');if(!p||p===L||/[?&]lang=/.test(location.search))return;var f=/learn_index\.html$/.test(location.pathname)?'learn_index.html':'';location.replace((L==='vi'?'en/':'../')+f+location.search+location.hash);}catch(e){}})();</script>
+
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-407RW2WKZX"></script>
 <script>
@@ -161,11 +167,21 @@ footer a{color:#888;text-decoration:none}
 .contact-zalo{display:flex;align-items:center;gap:8px;background:#0068ff;color:#fff;text-decoration:none;padding:10px 18px;border-radius:28px;font-size:13px;font-weight:700;box-shadow:0 4px 18px #0004;transition:.15s}
 .contact-zalo:hover{background:#0052cc;transform:translateY(-2px);box-shadow:0 6px 22px #0005}
 .zalo-icon{width:22px;height:22px;border-radius:5px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;color:#0068ff;flex-shrink:0}
+
+/* LANGUAGE SWITCH */
+.hero{position:relative}
+.lang-switch{position:absolute;top:14px;right:16px;display:inline-flex;background:#ffffff1a;border:1px solid #ffffff40;border-radius:999px;padding:3px;gap:2px;z-index:5;font-family:'Segoe UI',system-ui,sans-serif}
+.lang-switch a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:1px;padding:4px 11px;border-radius:999px;opacity:.8;line-height:1.4}
+.lang-switch a:hover{opacity:1}
+.lang-switch a.on{background:#f4a300;color:#1a1a2e;opacity:1}
+#reader-view .lang-switch{position:static;float:right;background:#1a1a2e;border-color:#1a1a2e;margin-left:12px}
+@media(max-width:480px){.lang-switch{top:10px;right:10px}.lang-switch a{padding:3px 9px;font-size:11px}}
 </style>
 </head>
 <body>
 
 <div class="hero">
+  <div class="lang-switch" role="group" aria-label="Language / Ngôn ngữ"><a href="./" data-lang="vi" lang="vi" hreflang="vi" title="Tiếng Việt" class="on" aria-current="true">VI</a><a href="en/" data-lang="en" lang="en" hreflang="en" title="English">EN</a></div>
   <img class="hero-logo" src="oxy_logo.jpg" alt="Oxy" onerror="this.style.display='none'">
   <div class="hero-brand">@oxy_yourbreath</div>
   <h1 class="hero-title">Nhật ký tự học</h1>
@@ -2685,6 +2701,9 @@ document.body.style.webkitUserSelect='none';
 <script>
 (function(){function openHash(){var id=(location.hash||'').slice(1);if(!/^pe-/.test(id))return;var el=document.getElementById(id);if(!el)return;var p=el.parentElement;while(p){if(p.classList&&(p.classList.contains('subcat')||p.classList.contains('cat'))&&!p.classList.contains('open'))p.classList.add('open');p=p.parentElement;}if(!el.classList.contains('popen'))togglePost(id);setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'start'});},150);}
 window.addEventListener('load',openHash);window.addEventListener('hashchange',openHash);})();
+</script>
+<script>
+(function(){var L='vi';var sw=document.querySelector('.lang-switch');if(!sw)return;sw.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=a.getAttribute('data-lang');try{localStorage.setItem('oxy_lang',t);}catch(x){}if(t===L)return;var f=/learn_index\.html$/.test(location.pathname)?'learn_index.html':'';location.href=(L==='vi'?'en/':'../')+f+location.search+location.hash;});});var nav=document.querySelector('#reader-view .reader-nav');if(nav)nav.appendChild(sw);})();
 </script>
 </body>
 </html>
