@@ -1,0 +1,169 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="OXY_YOUR BREATH">
+<meta name="description" content="Che họ tên, số điện thoại, CCCD, số tài khoản, lương trong file Excel trước khi gửi cho Claude, ChatGPT, Gemini, rồi khôi phục tên thật từ kết quả AI. Miễn phí, chạy hoàn toàn trên máy."><meta name="theme-color" content="#1d6b19">
+<link rel="canonical" href="https://oxy611991.github.io/oxy-che-so/"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="OXY_YOUR BREATH"><meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Oxy Che Số: che dữ liệu Excel trước khi đưa cho AI"><meta property="og:description" content="Che họ tên, số điện thoại, CCCD, số tài khoản, lương trong file Excel trước khi gửi cho Claude, ChatGPT, Gemini, rồi khôi phục tên thật từ kết quả AI. Miễn phí, chạy hoàn toàn trên máy."><meta property="og:url" content="https://oxy611991.github.io/oxy-che-so/">
+<meta property="og:image" content="https://oxy611991.github.io/oxy-che-so/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<title>Oxy Che Số: che dữ liệu Excel trước khi đưa cho AI | Mask personal data in Excel before sending it to AI</title><style>
+:root{--g:#3DAA35;--gd:#23701e;--ink:#17261a;--mut:#5b6b5d;--bg:#f6faf5;--card:#fff;--line:#dbe8d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.65 "Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+body:before{content:"OXY_YOUR BREATH · @oxy_yourbreath · Oxy Che Số";position:fixed;top:45%;left:-10%;width:120%;text-align:center;
+ font-size:80px;font-weight:800;color:rgba(61,170,53,.045);transform:rotate(-24deg);pointer-events:none;z-index:0;white-space:nowrap}
+header{background:var(--g);color:#fff;position:relative;z-index:1}
+.hin{max-width:1040px;margin:auto;padding:24px 20px;display:flex;gap:18px;align-items:center}
+h1{margin:0;font-size:30px;line-height:1.2}.sub{opacity:.95;margin-top:4px}
+main{max-width:1040px;margin:auto;padding:10px 20px 90px;position:relative;z-index:1}
+nav.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+nav.toc ol{margin:6px 0 0;padding-left:22px;columns:2}nav.toc a{color:var(--gd);text-decoration:none}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 22px 18px;margin:18px 0}
+h2{color:var(--gd);border-bottom:2px solid var(--g);padding-bottom:6px;font-size:23px}
+h3{color:var(--ink);font-size:18px;margin-bottom:4px}
+.step{display:flex;gap:12px;margin:10px 0}.n{flex:0 0 32px;height:32px;border-radius:50%;background:var(--g);color:#fff;
+ font-weight:700;display:flex;align-items:center;justify-content:center}
+figure{margin:14px 0;text-align:center}figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;
+ box-shadow:0 4px 14px rgba(0,0,0,.08);-webkit-user-drag:none;user-select:none;cursor:zoom-in}
+figcaption{color:var(--mut);font-size:14px;margin-top:6px}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#eaf5e7}
+pre{background:#102014;color:#e9f7e6;padding:14px;border-radius:10px;overflow:auto;font:14px/1.5 Consolas,monospace;white-space:pre-wrap;position:relative}
+.cp{position:absolute;top:8px;right:8px;background:var(--g);color:#fff;border:0;border-radius:6px;padding:4px 10px;cursor:pointer}
+.tip,.warn,.ok{border-radius:10px;padding:10px 14px;margin:12px 0}.tip{background:#eef8ec;border-left:5px solid var(--g)}
+.warn{background:#fff6e5;border-left:5px solid #e0a100}.ok{background:#eaf3ff;border-left:5px solid #2a6fdb}
+kbd{background:#eef2ee;border:1px solid #c9d6c7;border-radius:5px;padding:1px 6px;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:12px 0}
+.cards div{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fbfef9}.cards b{color:var(--gd)}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:20px 140px 24px 20px;position:relative;z-index:1}
+#logo{position:fixed;right:16px;bottom:12px;width:110px;z-index:3;pointer-events:none;user-select:none}
+.hact{margin-left:auto;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.hact a{color:#fff;text-decoration:none;font-weight:600;white-space:nowrap}
+.btn{display:inline-block;background:#fff;color:var(--gd)!important;border-radius:10px;padding:9px 16px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn.g{background:var(--g);color:#fff!important}
+.dl{display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:linear-gradient(90deg,#eaf7e7,#fff);border:2px solid var(--g);border-radius:14px;padding:16px 20px;margin:18px 0}
+.dl .t{flex:1;min-width:240px}.dl .t b{font-size:19px;color:var(--gd)}
+.sub2{background:var(--card);border:1px dashed var(--g);border-radius:14px;padding:14px 18px;margin:18px 0}
+.sub2 form{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.sub2 input[type=email]{flex:1;min-width:220px;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:10px}
+.sub2 small{color:var(--mut)}
+.fol{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:18px 0;text-align:center}
+.fol div{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.fol a{background:#eaf5e7;color:var(--gd);border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:600}
+.fol a:hover{background:var(--g);color:#fff}
+.bar{height:10px;background:#e3eee0;border-radius:99px;overflow:hidden;margin:8px 0 4px}.bar i{display:block;height:100%;background:var(--g);width:0;transition:width .3s}
+nav.toc li.done a:after{content:" ✓";color:var(--g);font-weight:700}
+.mark{margin-top:14px;text-align:right}.mark button{background:#eaf5e7;border:1px solid var(--g);color:var(--gd);border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer}
+.mark button.on{background:var(--g);color:#fff}
+details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0;background:#fbfef9}details summary{font-weight:700;cursor:pointer;color:var(--gd)}
+#lb{position:fixed;inset:0;background:rgba(10,20,10,.86);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out;padding:16px}
+#lb img{max-width:96vw;max-height:92vh;border-radius:10px;background:#fff}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#173a17;color:#fff;padding:10px 18px;border-radius:10px;display:none;z-index:10}
+body.web{-webkit-user-select:none;user-select:none}
+@media (max-width:640px){.hin{flex-wrap:wrap}.hact{margin-left:0;align-items:flex-start;flex-direction:row;flex-wrap:wrap}h1{font-size:24px}nav.toc ol{columns:1}#logo{width:80px}footer{padding-right:96px}}
+@media print{body{display:none}}</style></head><body class="web"><header><div class="hin"><div>
+<h1>Oxy Che Số: che dữ liệu Excel trước khi đưa cho AI</h1><div class="sub">Miễn phí · chạy trên máy · không gửi file đi đâu · có cách lấy lại tên thật</div></div>
+<div class="hact"><a href="https://oxy611991.github.io/">← Trang chủ tự học</a><a class="btn" data-dl href="Oxy_Che_So_ban_chia_se.zip" download>⬇ Tải miễn phí</a></div></div></header>
+<main>
+<div class="dl"><div class="t"><b>Oxy Che Số bản 1.0 (24/12/2026)</b><br>Gồm OxyCheSo.html, file dữ liệu giả để thử, hướng dẫn đọc trước. Windows hoặc Mac, Chrome hoặc Edge.</div><a class="btn g" data-dl href="Oxy_Che_So_ban_chia_se.zip" download>⬇ Tải Oxy Che Số (zip)</a> <a class="btn" href="OxyCheSo.html" target="_blank" rel="noopener">Dùng ngay trên web</a> <a class="btn" data-dl data-msg="Đang tải hướng dẫn PDF" href="huong-dan-oxy-che-so.pdf" download>📄 Hướng dẫn PDF</a></div>
+<div class="sub2"><b>Nhận bản mới đầu tiên · Get the new version first</b><br>Oxy Che Số sẽ còn được cập nhật. Để lại email, khi có bản mới mình gửi link tải về cho bạn. Không bắt buộc: không điền vẫn tải bình thường.
+<form class="nhan"><input type="email" placeholder="Email của bạn" aria-label="Email"><button class="btn g" type="submit">Nhận tin · Notify me</button>
+<label style="width:100%"><input type="checkbox" checked> Mình đồng ý nhận email báo bản mới của Oxy Che Số. Chỉ dùng email này để báo bản mới, không gửi quảng cáo.</label></form><small class="kq"></small></div>
+<div class="fol"><b>Theo dõi OXY_YOUR BREATH · @oxy_yourbreath</b><div><a href="https://www.youtube.com/@oxy_yourbreath?sub_confirmation=1" target="_blank" rel="noopener" onclick="logEv('follow',{to:'YouTube'})">▶ YouTube</a><a href="https://www.tiktok.com/@oxy_yourbreath" target="_blank" rel="noopener" onclick="logEv('follow',{to:'TikTok'})">🎵 TikTok</a><a href="https://www.facebook.com/OxyYourBreath" target="_blank" rel="noopener" onclick="logEv('follow',{to:'Facebook'})">📘 Facebook</a><a href="https://oxy611991.github.io/shop/" target="_blank" rel="noopener" onclick="logEv('follow',{to:'Shop'})">🛍 Shop</a><a href="https://oxy611991.github.io/" target="_blank" rel="noopener" onclick="logEv('follow',{to:'học'})">📓 Blog tự học</a></div></div>
+<nav class="toc"><b>Mục lục</b><div class="bar"><i></i></div><small id="pct"></small><ol><li><a href="#tong-quan">Oxy Che Số làm gì</a></li><li><a href="#buoc-1">Bước 1. Tải và mở app</a></li><li><a href="#buoc-2">Bước 2. Chọn file, sheet và dòng tiêu đề</a></li><li><a href="#buoc-3">Bước 3. Xem lại cột nhạy cảm và cách che</a></li><li><a href="#buoc-4">Bước 4. Xem trước dòng gốc và dòng đã che</a></li><li><a href="#buoc-5">Bước 5. Xuất 2 file và gửi cho AI</a></li><li><a href="#khoi-phuc">Khôi phục tên thật từ kết quả AI</a></li><li><a href="#quy-tac">Bộ quy tắc theo loại file</a></li><li><a href="#meo">Mẹo dùng cho nhanh</a></li><li><a href="#faq">Câu hỏi thường gặp</a></li><li><a href="#loi">Lỗi thường gặp và cách xử lý</a></li><li><a href="#phap-ly">Pháp lý, giới hạn và giấy phép</a></li></ol></nav>
+<section id="tong-quan"><h2>Oxy Che Số làm gì</h2>
+
+<p>Mình hay nhờ AI tóm tắt bảng lương, soát sao kê, gom công nợ. Nhưng file thật thì có họ tên, số CCCD, số tài khoản, lương từng người. Đưa nguyên cho AI thì mình thấy không yên tâm. Oxy Che Số làm đúng một việc: che những ô đó trước khi bạn gửi, rồi lấy lại tên thật khi AI trả kết quả.</p>
+<div class="cards">
+<div><b>Che trong 5 bước</b><br>Chọn file Excel, app tự tìm cột nhạy cảm, bạn xem lại, bấm một nút ra file đã che.</div>
+<div><b>Khôi phục tên thật</b><br>AI trả bảng có mã KH_00001, NV_00001. Mở file khóa, app thay mã về tên thật.</div>
+<div><b>Không rời máy</b><br>Trang chạy trong trình duyệt, không gọi mạng, không gửi file đi đâu, không lưu dữ liệu.</div>
+<div><b>Miễn phí</b><br>Không cần tài khoản, không cần cài, không quảng cáo trong app.</div>
+</div>
+<p>Hợp với ai: kế toán, nhân sự, người bán hàng online, chủ hộ kinh doanh, bất kỳ ai có file Excel chứa thông tin người khác và muốn nhờ AI xử lý.</p>
+<div class="tip">Ảnh trong hướng dẫn này chụp từ app thật, dùng toàn bộ dữ liệu giả (tên Nguyễn Văn Mẫu, email @vidu.vn...).</div>
+</section><section id="buoc-1"><h2>Bước 1. Tải và mở app</h2>
+<div class="step"><div class="n">1</div><div>Bấm <b>Tải Oxy Che Số (zip)</b> ở đầu trang. File nhỏ, khoảng 0,4 MB.</div></div><div class="step"><div class="n">2</div><div>Giải nén: bấm chuột phải vào file zip, chọn <b>Extract All</b> (hoặc <b>Giải nén tại đây</b> nếu máy có WinRAR, 7-Zip).</div></div><div class="step"><div class="n">3</div><div>Bấm đúp <kbd>OxyCheSo.html</kbd>. Trang mở bằng Chrome hoặc Edge. Không cần cài gì thêm.</div></div><div class="step"><div class="n">4</div><div>Muốn thử trước khi dùng file thật: chọn file <kbd>Mau_du_lieu_gia.xlsx</kbd> có sẵn trong thư mục (3 sheet dữ liệu giả).</div></div><figure><img src="img/01_man_hinh_dau.jpg" alt="Màn hình đầu tiên: 4 thẻ Che dữ liệu, Khôi phục, Cài đặt quy tắc, Hướng dẫn" width="1280" height="860"><figcaption>Màn hình đầu tiên: 4 thẻ Che dữ liệu, Khôi phục, Cài đặt quy tắc, Hướng dẫn</figcaption></figure><div class="ok">Không muốn tải? Bấm <a href="OxyCheSo.html" target="_blank" rel="noopener">Dùng ngay trên web</a>. Trang này cũng chạy hoàn toàn trong trình duyệt của bạn: file Excel bạn chọn không được tải lên đâu cả. Muốn chắc hơn nữa thì tải về và dùng khi tắt mạng.</div>
+</section><section id="buoc-2"><h2>Bước 2. Chọn file, sheet và dòng tiêu đề</h2>
+<div class="step"><div class="n">1</div><div>Ở ô <b>1 Chọn file</b>, bấm <b>Choose File</b> và chọn file xlsx, xls hoặc csv. File nhiều sheet cũng được.</div></div><div class="step"><div class="n">2</div><div>Ở ô <b>2</b>, tick các sheet cần che. App tự đoán dòng tiêu đề (dòng có tên cột). Đoán sai thì sửa số dòng ngay bên cạnh.</div></div><div class="step"><div class="n">3</div><div>Cột <b>Tiêu đề đọc được</b> cho bạn xem app đang hiểu tên cột thế nào. Nếu thấy toàn chữ lạ, nghĩa là dòng tiêu đề chưa đúng.</div></div><figure><img src="img/02_chon_file.jpg" alt="Chọn file Excel và bộ quy tắc" width="1280" height="860"><figcaption>Chọn file Excel và bộ quy tắc</figcaption></figure><figure><img src="img/03_chon_sheet.jpg" alt="Chọn sheet và dòng tiêu đề: app đoán sẵn, bạn sửa được" width="1280" height="860"><figcaption>Chọn sheet và dòng tiêu đề: app đoán sẵn, bạn sửa được</figcaption></figure>
+</section><section id="buoc-3"><h2>Bước 3. Xem lại cột nhạy cảm và cách che</h2>
+
+<p>App nhận cột nhạy cảm theo tên cột (Họ tên, SĐT, CCCD, Số tài khoản...) và theo mẫu số liệu bên trong. Mỗi cột có sẵn kiểu và cách che. Bạn đổi được từng cột.</p><figure><img src="img/04_cot_nhay_cam.jpg" alt="Bảng cột: Kiểu, Cách che, Tiền tố mã và ô Nhận theo" width="1280" height="860"><figcaption>Bảng cột: Kiểu, Cách che, Tiền tố mã và ô Nhận theo</figcaption></figure>
+<table><tr><th>Cách che</th><th>Ví dụ</th><th>Hợp với</th></tr>
+<tr><td>Thay bằng mã nhất quán</td><td>Nguyễn Văn Mẫu → NV_00001</td><td>Họ tên, mã khách, mã nhân viên. Cùng một tên luôn ra cùng một mã ở mọi sheet.</td></tr>
+<tr><td>Che một phần</td><td>0901234567 → 090xxxx567, 001019000112 → ****0112</td><td>Số điện thoại, CCCD, số tài khoản, số BHXH, email</td></tr>
+<tr><td>Chỉ giữ năm</td><td>15/3/1985 → 1985</td><td>Ngày sinh</td></tr>
+<tr><td>Giữ tỉnh, thành</td><td>Số 1 đường Mẫu, Hà Nội → (đã che), Hà Nội</td><td>Địa chỉ</td></tr>
+<tr><td>Làm tròn đến triệu</td><td>15.250.000 → 15.000.000</td><td>Lương, thu nhập</td></tr>
+<tr><td>Giữ nguyên</td><td>Không đổi</td><td>Cột ngày giao dịch, số tiền cần AI tính chính xác</td></tr></table>
+<div class="tip">Cột mã số thuế doanh nghiệp mặc định giữ nguyên vì là thông tin công khai. Muốn che thì đổi cách che của cột đó.</div>
+<div class="warn">Cột có tên lạ (ví dụ "Người phụ trách") có thể không được nhận ra. Bạn lướt bảng này một lượt trước khi xuất.</div>
+</section><section id="buoc-4"><h2>Bước 4. Xem trước dòng gốc và dòng đã che</h2>
+
+<p>Mỗi dòng gốc nằm ngay trên dòng đã che, để bạn so bằng mắt. Cột <b>Mã dòng</b> được thêm ở đầu, dùng để ghép lại khi khôi phục. Dưới bảng có tổng số ô sẽ che.</p><figure><img src="img/05_xem_truoc.jpg" alt="Xem trước: dòng &quot;gốc&quot; và dòng đã che ngay bên dưới" width="1280" height="860"><figcaption>Xem trước: dòng &quot;gốc&quot; và dòng đã che ngay bên dưới</figcaption></figure>
+</section><section id="buoc-5"><h2>Bước 5. Xuất 2 file và gửi cho AI</h2>
+<div class="step"><div class="n">1</div><div>Gõ mật khẩu 2 lần (nên đặt). File khóa được mã hóa AES-256 bằng chính trình duyệt.</div></div><div class="step"><div class="n">2</div><div>Bấm <b>Tạo file đã che và file khóa</b>. Trình duyệt lưu 2 file vào thư mục Tải về (Downloads).</div></div><div class="step"><div class="n">3</div><div><b>…_DA_CHE.xlsx</b>: file này mới đưa cho AI. <b>…_FILE_KHOA.json</b>: giữ trên máy, không gửi cho ai, không đưa AI.</div></div><div class="step"><div class="n">4</div><div>Bấm <b>Chép câu dặn</b> rồi dán vào khung chat cùng file đã che, để AI giữ nguyên các mã.</div></div><figure><img src="img/06_xuat_file.jpg" alt="Xuất 2 file và câu dặn AI" width="1280" height="860"><figcaption>Xuất 2 file và câu dặn AI</figcaption></figure><p>Câu dặn app chép sẵn cho bạn:</p><pre><button class="cp" onclick="cp(this)">Chép</button>Mình gửi kèm một file đã che dữ liệu cá nhân trước khi đưa cho bạn. Các giá trị dạng KH_00001, NV_00001, DT_00001, MST_00001 là mã thay thế, không phải mã thật; số dạng 090xxxx567 hay ****9012 là số đã che một phần; địa chỉ chỉ còn tỉnh, thành; ngày sinh chỉ còn năm; lương đã làm tròn đến triệu. Khi trả kết quả, bạn giữ nguyên các mã thay thế, giữ nguyên cột 'Mã dòng' và tên các cột, không đoán hay tạo lại giá trị thật. Nếu xuất bảng, đặt cột 'Mã dòng' ở đầu bảng.</pre><div class="warn">Quên mật khẩu là không mở lại được file khóa. Mình hay ghi mật khẩu vào sổ tay giấy, không lưu chung thư mục với file khóa.</div>
+</section><section id="khoi-phuc"><h2>Khôi phục tên thật từ kết quả AI</h2>
+<div class="step"><div class="n">1</div><div>Bấm thẻ <b>2. Khôi phục từ file khóa</b>. Chọn file khóa, gõ mật khẩu, bấm <b>Mở</b>.</div></div><div class="step"><div class="n">2</div><div>Chọn file Excel hoặc CSV mà AI trả về. Hoặc dán thẳng câu trả lời của AI vào ô chữ.</div></div><div class="step"><div class="n">3</div><div>Bấm <b>Khôi phục giá trị thật</b>. Bảng có cột Mã dòng được trả về đúng từng ô. Chữ có mã KH_00001, NV_00001 được thay về tên thật.</div></div><div class="step"><div class="n">4</div><div>Bấm <b>Tải file đã khôi phục</b> hoặc <b>Chép kết quả</b>. Kết quả này có dữ liệu thật, chỉ lưu trên máy bạn.</div></div><figure><img src="img/07_khoi_phuc.jpg" alt="Mở file khóa và chọn kết quả AI trả về" width="1280" height="860"><figcaption>Mở file khóa và chọn kết quả AI trả về</figcaption></figure><figure><img src="img/08_ket_qua_khoi_phuc.jpg" alt="Kết quả đã khôi phục: tên thật quay lại đúng chỗ" width="1280" height="860"><figcaption>Kết quả đã khôi phục: tên thật quay lại đúng chỗ</figcaption></figure>
+</section><section id="quy-tac"><h2>Bộ quy tắc theo loại file</h2>
+
+<p>Mỗi loại file có cột khác nhau. Ở thẻ <b>3. Cài đặt quy tắc</b>, bạn thêm từ khóa tên cột, mẫu số liệu, cách che và tiền tố mã, rồi <b>Lưu thành bộ mới</b> (ví dụ: Sao kê, Lương, Công nợ). Lần sau chỉ cần chọn bộ ở Bước 2.</p><figure><img src="img/09_quy_tac.jpg" alt="Cài đặt quy tắc: mỗi dòng là một loại thông tin cần che" width="1280" height="860"><figcaption>Cài đặt quy tắc: mỗi dòng là một loại thông tin cần che</figcaption></figure>
+<div class="tip">Bộ quy tắc được nhớ trong trình duyệt và không chứa dữ liệu thật. Dùng ở máy khác thì bấm <b>Xuất quy tắc ra file</b> rồi mở lại ở máy kia.</div>
+</section><section id="meo"><h2>Mẹo dùng cho nhanh</h2>
+<ul>
+<li>Làm việc nhiều tháng với cùng danh sách nhân viên: tick <b>Dùng tiếp file khóa cũ</b> ở Bước 1, cùng một người sẽ ra cùng một mã như tháng trước. AI so tháng này với tháng trước dễ hơn hẳn.</li>
+<li>Chỉ cần AI tính tổng, đếm, lọc: để cột số tiền <b>Giữ nguyên</b>, che các cột tên và số định danh.</li>
+<li>Xóa bớt cột AI không cần trước khi chọn file. Ít cột thì ít thứ phải che.</li>
+<li>Đặt tên file khóa theo tháng, ví dụ Luong_11.26_FILE_KHOA.json, để khỏi lẫn.</li>
+<li>Xong việc thì đóng tab. Dữ liệu đang mở biến mất, không còn lại trong trình duyệt.</li></ul>
+</section><section id="faq"><h2>Câu hỏi thường gặp</h2>
+<details><summary>App có gửi file của tôi lên mạng không?</summary><p>Không. Trang chặn mọi kết nối mạng ngay trong mã (Content Security Policy chặn kết nối ra ngoài) và không lưu dữ liệu vào trình duyệt. Bạn có thể tắt Wi-Fi rồi dùng vẫn chạy bình thường.</p></details><details><summary>Dùng được với ChatGPT, Gemini không, hay chỉ Claude?</summary><p>Dùng được với mọi AI nhận file Excel hoặc chữ. Câu dặn viết chung, AI nào cũng hiểu.</p></details><details><summary>Có cần cài Excel không?</summary><p>Không. App tự đọc file Excel. Bạn chỉ cần Chrome hoặc Edge, trên Windows hay Mac đều được.</p></details><details><summary>Che xong AI có tính sai không?</summary><p>Số tiền, ngày, số lượng bạn để Giữ nguyên thì AI tính như file thật. Lương làm tròn đến triệu thì tổng sẽ chênh, nên khi cần tổng chính xác hãy để cột lương Giữ nguyên.</p></details><details><summary>AI đổi mã KH_00001 thành chữ khác thì sao?</summary><p>Phần đó sẽ không khôi phục được. Câu dặn đã nhắc AI giữ nguyên mã. Nếu AI vẫn đổi, bạn nhắc lại một câu: giữ nguyên các mã KH_, NV_ như trong file.</p></details><details><summary>Mất file khóa có lấy lại được không?</summary><p>Không. File khóa là nơi duy nhất nối mã với tên thật. Bạn nên sao lưu nó cùng chỗ với file gốc.</p></details><details><summary>Đây có phải là tư vấn pháp lý không?</summary><p>Không. App giúp bạn giảm thông tin cá nhân đưa ra ngoài. Việc có được dùng AI với dữ liệu đó hay không, bạn theo quy định nơi mình làm việc.</p></details><details><summary>Có mất phí không?</summary><p>Không. Miễn phí, chia sẻ cho mọi người. Bạn giữ nguyên logo và dòng bản quyền khi chia sẻ lại giúp mình.</p></details>
+</section><section id="loi"><h2>Lỗi thường gặp và cách xử lý</h2>
+<table><tr><th>Bạn thấy</th><th>Nguyên nhân</th><th>Cách xử lý</th></tr>
+<tr><td>Bấm đúp file html mà mở ra trình soạn thảo, hoặc trang trắng</td><td>Máy đặt mở .html bằng app khác, hoặc bạn mở ngay trong file zip</td><td>Giải nén trước. Bấm chuột phải OxyCheSo.html, chọn Open with, chọn Chrome hoặc Edge.</td></tr>
+<tr><td>Bảng cột toàn chữ lạ, không thấy Họ tên</td><td>Dòng tiêu đề chưa đúng</td><td>Sửa số ở cột Dòng tiêu đề (Bước 2) cho khớp dòng có tên cột.</td></tr>
+<tr><td>Một cột có tên người mà không bị che</td><td>Tên cột lạ, app không nhận ra</td><td>Đổi Kiểu của cột đó thành Họ tên ở Bước 3, hoặc thêm từ khóa ở thẻ Cài đặt quy tắc.</td></tr>
+<tr><td>Bấm Tạo file mà không thấy file đâu</td><td>Trình duyệt hỏi nơi lưu hoặc chặn tải nhiều file</td><td>Xem thư mục Tải về. Nếu trình duyệt báo chặn tải nhiều file, bấm Cho phép.</td></tr>
+<tr><td>Mở file khóa báo sai mật khẩu</td><td>Gõ sai, hoặc nhầm file khóa của lần khác</td><td>Kiểm tra phím Caps Lock, chọn đúng file khóa theo tên file đã che.</td></tr>
+<tr><td>Khôi phục được ít ô hơn số đã che</td><td>AI bỏ cột Mã dòng hoặc đổi mã</td><td>Nhờ AI xuất lại bảng có cột Mã dòng ở đầu. Phần chữ có mã KH_, NV_ vẫn được thay.</td></tr>
+<tr><td>File .xls rất cũ hoặc có mật khẩu không mở được</td><td>File bị khóa mở hoặc định dạng lạ</td><td>Mở bằng Excel, bỏ mật khẩu, lưu lại dạng .xlsx rồi chọn lại.</td></tr></table>
+</section><section id="phap-ly"><h2>Pháp lý, giới hạn và giấy phép</h2>
+
+<p>Ở Việt Nam, dữ liệu cá nhân được bảo vệ theo Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 (hiệu lực từ 01/01/2026) và Nghị định 356/2025/NĐ-CP (thay Nghị định 13/2023/NĐ-CP). Mình kiểm thông tin này ngày 24/12/2026 qua bản tin luật, chưa đọc toàn văn văn bản gốc. Phần này chỉ để tham khảo, không phải tư vấn pháp lý.</p>
+<ul><li>App chỉ che những gì nhận ra được. Bạn luôn là người xem lại lần cuối trước khi gửi.</li>
+<li>Ô ghi chú, diễn giải dài có thể còn tên người. Bạn đọc lướt hoặc đổi cột đó sang Họ tên để thay bằng mã.</li>
+<li>Thư viện đọc Excel: SheetJS Community Edition 0.18.5, giấy phép Apache 2.0, đóng gói sẵn trong trang.</li></ul><figure><img src="img/10_huong_dan.jpg" alt="Thẻ Hướng dẫn và pháp lý ngay trong app" width="1280" height="860"><figcaption>Thẻ Hướng dẫn và pháp lý ngay trong app</figcaption></figure>
+</section>
+<p style="text-align:center;color:var(--mut)">Oxy Che Số là công cụ miễn phí của OXY_YOUR BREATH. Bạn chia sẻ lại thoải mái, chỉ cần giữ nguyên logo và dòng bản quyền.</p>
+<div class="fol"><b>Theo dõi OXY_YOUR BREATH · @oxy_yourbreath</b><div><a href="https://www.youtube.com/@oxy_yourbreath?sub_confirmation=1" target="_blank" rel="noopener" onclick="logEv('follow',{to:'YouTube'})">▶ YouTube</a><a href="https://www.tiktok.com/@oxy_yourbreath" target="_blank" rel="noopener" onclick="logEv('follow',{to:'TikTok'})">🎵 TikTok</a><a href="https://www.facebook.com/OxyYourBreath" target="_blank" rel="noopener" onclick="logEv('follow',{to:'Facebook'})">📘 Facebook</a><a href="https://oxy611991.github.io/shop/" target="_blank" rel="noopener" onclick="logEv('follow',{to:'Shop'})">🛍 Shop</a><a href="https://oxy611991.github.io/" target="_blank" rel="noopener" onclick="logEv('follow',{to:'học'})">📓 Blog tự học</a></div></div>
+</main>
+<footer>© 2026 OXY_YOUR BREATH (@oxy_yourbreath). Bảo lưu mọi quyền. Không sao chép khi chưa được phép.</footer>
+<img id="logo" src="logo.png" alt="Oxy Your Breath">
+<div id="lb" onclick="this.style.display='none'"><img alt=""></div><div id="toast"></div>
+<script>
+const STATS="https://script.google.com/macros/s/AKfycbzZwJZ4WQpErOQMnB2Qsm0UrVa5NHB38bo354EFPLXEidwTyMtNDu_anoN4duOWUlDMQA/exec";
+const APP="oxycheso";
+// Ten su kien gui email dang ky nhan ban moi ve web app thong ke. Neu trang ToolVideo dang dung ten khac, sua dung 1 cho nay.
+const SU_KIEN_NHAN_TIN="subscribe";
+function logEv(ev,extra,big){try{const d=JSON.stringify(Object.assign({ev:ev,course:APP,app:APP,page:location.pathname,ref:document.referrer,ts:new Date().toISOString()},extra||{}));
+ if(!big&&navigator.sendBeacon)navigator.sendBeacon(STATS,d);else fetch(STATS,{method:'POST',mode:'no-cors',body:d})}catch(e){}}
+function toast(t){const x=document.getElementById('toast');x.textContent=t;x.style.display='block';clearTimeout(x._t);x._t=setTimeout(()=>x.style.display='none',2600)}
+const KEY=APP+'_guide_done',secs=[...document.querySelectorAll('main section[id]')];
+let done={};try{done=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+function paint(){let n=0;for(const s of secs){const on=!!done[s.id];n+=on;const b=s.querySelector('.mark button');b.className=on?'on':'';b.textContent=on?'✓ Đã xong mục này':'Đánh dấu đã xong mục này';
+ const li=document.querySelector('nav.toc a[href="#'+s.id+'"]');if(li)li.parentNode.classList.toggle('done',on)}
+ document.querySelector('.bar i').style.width=(100*n/secs.length)+'%';document.getElementById('pct').textContent=n+'/'+secs.length+' mục đã xong'}
+for(const s of secs){const d=document.createElement('div');d.className='mark';d.innerHTML='<button type="button"></button>';s.appendChild(d);
+ d.firstChild.onclick=()=>{done[s.id]=!done[s.id];try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}paint();
+  if(done[s.id]){logEv('module',{module:s.id});const i=secs.indexOf(s);if(i<secs.length-1){toast('Xong! Sang mục tiếp theo');secs[i+1].scrollIntoView()}else toast('Bạn đã xem hết hướng dẫn 🎉')}}}
+paint();
+for(const im of document.querySelectorAll('figure img'))im.onclick=()=>{const l=document.getElementById('lb');l.firstChild.src=im.src;l.style.display='flex'};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('lb').style.display='none';
+ if((e.ctrlKey||e.metaKey)&&['s','u','p'].includes(e.key.toLowerCase()))e.preventDefault()});
+const guard=e=>{if(!e.target.closest||!e.target.closest('input,textarea,pre'))e.preventDefault()};
+for(const ev of ['copy','cut','contextmenu','dragstart','selectstart'])document.addEventListener(ev,guard);
+for(const a of document.querySelectorAll('a[data-dl]'))a.addEventListener('click',()=>{logEv('download',{file:a.getAttribute('href')});toast(a.dataset.msg||'Đang tải. Xem Bước 1 bên dưới.')});
+for(const f of document.querySelectorAll('form.nhan')){f.onsubmit=e=>{e.preventDefault();const m=f.querySelector('input[type=email]').value.trim(),ok=f.querySelector('input[type=checkbox]').checked;
+ const o=f.parentNode.querySelector('.kq');if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(m)){o.textContent='Email chưa đúng, bạn kiểm tra lại giúp mình nhé.';return}
+ if(!ok){o.textContent='Bạn tick ô đồng ý nhận email báo bản mới giúp mình nhé.';return}
+ logEv(SU_KIEN_NHAN_TIN,{email:m,optin:true},true);o.textContent='✅ Đã đăng ký! Khi có bản mới, mình gửi link tải về email này. Bỏ nhận tin chỉ cần 1 lần bấm trong email.';f.reset()}}
+function cp(b){var t=b.parentNode.textContent.replace(/^(Chép|Đã chép)\s*/,"");navigator.clipboard.writeText(t).then(function(){b.textContent="Đã chép";setTimeout(function(){b.textContent="Chép"},1500)},function(){toast('Trình duyệt chặn chép, hãy chép tay')})}
+logEv('view');
+</script></body></html>

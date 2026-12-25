@@ -1,0 +1,16 @@
+{
+ "app": "oxycheso",
+ "ten": "Oxy Che Số",
+ "phien_ban": "1.0",
+ "ngay": "2026-12-24",
+ "link": "https://oxy611991.github.io/oxy-che-so/Oxy_Che_So_ban_chia_se.zip",
+ "trang": "https://oxy611991.github.io/oxy-che-so/",
+ "lich_su": [
+  {
+   "phien_ban": "1.0",
+   "ngay": "2026-12-24",
+   "thay_doi": "Bản chia sẻ đầu tiên: che họ tên, số điện thoại, CCCD, số tài khoản, email, địa chỉ, ngày sinh, lương trong Excel trước khi đưa cho AI, rồi khôi phục tên thật từ kết quả AI trả về. Chạy hoàn toàn trên máy, file khóa mã hóa bằng mật khẩu.",
+   "ghi_chu_ngan": []
+  }
+ ]
+}

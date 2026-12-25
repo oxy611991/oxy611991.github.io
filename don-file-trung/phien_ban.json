@@ -1,0 +1,16 @@
+{
+ "app": "donfiletrung",
+ "ten": "Dọn File Trùng",
+ "phien_ban": "1.2",
+ "ngay": "2026-12-24",
+ "link": "https://oxy611991.github.io/don-file-trung/DonFileTrung.zip",
+ "trang": "https://oxy611991.github.io/don-file-trung/",
+ "lich_su": [
+  {
+   "phien_ban": "1.2",
+   "ngay": "2026-12-24",
+   "thay_doi": "Bản chia sẻ đầu tiên: tìm file trùng y hệt và gần giống, gom file theo định dạng, gợi ý dọn rác tạm, sắp xếp file theo chủ đề có Hoàn tác. Chỉ chuyển vào Thùng rác, không bao giờ đụng tới dữ liệu đăng nhập của trình duyệt.",
+   "ghi_chu_ngan": []
+  }
+ ]
+}

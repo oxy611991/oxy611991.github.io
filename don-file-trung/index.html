@@ -1,0 +1,165 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="OXY_YOUR BREATH">
+<meta name="description" content="Tìm file trùng y hệt và gần giống, gợi ý dọn rác tạm, sắp xếp file theo chủ đề trên Windows. Chỉ chuyển vào Thùng rác, có Hoàn tác, luôn giữ dữ liệu đăng nhập trình duyệt. Miễn phí."><meta name="theme-color" content="#1d6b19">
+<link rel="canonical" href="https://oxy611991.github.io/don-file-trung/"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="OXY_YOUR BREATH"><meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Dọn File Trùng: tìm file trùng, dọn và sắp xếp máy tính"><meta property="og:description" content="Tìm file trùng y hệt và gần giống, gợi ý dọn rác tạm, sắp xếp file theo chủ đề trên Windows. Chỉ chuyển vào Thùng rác, có Hoàn tác, luôn giữ dữ liệu đăng nhập trình duyệt. Miễn phí."><meta property="og:url" content="https://oxy611991.github.io/don-file-trung/">
+<meta property="og:image" content="https://oxy611991.github.io/don-file-trung/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<title>Dọn File Trùng: tìm file trùng, dọn và sắp xếp máy tính | Find duplicate files, clean up and organize your Windows PC</title><style>
+:root{--g:#3DAA35;--gd:#23701e;--ink:#17261a;--mut:#5b6b5d;--bg:#f6faf5;--card:#fff;--line:#dbe8d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.65 "Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+body:before{content:"OXY_YOUR BREATH · @oxy_yourbreath · Dọn File Trùng";position:fixed;top:45%;left:-10%;width:120%;text-align:center;
+ font-size:80px;font-weight:800;color:rgba(61,170,53,.045);transform:rotate(-24deg);pointer-events:none;z-index:0;white-space:nowrap}
+header{background:var(--g);color:#fff;position:relative;z-index:1}
+.hin{max-width:1040px;margin:auto;padding:24px 20px;display:flex;gap:18px;align-items:center}
+h1{margin:0;font-size:30px;line-height:1.2}.sub{opacity:.95;margin-top:4px}
+main{max-width:1040px;margin:auto;padding:10px 20px 90px;position:relative;z-index:1}
+nav.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+nav.toc ol{margin:6px 0 0;padding-left:22px;columns:2}nav.toc a{color:var(--gd);text-decoration:none}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 22px 18px;margin:18px 0}
+h2{color:var(--gd);border-bottom:2px solid var(--g);padding-bottom:6px;font-size:23px}
+h3{color:var(--ink);font-size:18px;margin-bottom:4px}
+.step{display:flex;gap:12px;margin:10px 0}.n{flex:0 0 32px;height:32px;border-radius:50%;background:var(--g);color:#fff;
+ font-weight:700;display:flex;align-items:center;justify-content:center}
+figure{margin:14px 0;text-align:center}figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;
+ box-shadow:0 4px 14px rgba(0,0,0,.08);-webkit-user-drag:none;user-select:none;cursor:zoom-in}
+figcaption{color:var(--mut);font-size:14px;margin-top:6px}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#eaf5e7}
+pre{background:#102014;color:#e9f7e6;padding:14px;border-radius:10px;overflow:auto;font:14px/1.5 Consolas,monospace;white-space:pre-wrap;position:relative}
+.cp{position:absolute;top:8px;right:8px;background:var(--g);color:#fff;border:0;border-radius:6px;padding:4px 10px;cursor:pointer}
+.tip,.warn,.ok{border-radius:10px;padding:10px 14px;margin:12px 0}.tip{background:#eef8ec;border-left:5px solid var(--g)}
+.warn{background:#fff6e5;border-left:5px solid #e0a100}.ok{background:#eaf3ff;border-left:5px solid #2a6fdb}
+kbd{background:#eef2ee;border:1px solid #c9d6c7;border-radius:5px;padding:1px 6px;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:12px 0}
+.cards div{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fbfef9}.cards b{color:var(--gd)}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:20px 140px 24px 20px;position:relative;z-index:1}
+#logo{position:fixed;right:16px;bottom:12px;width:110px;z-index:3;pointer-events:none;user-select:none}
+.hact{margin-left:auto;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.hact a{color:#fff;text-decoration:none;font-weight:600;white-space:nowrap}
+.btn{display:inline-block;background:#fff;color:var(--gd)!important;border-radius:10px;padding:9px 16px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn.g{background:var(--g);color:#fff!important}
+.dl{display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:linear-gradient(90deg,#eaf7e7,#fff);border:2px solid var(--g);border-radius:14px;padding:16px 20px;margin:18px 0}
+.dl .t{flex:1;min-width:240px}.dl .t b{font-size:19px;color:var(--gd)}
+.sub2{background:var(--card);border:1px dashed var(--g);border-radius:14px;padding:14px 18px;margin:18px 0}
+.sub2 form{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.sub2 input[type=email]{flex:1;min-width:220px;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:10px}
+.sub2 small{color:var(--mut)}
+.fol{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:18px 0;text-align:center}
+.fol div{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.fol a{background:#eaf5e7;color:var(--gd);border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:600}
+.fol a:hover{background:var(--g);color:#fff}
+.bar{height:10px;background:#e3eee0;border-radius:99px;overflow:hidden;margin:8px 0 4px}.bar i{display:block;height:100%;background:var(--g);width:0;transition:width .3s}
+nav.toc li.done a:after{content:" ✓";color:var(--g);font-weight:700}
+.mark{margin-top:14px;text-align:right}.mark button{background:#eaf5e7;border:1px solid var(--g);color:var(--gd);border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer}
+.mark button.on{background:var(--g);color:#fff}
+details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0;background:#fbfef9}details summary{font-weight:700;cursor:pointer;color:var(--gd)}
+#lb{position:fixed;inset:0;background:rgba(10,20,10,.86);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out;padding:16px}
+#lb img{max-width:96vw;max-height:92vh;border-radius:10px;background:#fff}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#173a17;color:#fff;padding:10px 18px;border-radius:10px;display:none;z-index:10}
+body.web{-webkit-user-select:none;user-select:none}
+@media (max-width:640px){.hin{flex-wrap:wrap}.hact{margin-left:0;align-items:flex-start;flex-direction:row;flex-wrap:wrap}h1{font-size:24px}nav.toc ol{columns:1}#logo{width:80px}footer{padding-right:96px}}
+@media print{body{display:none}}</style></head><body class="web"><header><div class="hin"><div>
+<h1>Dọn File Trùng: tìm file trùng, dọn và sắp xếp máy tính</h1><div class="sub">Miễn phí · không bao giờ tự xoá · không đụng tới đăng nhập trình duyệt · có Hoàn tác</div></div>
+<div class="hact"><a href="https://oxy611991.github.io/">← Trang chủ tự học</a><a class="btn" data-dl href="DonFileTrung.zip" download>⬇ Tải miễn phí</a></div></div></header>
+<main>
+<div class="dl"><div class="t"><b>Dọn File Trùng bản 1.2 (24/12/2026)</b><br>Cho Windows 10, 11. Cần Python 3.11 trở lên (miễn phí). Gồm app, CHAY_APP.bat và hướng dẫn.</div><a class="btn g" data-dl href="DonFileTrung.zip" download>⬇ Tải Dọn File Trùng (zip)</a> <a class="btn" data-dl data-msg="Đang tải hướng dẫn PDF" href="huong-dan-don-file-trung.pdf" download>📄 Hướng dẫn PDF</a></div>
+<div class="sub2"><b>Nhận bản mới đầu tiên · Get the new version first</b><br>Dọn File Trùng sẽ còn được cập nhật. Để lại email, khi có bản mới mình gửi link tải về cho bạn. Không bắt buộc: không điền vẫn tải bình thường.
+<form class="nhan"><input type="email" placeholder="Email của bạn" aria-label="Email"><button class="btn g" type="submit">Nhận tin · Notify me</button>
+<label style="width:100%"><input type="checkbox" checked> Mình đồng ý nhận email báo bản mới của Dọn File Trùng. Chỉ dùng email này để báo bản mới, không gửi quảng cáo.</label></form><small class="kq"></small></div>
+<div class="fol"><b>Theo dõi OXY_YOUR BREATH · @oxy_yourbreath</b><div><a href="https://www.youtube.com/@oxy_yourbreath?sub_confirmation=1" target="_blank" rel="noopener" onclick="logEv('follow',{to:'YouTube'})">▶ YouTube</a><a href="https://www.tiktok.com/@oxy_yourbreath" target="_blank" rel="noopener" onclick="logEv('follow',{to:'TikTok'})">🎵 TikTok</a><a href="https://www.facebook.com/OxyYourBreath" target="_blank" rel="noopener" onclick="logEv('follow',{to:'Facebook'})">📘 Facebook</a><a href="https://oxy611991.github.io/shop/" target="_blank" rel="noopener" onclick="logEv('follow',{to:'Shop'})">🛍 Shop</a><a href="https://oxy611991.github.io/" target="_blank" rel="noopener" onclick="logEv('follow',{to:'học'})">📓 Blog tự học</a></div></div>
+<nav class="toc"><b>Mục lục</b><div class="bar"><i></i></div><small id="pct"></small><ol><li><a href="#tong-quan">Dọn File Trùng làm gì</a></li><li><a href="#cai-dat">Bước 1. Cài và mở app</a></li><li><a href="#quet">Bước 2. Chọn nơi quét và bấm Bắt đầu quét</a></li><li><a href="#trung">Bước 3. Xem file trùng y hệt</a></li><li><a href="#gan-giong">Bước 4. Xem file gần giống</a></li><li><a href="#dinh-dang">Bước 5. Xem theo định dạng và gợi ý khác</a></li><li><a href="#don">Bước 6. Chuyển vào Thùng rác</a></li><li><a href="#sap-xep">Sắp xếp file theo chủ đề</a></li><li><a href="#danh-muc">Danh mục, công ty và quy tắc của riêng bạn</a></li><li><a href="#meo">Mẹo dùng cho nhanh</a></li><li><a href="#faq">Câu hỏi thường gặp</a></li><li><a href="#loi">Lỗi thường gặp và cách xử lý</a></li></ol></nav>
+<section id="tong-quan"><h2>Dọn File Trùng làm gì</h2>
+
+<p>Ổ đĩa báo đầy, mở Downloads ra thì thấy ba bản "Bao cao quy 3", hai bản "(1)", mấy file cài đặt cũ và cả trăm ảnh chụp màn hình. Dọn tay thì sợ xoá nhầm. Dọn File Trùng tìm giúp bạn, gợi ý giữ bản nào, bỏ bản nào, và để bạn là người bấm cuối cùng.</p>
+<div class="cards">
+<div><b>Trùng y hệt</b><br>Giống từng byte, dù khác tên, khác thư mục. Mỗi nhóm giữ 1 bản.</div>
+<div><b>Gần giống</b><br>Ảnh thu nhỏ, nén lại, đổi đuôi; các bản "copy", "(1)", "v2", "final".</div>
+<div><b>Gợi ý dọn</b><br>Rác tạm, file tải dở, file cài đặt cũ, file nén đã giải nén, file rỗng, thư mục rỗng.</div>
+<div><b>Sắp xếp</b><br>Xếp file theo chủ đề, theo loại, ảnh theo năm tháng. Xem trước, có nút Hoàn tác.</div>
+</div>
+<div class="ok"><b>An toàn trước hết.</b> App không bao giờ tự xoá: file chỉ vào Thùng rác (Recycle Bin), lấy lại được. App luôn bỏ qua dữ liệu của Chrome, Cốc Cốc, Edge, Firefox, Brave, Opera (cookie, mật khẩu đã lưu, phiên đăng nhập), nên dọn xong bạn không bị đăng xuất khỏi website nào. Quy tắc này không tắt được.</div>
+<div class="tip">Ảnh trong hướng dẫn chụp từ app thật với một thư mục mẫu toàn file giả. Ảnh chụp trên máy thử nên chữ hơi khác Windows một chút.</div>
+</section><section id="cai-dat"><h2>Bước 1. Cài và mở app</h2>
+<div class="step"><div class="n">1</div><div>Máy cần <b>Python 3.11</b> trở lên. Chưa có thì tải miễn phí ở <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">python.org</a>. Khi cài, nhớ tick <b>Add python.exe to PATH</b>.</div></div><div class="step"><div class="n">2</div><div>Bấm <b>Tải Dọn File Trùng (zip)</b> ở đầu trang, rồi giải nén: chuột phải vào file zip, chọn <b>Extract All</b>. Nên để ở một chỗ cố định, ví dụ <kbd>D:\Apps\DonFileTrung</kbd>.</div></div><div class="step"><div class="n">3</div><div>Bấm đúp <kbd>CHAY_APP.bat</kbd>. Lần đầu app tự chuẩn bị khoảng 1 phút (cần mạng để cài Pillow và pypdf), rồi tạo lối tắt <b>Don File Trung</b> ngoài Desktop.</div></div><div class="step"><div class="n">4</div><div>Các lần sau bấm lối tắt ngoài Desktop là app mở ngay. Mẹo: kéo thả một thư mục vào CHAY_APP.bat, app mở ra và quét luôn thư mục đó.</div></div><figure><img src="img/01_man_hinh_dau.jpg" alt="Màn hình đầu: Bước 1 chọn nơi quét, Bước 2 xem gợi ý" width="1280" height="860"><figcaption>Màn hình đầu: Bước 1 chọn nơi quét, Bước 2 xem gợi ý</figcaption></figure>
+</section><section id="quet"><h2>Bước 2. Chọn nơi quét và bấm Bắt đầu quét</h2>
+<div class="step"><div class="n">1</div><div>Lần đầu app tự điền Downloads, Desktop, Documents, Pictures, Videos. Bấm <b>+ Thêm thư mục / ổ đĩa</b> để thêm, ví dụ cả ổ D:\.</div></div><div class="step"><div class="n">2</div><div>Để nguyên các ô tick: bỏ qua thư mục hệ thống, bỏ qua file ẩn, tìm ảnh gần giống, tìm bản sửa cùng tên.</div></div><div class="step"><div class="n">3</div><div>Bấm <b>Bắt đầu quét</b>. Lần quét sau nhanh hơn nhiều vì app nhớ kết quả cũ.</div></div><div class="step"><div class="n">4</div><div>Thẻ <b>Tổng quan</b> cho biết số file, dung lượng giải phóng được và mấy việc nên làm trước.</div></div><figure><img src="img/03_tong_quan.jpg" alt="Tổng quan sau khi quét: dung lượng giải phóng được, việc nên làm trước" width="1280" height="860"><figcaption>Tổng quan sau khi quét: dung lượng giải phóng được, việc nên làm trước</figcaption></figure>
+</section><section id="trung"><h2>Bước 3. Xem file trùng y hệt</h2>
+
+<p>Mỗi nhóm là các file giống hệt nhau. Bản <b style="color:#23701e">chữ xanh</b> được giữ, các bản <b style="color:#c0392b">chữ đỏ</b> đã chọn sẵn để bỏ. App ưu tiên giữ bản trong thư mục đã sắp xếp và chọn bỏ bản nằm ở Downloads, Desktop, Zalo Received Files.</p><figure><img src="img/04_trung_y_het.jpg" alt="Trùng y hệt: chữ xanh giữ, chữ đỏ đã chọn sẵn" width="1280" height="860"><figcaption>Trùng y hệt: chữ xanh giữ, chữ đỏ đã chọn sẵn</figcaption></figure>
+<ul><li>Bấm ô ☐ / ☑ ở cột Chọn để đổi. Bấm dòng nhóm để chọn hoặc bỏ cả nhóm.</li>
+<li>Muốn giữ bản khác: chuột phải vào file đó, chọn <b>Giữ file này, chọn xoá các bản còn lại trong nhóm</b>.</li>
+<li>Nhấp đúp để mở file, bấm <b>Mở thư mục</b> để xem file nằm ở đâu.</li></ul>
+</section><section id="gan-giong"><h2>Bước 4. Xem file gần giống</h2>
+
+<p>Ảnh đã nén lại, thu nhỏ, đổi đuôi, hoặc các bản sửa cùng tên. Phần này chỉ gợi ý, <b>không chọn sẵn</b>. Bạn bấm vào từng file để xem ảnh ở khung Xem nhanh rồi tự quyết.</p><figure><img src="img/05_gan_giong.jpg" alt="Gần giống: app giữ ảnh nét nhất, bản nhỏ hơn để bạn xem lại" width="1280" height="860"><figcaption>Gần giống: app giữ ảnh nét nhất, bản nhỏ hơn để bạn xem lại</figcaption></figure>
+</section><section id="dinh-dang"><h2>Bước 5. Xem theo định dạng và gợi ý khác</h2>
+
+<p>Thẻ <b>Theo định dạng</b> gom file thành Ảnh, Video, Word, Excel, PDF, File nén, File cài đặt... kèm dung lượng. Mở từng loại để thấy file lớn nhất trước.</p><figure><img src="img/06_theo_dinh_dang.jpg" alt="Theo định dạng: loại nào chiếm nhiều chỗ nhất" width="1280" height="860"><figcaption>Theo định dạng: loại nào chiếm nhiều chỗ nhất</figcaption></figure>
+<p>Thẻ <b>Gợi ý khác</b> có rác tạm (file ~$ của Office, file tải dở, Thumbs.db), file cài đặt cũ, file nén đã giải nén, file rỗng, thư mục rỗng, file lớn lâu không dùng. Phần chắc chắn đã chọn sẵn, phần còn lại để bạn xem.</p><figure><img src="img/07_goi_y_khac.jpg" alt="Gợi ý khác: rác tạm, file nén đã giải nén, file rỗng, thư mục rỗng" width="1280" height="860"><figcaption>Gợi ý khác: rác tạm, file nén đã giải nén, file rỗng, thư mục rỗng</figcaption></figure>
+</section><section id="don"><h2>Bước 6. Chuyển vào Thùng rác</h2>
+<div class="step"><div class="n">1</div><div>Thanh dưới cùng ghi số file và dung lượng đang chọn, ví dụ <b>Đã chọn 8 file · 233,5 KB</b>.</div></div><div class="step"><div class="n">2</div><div>Bấm <b>Chuyển file đã chọn vào Thùng rác</b>, đọc lại rồi bấm Yes. Nếu bạn lỡ chọn bỏ hết mọi bản của một nhóm, app hỏi thêm một lần.</div></div><div class="step"><div class="n">3</div><div>Lỡ tay: mở Recycle Bin, chuột phải vào file, chọn <b>Restore</b>. Mọi file đã chuyển đều được ghi lại trong thư mục nhat_ky của app.</div></div><div class="tip">Muốn giữ danh sách để xem sau: <b>Mở báo cáo (HTML)</b> hoặc <b>Xuất Excel (CSV)</b>.</div><div class="warn">File trên USB, thẻ nhớ, ổ mạng không có Thùng rác, nên app không xoá. Bạn tự xử lý nếu chắc chắn.</div>
+</section><section id="sap-xep"><h2>Sắp xếp file theo chủ đề</h2>
+
+<p>Quét xong, thẻ <b>Sắp xếp</b> tự lập kế hoạch. Chưa có gì bị di chuyển cho tới khi bạn bấm nút. App đọc tên file, tên thư mục cũ và nội dung Word, Excel, PDF ngay trên máy, rồi xếp vào thư mục như Công việc\Kế toán thuế\Chung\2026, Ảnh\Chụp màn hình\2026, Học tập\Ngoại ngữ.</p><figure><img src="img/08_sap_xep.jpg" alt="Sắp xếp: cây &quot;Sau khi xếp&quot;, cột Đang nằm ở và Vì sao" width="1280" height="860"><figcaption>Sắp xếp: cây &quot;Sau khi xếp&quot;, cột Đang nằm ở và Vì sao</figcaption></figure><div class="step"><div class="n">1</div><div>Xem cây <b>Sau khi xếp</b>: mỗi thư mục đích và các file sẽ vào đó.</div></div><div class="step"><div class="n">2</div><div>Bỏ tick file nào không muốn xếp. Xếp chưa đúng: chuột phải, chọn <b>Xếp vào danh mục</b>. App ghi nhớ để lần sau xếp đúng.</div></div><div class="step"><div class="n">3</div><div>Bấm <b>Sắp xếp ngay</b>. Nên đóng file đang mở trong Word, Excel trước.</div></div><div class="step"><div class="n">4</div><div>Muốn về như cũ: bấm <b>Hoàn tác lần sắp xếp gần nhất</b>.</div></div>
+<div class="tip">Chế độ <b>Gọn nhẹ</b> (mặc định) chỉ xếp file lẻ và thư mục tạm như "New folder". Thư mục bạn đã tự đặt tên thì để nguyên. Thư mục dự án, code, project Premiere, CapCut được giữ nguyên khối.</div>
+</section><section id="danh-muc"><h2>Danh mục, công ty và quy tắc của riêng bạn</h2>
+
+<p>Bấm <b>Danh mục và quy tắc...</b> trong thẻ Sắp xếp. Mỗi danh mục là một thư mục đích và các từ khoá. Thư mục đích dùng được <kbd>{cong_ty}</kbd>, <kbd>{nam}</kbd>, <kbd>{thang}</kbd>.</p><figure><img src="img/09_danh_muc.jpg" alt="Danh mục theo chủ đề: thêm, sửa từ khoá, đổi thứ tự ưu tiên" width="1280" height="860"><figcaption>Danh mục theo chủ đề: thêm, sửa từ khoá, đổi thứ tự ưu tiên</figcaption></figure>
+<ul><li>Thẻ <b>Công ty</b>: thêm tên các công ty bạn làm cùng và từ khoá nhận ra (tên viết tắt, mã số thuế). Chưa thêm thì file công việc vào thư mục "Chung".</li>
+<li>Thẻ <b>File không thuộc chủ đề nào</b>: đổi thư mục cho từng loại file.</li>
+<li><b>Khôi phục mặc định</b> để về như lúc mới cài.</li></ul>
+</section><section id="meo"><h2>Mẹo dùng cho nhanh</h2>
+<ul>
+<li>Lần đầu quét Downloads và Desktop trước. Hai chỗ này thường chiếm nhiều file trùng nhất.</li>
+<li>Thẻ Gần giống để dành lúc rảnh, vì cần nhìn từng ảnh.</li>
+<li>Đóng Word, Excel trước khi dọn để file đang mở không bị kẹt.</li>
+<li>Dọn xong và chắc chắn rồi thì tự Empty Recycle Bin. Thùng rác Windows có giới hạn dung lượng.</li>
+<li>Mỗi tháng quét lại một lần. Lần sau nhanh hơn nhiều vì app nhớ kết quả cũ.</li></ul>
+</section><section id="faq"><h2>Câu hỏi thường gặp</h2>
+<details><summary>App có tự xoá file của tôi không?</summary><p>Không. App chỉ gợi ý. Bạn chọn, bấm xác nhận, file mới vào Thùng rác và lấy lại được.</p></details><details><summary>Dọn xong có bị đăng xuất Facebook, Gmail không?</summary><p>Không. App luôn bỏ qua toàn bộ dữ liệu của trình duyệt (Chrome, Cốc Cốc, Edge, Firefox, Brave, Opera), kể cả khi bạn bỏ tick "Bỏ qua thư mục hệ thống".</p></details><details><summary>App có gửi file lên mạng không?</summary><p>Không. App đọc nội dung file ngay trên máy. Mạng chỉ cần cho lần mở đầu tiên, để cài 2 thư viện đọc ảnh và PDF.</p></details><details><summary>Máy Mac dùng được không?</summary><p>App làm cho Windows (dùng file .bat và Thùng rác của Windows). Mac chưa hỗ trợ.</p></details><details><summary>Quét cả ổ D có lâu không?</summary><p>Lần đầu tuỳ số file, có thể vài phút. Lần sau nhanh hơn nhiều vì app nhớ kết quả cũ. Bấm Dừng bất cứ lúc nào.</p></details><details><summary>Sắp xếp xong không ưng thì sao?</summary><p>Bấm Hoàn tác lần sắp xếp gần nhất. App đưa mọi file về đúng chỗ cũ và tạo lại thư mục đã xoá.</p></details><details><summary>Có mất phí không?</summary><p>Không. Miễn phí, chia sẻ cho mọi người. Bạn giữ nguyên logo và dòng bản quyền khi chia sẻ lại giúp mình.</p></details>
+</section><section id="loi"><h2>Lỗi thường gặp và cách xử lý</h2>
+<table><tr><th>Bạn thấy</th><th>Nguyên nhân</th><th>Cách xử lý</th></tr>
+<tr><td>Windows báo "Windows protected your PC" khi bấm CHAY_APP.bat</td><td>SmartScreen cảnh báo file .bat tải từ mạng</td><td>Bấm More info, rồi Run anyway. File .bat chỉ cài thư viện và mở app, bạn mở bằng Notepad để đọc trước được.</td></tr>
+<tr><td>Báo "Máy chưa có Python"</td><td>Chưa cài Python hoặc quên tick Add to PATH</td><td>Cài Python 3.11 trở lên ở python.org, tick Add python.exe to PATH, rồi bấm đúp lại CHAY_APP.bat.</td></tr>
+<tr><td>Báo thiếu phần giao diện tkinter</td><td>Lúc cài Python bỏ mất phần tcl/tk</td><td>Chạy lại bộ cài Python, chọn Modify, tick "tcl/tk and IDLE".</td></tr>
+<tr><td>Báo chưa giải nén</td><td>Bạn mở CHAY_APP.bat ngay trong file zip hoặc WinRAR</td><td>Giải nén ra thư mục trước, rồi bấm đúp CHAY_APP.bat trong thư mục đó.</td></tr>
+<tr><td>Cảnh báo chưa cài được thư viện</td><td>Lần đầu máy không có mạng</td><td>App vẫn chạy, chỉ tạm tắt tìm ảnh gần giống và đọc nội dung PDF. Lần sau có mạng, app tự cài lại.</td></tr>
+<tr><td>Bấm CHAY_APP.bat mà app không lên</td><td>Lỗi chưa rõ</td><td>Bấm XEM_LOI.bat, chụp màn hình cửa sổ đen. Muốn làm lại từ đầu: xoá thư mục .venv trong thư mục app rồi bấm CHAY_APP.bat.</td></tr>
+<tr><td>App báo file đã đổi, cần quét lại</td><td>File bị sửa sau khi quét</td><td>Bấm Bắt đầu quét lại. App bỏ qua file đó để an toàn.</td></tr></table>
+</section>
+<p style="text-align:center;color:var(--mut)">Dọn File Trùng là công cụ miễn phí của OXY_YOUR BREATH. Bạn chia sẻ lại thoải mái, chỉ cần giữ nguyên logo và dòng bản quyền.</p>
+<div class="fol"><b>Theo dõi OXY_YOUR BREATH · @oxy_yourbreath</b><div><a href="https://www.youtube.com/@oxy_yourbreath?sub_confirmation=1" target="_blank" rel="noopener" onclick="logEv('follow',{to:'YouTube'})">▶ YouTube</a><a href="https://www.tiktok.com/@oxy_yourbreath" target="_blank" rel="noopener" onclick="logEv('follow',{to:'TikTok'})">🎵 TikTok</a><a href="https://www.facebook.com/OxyYourBreath" target="_blank" rel="noopener" onclick="logEv('follow',{to:'Facebook'})">📘 Facebook</a><a href="https://oxy611991.github.io/shop/" target="_blank" rel="noopener" onclick="logEv('follow',{to:'Shop'})">🛍 Shop</a><a href="https://oxy611991.github.io/" target="_blank" rel="noopener" onclick="logEv('follow',{to:'học'})">📓 Blog tự học</a></div></div>
+</main>
+<footer>© 2026 OXY_YOUR BREATH (@oxy_yourbreath). Bảo lưu mọi quyền. Không sao chép khi chưa được phép.</footer>
+<img id="logo" src="logo.png" alt="Oxy Your Breath">
+<div id="lb" onclick="this.style.display='none'"><img alt=""></div><div id="toast"></div>
+<script>
+const STATS="https://script.google.com/macros/s/AKfycbzZwJZ4WQpErOQMnB2Qsm0UrVa5NHB38bo354EFPLXEidwTyMtNDu_anoN4duOWUlDMQA/exec";
+const APP="donfiletrung";
+// Ten su kien gui email dang ky nhan ban moi ve web app thong ke. Neu trang ToolVideo dang dung ten khac, sua dung 1 cho nay.
+const SU_KIEN_NHAN_TIN="subscribe";
+function logEv(ev,extra,big){try{const d=JSON.stringify(Object.assign({ev:ev,course:APP,app:APP,page:location.pathname,ref:document.referrer,ts:new Date().toISOString()},extra||{}));
+ if(!big&&navigator.sendBeacon)navigator.sendBeacon(STATS,d);else fetch(STATS,{method:'POST',mode:'no-cors',body:d})}catch(e){}}
+function toast(t){const x=document.getElementById('toast');x.textContent=t;x.style.display='block';clearTimeout(x._t);x._t=setTimeout(()=>x.style.display='none',2600)}
+const KEY=APP+'_guide_done',secs=[...document.querySelectorAll('main section[id]')];
+let done={};try{done=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+function paint(){let n=0;for(const s of secs){const on=!!done[s.id];n+=on;const b=s.querySelector('.mark button');b.className=on?'on':'';b.textContent=on?'✓ Đã xong mục này':'Đánh dấu đã xong mục này';
+ const li=document.querySelector('nav.toc a[href="#'+s.id+'"]');if(li)li.parentNode.classList.toggle('done',on)}
+ document.querySelector('.bar i').style.width=(100*n/secs.length)+'%';document.getElementById('pct').textContent=n+'/'+secs.length+' mục đã xong'}
+for(const s of secs){const d=document.createElement('div');d.className='mark';d.innerHTML='<button type="button"></button>';s.appendChild(d);
+ d.firstChild.onclick=()=>{done[s.id]=!done[s.id];try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}paint();
+  if(done[s.id]){logEv('module',{module:s.id});const i=secs.indexOf(s);if(i<secs.length-1){toast('Xong! Sang mục tiếp theo');secs[i+1].scrollIntoView()}else toast('Bạn đã xem hết hướng dẫn 🎉')}}}
+paint();
+for(const im of document.querySelectorAll('figure img'))im.onclick=()=>{const l=document.getElementById('lb');l.firstChild.src=im.src;l.style.display='flex'};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('lb').style.display='none';
+ if((e.ctrlKey||e.metaKey)&&['s','u','p'].includes(e.key.toLowerCase()))e.preventDefault()});
+const guard=e=>{if(!e.target.closest||!e.target.closest('input,textarea,pre'))e.preventDefault()};
+for(const ev of ['copy','cut','contextmenu','dragstart','selectstart'])document.addEventListener(ev,guard);
+for(const a of document.querySelectorAll('a[data-dl]'))a.addEventListener('click',()=>{logEv('download',{file:a.getAttribute('href')});toast(a.dataset.msg||'Đang tải. Xem Bước 1 bên dưới.')});
+for(const f of document.querySelectorAll('form.nhan')){f.onsubmit=e=>{e.preventDefault();const m=f.querySelector('input[type=email]').value.trim(),ok=f.querySelector('input[type=checkbox]').checked;
+ const o=f.parentNode.querySelector('.kq');if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(m)){o.textContent='Email chưa đúng, bạn kiểm tra lại giúp mình nhé.';return}
+ if(!ok){o.textContent='Bạn tick ô đồng ý nhận email báo bản mới giúp mình nhé.';return}
+ logEv(SU_KIEN_NHAN_TIN,{email:m,optin:true},true);o.textContent='✅ Đã đăng ký! Khi có bản mới, mình gửi link tải về email này. Bỏ nhận tin chỉ cần 1 lần bấm trong email.';f.reset()}}
+function cp(b){var t=b.parentNode.textContent.replace(/^(Chép|Đã chép)\s*/,"");navigator.clipboard.writeText(t).then(function(){b.textContent="Đã chép";setTimeout(function(){b.textContent="Chép"},1500)},function(){toast('Trình duyệt chặn chép, hãy chép tay')})}
+logEv('view');
+</script></body></html>
