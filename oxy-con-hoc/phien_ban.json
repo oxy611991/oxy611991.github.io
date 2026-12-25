@@ -1,0 +1,16 @@
+{
+ "app": "oxyconhoc",
+ "ten": "Oxy: Con học mỗi ngày",
+ "phien_ban": "1.0.0",
+ "ngay": "2026-12-24",
+ "link": "https://oxy611991.github.io/oxy-con-hoc/",
+ "trang": "https://oxy611991.github.io/oxy-con-hoc/huong-dan/",
+ "lich_su": [
+  {
+   "phien_ban": "1.0.0",
+   "ngay": "2026-12-24",
+   "thay_doi": "Bản đầu tiên: lịch học tuần, tháng lặp lại; màn Hôm nay chữ to để con tự tick; 4 thói quen và chuỗi ngày; phút tiếng Anh theo 7 kỹ năng; sổ từ vựng che nghĩa, ôn theo hộp; 24 truyện tiếng Anh tự soạn theo 8 mức, đọc to, câu hỏi, sao thưởng; tổng kết tuần, tháng, năm, ảnh báo cáo; sao lưu một file; chạy khi mất mạng.",
+   "ghi_chu_ngan": ["Bản đầu tiên của Oxy: Con học mỗi ngày, miễn phí, dữ liệu chỉ nằm trên máy bạn."]
+  }
+ ]
+}

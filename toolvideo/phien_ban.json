@@ -1,11 +1,66 @@
 {
  "app": "toolvideo",
  "ten": "ToolVideo",
- "phien_ban": "1.14.4",
- "ngay": "2026-12-16",
- "link": "https://oxy611991.github.io/toolvideo/ban-moi/1b71970648be429c/ToolVideo-1.14.4.zip",
+ "phien_ban": "1.24",
+ "ngay": "2026-12-24",
+ "link": "https://oxy611991.github.io/toolvideo/ban-moi/4da94e2bd237fa22/ToolVideo-1.24.zip",
  "trang": "https://oxy611991.github.io/toolvideo/",
  "lich_su": [
+  {
+   "phien_ban": "1.24",
+   "ngay": "2026-12-24",
+   "thay_doi": "Mục mới 🎞 Mẫu video (nút ở thanh trên cùng và ở hàng nút của mọi mục): 8 mẫu riêng của Oxy, vẽ bằng code, không chép tranh, chữ, màu hay giao diện app của ai. T-01 Chuỗi bài đăng dịch, chữ chạy (khung bảng tin của Oxy: avatar tròn, tên, giờ, khối Dịch bởi Oxy, 2 đến 4 bình luận, chữ to có viền, cuộn chậm). T-02 Ngày đầu và bây giờ (2 đến 4 cảnh nối theo nhịp, chữ nhỏ giữa khung tiếng Việt, Anh hoặc Trung). T-03 Câu chữ mờ trên màn hình laptop (chữ cuộn nghiêng, dòng đang đọc sáng rõ, dòng khác mờ; đổi góc, tốc độ; nền laptop app tự vẽ hoặc clip của bạn). T-04 Màn hình phần mềm làm nhạc (ghép clip quay LMMS, BandLab với nhạc tự soạn, hoặc màn hình làm nhạc app tự vẽ chạy theo bài thật, tên bài góc trên). T-05 Lưới tranh người que lời khuyên (tiêu đề 3 dòng xanh Oxy phối vàng, tranh người que, câu tóm ý; ra cả ảnh 4:5 từng thẻ và short 9:16 chuyển động nhẹ). T-06 Thẻ tập podcast What if (ảnh bìa câu hỏi, lời đọc giọng Mỹ Kokoro, hình minh hoạ tự vẽ, số liệu kèm nguồn). Hoạt hình người que Oxy (Mẹ khăn xanh, Bố kính tròn, Con nơ vàng, Bà chống gậy; 13 tư thế: đi, nói, ôm, chỉ tay, vẫy tay...; 6 bối cảnh: phòng khách, bếp, bàn học, văn phòng, bệnh viện, ngoài phố; 15 đồ vật, có hộp dán nhãn để sản phẩm xuất hiện tự nhiên; bong bóng lời thoại, phụ đề, câu chốt). 2 video trên dưới so sánh (nhãn Trước, Sau; giữ tiếng video trên, dưới, cả hai hoặc tắt; dài theo video ngắn hay dài; lấp đầy hoặc vừa khung). Mỗi mẫu 3 biến thể khác bố cục, nhịp, font; Tự chọn lấy biến thể ít dùng gần đây cùng mẫu cùng kênh; chữ giống video mẫu trước trên 60% thì ghi [Hàng loạt] trong caption và file kiem_tra_hang_loat.txt. Mọi video: dải thương hiệu 1,4 giây đầu (nội dung hiện ngay từ giây 0), giữa và cuối có lời mời Thích, Chia sẻ, Đăng ký, logo kênh nền trong suốt góc dưới bên phải kèm tên kênh của bạn, chữ mờ chống sao chép, nối video follow của kênh ở cuối, độ to -14 LUFS khi có tiếng. Không đổi màu, không làm nét ảnh và clip gốc (chỉ thu phóng, cắt khung). Nhạc: Không nhạc (thêm âm thanh trong app khi đăng), nhạc app tự soạn hoặc thư mục nhac_nen\\AN_TOAN. Mỗi video ra thư mục 2_THANH_PHAM\\MAU_VIDEO\\<mã>: .mp4 1080x1920, ảnh bìa, [mã]-Caption.txt 3 nền tảng theo SOP 11.23, video.json, nhac_da_dung.txt, nhat_ky.txt. Video mẫu chạy thử có sẵn ở 1_DAU_VAO\\MAU_VIDEO (app tự ghi lần đầu mở). Thêm XUAT_MAU_VIDEO.bat (xuất cả thư mục). Các mục cũ giữ nguyên. Kèm bản sửa 1.23.1: lỗi lúc mở app hiện hộp báo tiếng Việt kèm cách sửa (không còn tắt im lặng), thêm XEM_LOI.bat, CAP_NHAT.bat hỏi lại nếu kéo nhầm loại bản.",
+   "ghi_chu_ngan": [
+    "Mục mới Mẫu video: 8 mẫu dựng sẵn, điền chữ là ra video 9:16 có logo, caption 3 nền tảng.",
+    "Chuỗi bài đăng dịch chữ chạy, Ngày đầu và bây giờ, Câu chữ mờ trên laptop, Màn hình làm nhạc.",
+    "Lưới tranh người que lời khuyên (ra cả ảnh 4:5) và thẻ tập podcast What if có lời đọc giọng Mỹ.",
+    "Hoạt hình người que: 6 nhân vật, 13 tư thế, 6 bối cảnh, bong bóng lời thoại, phụ đề.",
+    "Chế độ 2 video trên dưới để so sánh trước và sau, giữ nguyên màu cả hai video.",
+    "Mỗi mẫu 3 biến thể bố cục, nhịp, font; app tự đổi biến thể để video không trông như làm hàng loạt.",
+    "App mở lỗi thì báo rõ cách sửa thay vì tắt im lặng; thêm XEM_LOI.bat để xem lỗi."
+   ]
+  },
+  {
+   "phien_ban": "1.23",
+   "ngay": "2026-12-24",
+   "thay_doi": "Bản chia sẻ mới, gộp các cải tiến từ 1.16 đến 1.23. Tránh bị nhận bản quyền nhạc: app chỉ dùng nhạc tự soạn và bài trong thư mục mới nhac_nen\\AN_TOAN (bài bạn đã kiểm tra giấy phép, vd YouTube Audio Library không cần ghi công; đọc DOC_TRUOC.txt trong đó); bài chưa rõ nguồn app không dùng, tự thay bằng nhạc tự soạn và ghi vào CẦN XEM LẠI (tắt ở Cài đặt > Âm thanh > Chỉ dùng nhạc an toàn). Clip fan edit (clip không phải bạn quay): mặc định Giữ lời nói, bỏ nhạc, app tách lời khỏi nhạc bằng Demucs (miễn phí, chạy trên máy; nút Cài bộ tách lời khỏi nhạc trong Cài đặt > Âm thanh), chưa cài thì app bỏ hết tiếng gốc cho an toàn. Mỗi video có file nhac_da_dung.txt ghi bài nhạc nào, nguồn nào. Không dùng mẹo đánh lừa hệ thống bản quyền (đổi cao độ, tốc độ, lật hình). Không đổi màu, logo vẫn góc dưới bên phải.",
+   "ghi_chu_ngan": [
+    "Mục mới Hoạt hình tiếng Anh: AI viết kịch bản, vẽ tay hoặc người que, giọng Mỹ miễn phí, ra cả video 16:9 và short.",
+    "Danh sách chung: ghi nhiều video mọi thể loại ngay trong app hoặc trong Excel, bấm Chạy là app làm lần lượt.",
+    "Nhạc nền app tự soạn riêng cho từng video, dùng được khi bật kiếm tiền.",
+    "Tránh bị nhận bản quyền nhạc: app chỉ dùng nhạc an toàn, clip không phải bạn quay được bỏ nhạc và giữ lời nói.",
+    "Chống làm hàng loạt: app báo khi video mới quá giống video trước cùng kênh và gợi ý cách sửa.",
+    "Caption tự viết từ chính nội dung video, thêm nút Chỉ làm lại caption cho video đã xuất.",
+    "Kết nối Gemini miễn phí chỉ bằng một nút bấm.",
+    "Video ghép clip tự có phụ đề tiếng Anh dịch từ lời trong clip."
+   ]
+  },
+  {
+   "phien_ban": "1.15.1",
+   "ngay": "2026-12-18",
+   "thay_doi": "Sửa lỗi sau khi cài 1.15 mọi video đã làm xong ở bản cũ đều hiện \"Đã sửa, chờ xuất lại\": app không còn so cài đặt chung và chỗ đặt thư mục app, chỉ xét file trong thư mục từng video, nên video xong ở bản cũ vẫn là Xong, chỉ video bạn sửa trong cửa sổ Chỉnh sửa (hoặc thêm, đổi clip) mới hiện Đã sửa. Đổi cài đặt chung không làm video đã xong bị làm lại; muốn dựng lại thì chọn video rồi bấm ↻ Làm lại video đã chọn, hoặc tick \"Làm lại cả video đã xong\". Mỗi mục trên cùng (Từ ý tưởng, Từ video có sẵn, Hàng loạt, Video dài 16:9) chỉ hiện đúng loại video của mục đó, số video ở đầu danh sách đếm theo mục; dấu tick giữ riêng từng video khi chuyển mục. Nút chạy đổi thành \"▶ CHẠY · Xuất video chưa xong\" (không tick gì: làm các video chưa xong của mục đang mở) và \"▶ CHẠY · Xuất N video đã chọn\" khi có tick. Video vừa tạo tự mở đúng mục của nó.",
+   "ghi_chu_ngan": [
+    "Video đã làm xong ở bản cũ vẫn giữ trạng thái Xong, không bị đòi làm lại sau khi cập nhật."
+   ]
+  },
+  {
+   "phien_ban": "1.15",
+   "ngay": "2026-12-18",
+   "thay_doi": "Giao diện mới theo mẫu Oxy: trên cùng 4 cách làm (Từ ý tưởng, Từ video có sẵn, Hàng loạt, Video dài 16:9), bên trái Cài đặt chia nhóm bấm để mở hoặc thu gọn, giữa là danh sách video có ô chọn và trạng thái (Chờ, Cần xem lại, Xong, Lỗi kèm nút Thử lại), bên phải xem trước khung điện thoại, dưới cùng nút Xuất N video. Cửa sổ ✎ Chỉnh sửa video kiểu CapCut: bàn cắt kéo thả đổi chỗ cảnh, kéo mép để cắt dài ngắn, tốc độ từng cảnh (0,5 đến 3 lần), tách cảnh, nhân đôi, bỏ cảnh; 9 bộ lọc và các mức làm đẹp (mặc định Gốc: không đổi màu, không làm nét); chữ, sticker có sẵn hoặc ảnh của bạn, kéo trên khung xem trước; âm thanh (to nhỏ giọng, đổi hoặc tắt nhạc, hiệu ứng); phụ đề chạy theo lời nói với 9 kiểu có sẵn và chỉnh font, cỡ, nét, màu, viền, nền, vị trí, sửa chữ từng câu; bật tắt riêng phụ đề, tiêu đề, nhãn, chữ thêm, sticker, tắt không mất, bật lại về như cũ; Bỏ màn kết 1 chạm; Hoàn tác, Làm lại, tự lưu. Tự cắt khoảng lặng, nói vấp, nói lặp, câu nói lại (giữ lần sau), câu bỏ dở cho video tiếng gốc, giọng tự thu và video dài; thẻ Cắt vấp liệt kê từng chỗ, bấm Lấy lại là có ngay, Nghe để nghe thử. Sửa lời: bấm chữ nói lỗi để bỏ khỏi bản thu. Mọi chỉnh sửa lưu trong video.json (mục bien_tap); video đã xong không tự làm lại, video nào bạn sửa thì bấm Xuất. Nghe chỗ vấp và hiện từng chữ cần faster-whisper (đã có khi cài phụ đề tự động), chưa có thì app chỉ cắt khoảng lặng.",
+   "ghi_chu_ngan": [
+    "Giao diện mới: chọn cách làm ngay trên cùng, xem trước khung điện thoại, nút Xuất ở góc dưới.",
+    "Cửa sổ Chỉnh sửa video kiểu CapCut: kéo đổi chỗ cảnh, cắt, tốc độ, phụ đề, chữ, sticker, bộ lọc.",
+    "Tự cắt khoảng lặng, nói vấp, nói lặp; tiếc câu nào thì bấm Lấy lại."
+   ]
+  },
+  {
+   "phien_ban": "1.14.5",
+   "ngay": "2026-12-18",
+   "thay_doi": "Ghép clip của bạn (fan edit, không lời đọc, không chọn phong cách): video giữ đủ độ dài tất cả clip theo đúng thứ tự (trước đây chỉ còn khoảng 8 giây theo độ dài chữ tiêu đề, hoặc mỗi clip bị cắt còn 8 giây) và giữ tiếng gốc của từng clip (trước đây video im lặng, -70 LUFS). Không chèn nhạc nền đè lên tiếng clip, muốn thêm nhạc thì đặt \"nhac_khi_ghep_clip\": true. Logo mặc định nền trong suốt (tự xoá nền trắng) và luôn ở góc dưới bên phải, trên video ngắn, ảnh bìa, video dài, ảnh thumbnail và short bản cho bố mẹ. Không đổi màu, không làm nét. Video đã xong không tự làm lại: bấm ↻ Làm lại 1 video cho video cần làm lại.",
+   "ghi_chu_ngan": [
+    "Ghép clip giữ đủ độ dài và tiếng gốc từng clip; logo nền trong suốt ở góc dưới bên phải."
+   ]
+  },
   {
    "phien_ban": "1.14.4",
    "ngay": "2026-12-16",
