@@ -150,7 +150,7 @@ function vSync(el){
 }
 /* ---- giới thiệu, dữ liệu mẫu ---- */
 function vAbout(el){
- el.innerHTML=`<div class="card flat stack"><div class="row"><img src="img/logo.png" alt="Oxy" style="height:44px"><div><b>${O.SHARE?'Oxy: Con học mỗi ngày':'Oxy Hub'} ${O.VER}</b><div class="small mut">© 2026 OXY_YOUR BREATH · @oxy_yourbreath</div></div></div>
+ el.innerHTML=`<div class="card flat stack"><div class="row"><img src="img/logo.png" alt="Oxy" style="height:44px"><div><b>${O.SHARE?'Con học mỗi ngày':'Oxy Hub'} ${O.VER}</b><div class="small mut">© 2026 OXY_YOUR BREATH · @oxy_yourbreath</div></div></div>
  <p class="small">${O.SHARE?'App miễn phí cho bố mẹ theo dõi lịch học, việc hằng ngày và tiếng Anh của con.':'Một app cho việc của mình, việc học của con và việc tự học.'} Mọi dữ liệu chỉ nằm trong trình duyệt của máy này và trong file sao lưu bạn tự xuất. App không có tài khoản, không thu thập dữ liệu.</p>
  <p class="small">Cài ra màn hình chính: iPhone mở bằng Safari, bấm nút Chia sẻ, chọn Thêm vào MH chính. Android hoặc máy tính mở bằng Chrome, Edge, bấm Cài đặt ứng dụng. Mở một lần khi có mạng, sau đó dùng được cả khi mất mạng.</p>${O.SHARE?'<a class="btn sm" href="huong-dan/" target="_blank" rel="noopener">Xem hướng dẫn có hình</a>':''}</div>
  <div class="card flat stack" style="margin-top:12px"><h3>Thử với dữ liệu mẫu</h3><p class="small">Muốn xem app chạy thế nào trước khi nhập thật, bạn bấm nút dưới. App tự tải bản hiện tại về trước, rồi nạp dữ liệu mẫu với tên giả.</p><div class="row"><button class="btn" data-demo>Nạp dữ liệu mẫu</button><button class="btn d" data-reset>Xóa sạch, bắt đầu lại</button></div></div>`;
