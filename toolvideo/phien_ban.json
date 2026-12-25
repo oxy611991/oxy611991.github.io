@@ -1,11 +1,24 @@
 {
  "app": "toolvideo",
  "ten": "ToolVideo",
- "phien_ban": "1.24",
- "ngay": "2026-12-24",
- "link": "https://oxy611991.github.io/toolvideo/ban-moi/4da94e2bd237fa22/ToolVideo-1.24.zip",
+ "phien_ban": "1.24.1",
+ "ngay": "2026-12-25",
+ "link": "https://oxy611991.github.io/toolvideo/ban-moi/a876e9df8376f3d5/ToolVideo-1.24.1.zip",
  "trang": "https://oxy611991.github.io/toolvideo/",
  "lich_su": [
+  {
+   "phien_ban": "1.24.1",
+   "ngay": "2026-12-25",
+   "thay_doi": "Mục Từ video có sẵn làm đúng như bạn chọn. Bấm ▶ CHẠY, ▷ Xem thử 10 giây hoặc ↻ Làm lại là hiện bảng Chọn cách làm video: 1. Phong cách (45 kiểu, có ảnh mẫu, mô tả, hợp với clip nào; có ô tìm; hoặc Không phong cách, hoặc Tự chọn). 2. Độ dài: Giữ nguyên độ dài clip (không cắt gì) hoặc Cho cắt (tick khoảng lặng, nói vấp ờ ừm, cắt thành cảnh ngắn theo phong cách và nhạc). 3. Giọng đọc: Không thêm giọng (giữ tiếng gốc của clip), Giọng của tôi, Giọng AI có sẵn, Giọng tôi tự thu. 4. Nhạc nền: không thêm hoặc thêm nhỏ (nhạc an toàn). 5. Phụ đề theo lời nói. Chọn 1 lần cho cả lượt chạy, hoặc Đổi riêng từng video. Lựa chọn ghi vào video.json và đứng trên mẫu, phong cách, Cài đặt, nên không phải vào Cài đặt bỏ tick từng mục. Mặc định: không phong cách, giữ nguyên độ dài, không thêm giọng, không thêm nhạc, không chèn tiếng vút, giữ tiếng gốc không lọc, giữ màu gốc. Sửa lỗi: mẫu Video chung và Review tự đặt Kiểu giọng Tự chọn nên đè lên Cài đặt, máy đã cài giọng của tôi là app tự lồng giọng đọc chữ trong video; cắt khoảng lặng và cắt nói vấp bật sẵn cho mọi clip; chọn phong cách là clip bị chia thành cảnh 2 đến 3 giây, mỗi clip tối đa 8 giây. Nay Giữ nguyên độ dài thì mỗi clip chạy trọn theo thứ tự, phong cách chỉ thêm hiệu ứng và chữ lên trên; có giọng đọc thì video dài bằng clip hoặc lời đọc, bên nào dài hơn (hình giữ khung cuối, không lặp clip). Video dài 16:9, Hoạt hình, Hàng loạt, Mẫu video giữ nguyên. Logo vẫn góc dưới bên phải.",
+   "ghi_chu_ngan": [
+    "Bấm Chạy là hiện bảng Chọn cách làm video: chọn phong cách, độ dài, giọng đọc, nhạc, phụ đề trước khi làm.",
+    "45 phong cách có ảnh mẫu và mô tả, có ô tìm; chọn chung cho cả lượt hoặc riêng từng video.",
+    "Mặc định giữ nguyên clip: không cắt, không thêm giọng, không thêm nhạc, giữ màu gốc.",
+    "Cần thì cho cắt: khoảng lặng, nói vấp và ờ ừm, hoặc cắt thành cảnh ngắn theo nhạc.",
+    "Có giọng đọc thì video dài bằng clip hoặc lời đọc, bên nào dài hơn, không cắt mất clip.",
+    "Sửa lỗi mẫu Video chung tự lồng giọng và tự cắt clip dù đã tắt trong Cài đặt."
+   ]
+  },
   {
    "phien_ban": "1.24",
    "ngay": "2026-12-24",
