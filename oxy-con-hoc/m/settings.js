@@ -639,15 +639,15 @@ function vAbout(el){
 /* dữ liệu giả để xem thử và chụp hướng dẫn: không có dữ liệu thật của ai */
 function demo(){
  const b=O.blank(),t=today(),dw=parse(t).getDay(),U=O.uid;
- const kid=b.people.find(p=>p.role==='child');kid.name='Bin';kid.level=3;kid.raz='Mức M';kid.talent='Thích Toán tiếng Anh, học vẽ chiều thứ bảy';
+ const kid=b.people.find(p=>p.role==='child');kid.name='Bin';kid.level=3;kid.raz='Mức M';kid.talent='Thích Toán tiếng Anh, tự vẽ tranh ở nhà';
  if(!O.SHARE){b.people[0].name='Mẹ'}
  const it=(o)=>Object.assign({id:U(),kind:'task',sub:'',note:'',dur:30,rep:{t:'none'},date:t},o);
  const items=[
-  it({who:kid.id,title:'Toán tiếng Anh ở trung tâm',area:'Toán',time:'17:30',dur:90,rep:{t:'weekly',dw:[2,4]},date:addD(t,-30)}),
+  it({who:kid.id,title:'Tự làm 1 trang Toán tiếng Anh ở nhà',area:'Toán',time:'17:30',dur:30,rep:{t:'weekly',dw:[2,4]},date:addD(t,-30)}),
   it({who:kid.id,title:'Nghe podcast trên đường đi học',area:'Tiếng Anh',sub:'Nghe',time:'07:00',dur:20,rep:{t:'weekly',dw:[1,2,3,4,5]},date:addD(t,-30)}),
   it({who:kid.id,title:'Đọc truyện tiếng Anh trước khi ngủ',area:'Tiếng Anh',sub:'Đọc truyện',time:'20:30',dur:15,rep:{t:'daily'},date:addD(t,-30)}),
-  it({who:kid.id,title:'Bơi',area:'Thể thao',time:'16:00',dur:60,rep:{t:'weekly',dw:[6]},date:addD(t,-30)}),
-  it({who:kid.id,title:'Học vẽ',area:'Năng khiếu',time:'14:00',dur:90,rep:{t:'weekly',dw:[6]},date:addD(t,-30)}),
+  it({who:kid.id,title:'Chơi ngoài trời cùng bố mẹ',area:'Thể thao',time:'16:00',dur:60,rep:{t:'weekly',dw:[6]},date:addD(t,-30)}),
+  it({who:kid.id,title:'Tự vẽ tranh ở nhà',area:'Năng khiếu',time:'14:00',dur:45,rep:{t:'weekly',dw:[6]},date:addD(t,-30)}),
   it({who:kid.id,title:'Dọn bàn học, soạn cặp',area:'Nếp sinh hoạt',time:'21:00',dur:10,rep:{t:'daily'},date:addD(t,-30)})];
  if(!O.SHARE)items.push(
   it({who:'me',title:'Học IELTS Listening',area:'Tự học',course:'IELTS',sub:'Listening',time:'05:30',dur:45,rep:{t:'weekly',dw:[1,3,5]},date:addD(t,-30)}),
