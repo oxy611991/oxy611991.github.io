@@ -1,16 +1,26 @@
 {
  "app": "oxyconhoc",
- "ten": "Con học mỗi ngày",
- "phien_ban": "1.0.0",
- "ngay": "2026-12-24",
+ "ten": "Oxy: Con học mỗi ngày",
+ "phien_ban": "1.1.0",
+ "ngay": "2026-12-25",
  "link": "https://oxy611991.github.io/oxy-con-hoc/",
  "trang": "https://oxy611991.github.io/oxy-con-hoc/huong-dan/",
  "lich_su": [
   {
+   "phien_ban": "1.1.0",
+   "ngay": "2026-12-25",
+   "thay_doi": "Thư viện đọc mới: 60 truyện tiếng Anh tự soạn theo 10 mức (Hạt mầm đến Bầu trời), mỗi truyện 3 bước Nghe đọc có tô chữ, Con đọc to có ghi âm và nghe lại, Trả lời câu hỏi theo 5 kỹ năng đọc hiểu; sao thưởng, Nhà cây để đổi đồ trang trí, 16 huy hiệu, tự lên mức; mục Bố mẹ có báo cáo, nghe lại giọng con lần đầu và mới nhất, chỉnh mức. Sao lưu kèm ghi âm. Dữ liệu bản 1.0.0 giữ nguyên.",
+   "ghi_chu_ngan": [
+    "Thư viện đọc 60 truyện, 10 mức: nghe, con đọc to ghi âm, trả lời câu hỏi, đổi sao lấy quà trong Nhà cây."
+   ]
+  },
+  {
    "phien_ban": "1.0.0",
    "ngay": "2026-12-24",
    "thay_doi": "Bản đầu tiên: lịch học tuần, tháng lặp lại; màn Hôm nay chữ to để con tự tick; 4 thói quen và chuỗi ngày; phút tiếng Anh theo 7 kỹ năng; sổ từ vựng che nghĩa, ôn theo hộp; 24 truyện tiếng Anh tự soạn theo 8 mức, đọc to, câu hỏi, sao thưởng; tổng kết tuần, tháng, năm, ảnh báo cáo; sao lưu một file; chạy khi mất mạng.",
-   "ghi_chu_ngan": ["Bản đầu tiên của Con học mỗi ngày, miễn phí, dữ liệu chỉ nằm trên máy bạn."]
+   "ghi_chu_ngan": [
+    "Bản đầu tiên của Oxy: Con học mỗi ngày, miễn phí, dữ liệu chỉ nằm trên máy bạn."
+   ]
   }
  ]
 }

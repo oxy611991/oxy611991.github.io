@@ -96,5 +96,28 @@ O.importOld=obj=>{
  O.save('logs','mocks','goals','legacy');return {app,n,m};
 };
 O.readXlsx=readXlsx;
+/* 1.3.1: đọc sheet Lịch học trong file lộ trình, lấy các buổi QuickBooks, Xero, portfolio gắn vào thẻ QuickBooks và Xero */
+O.importStudyPlan=async file=>{
+ const wb=await readXlsx(file);const rows=sheetLike(wb,'lịch học')||sheetLike(wb,'lich hoc');
+ if(!rows)throw new Error('File không có sheet Lịch học');
+ const hi=rows.findIndex(r=>r&&r.some(x=>/^stt$/i.test(String(x==null?'':x).trim())));if(hi<0)throw new Error('Không thấy dòng tiêu đề có cột STT trong sheet Lịch học');
+ const H=rows[hi].map(x=>String(x==null?'':x).trim().toLowerCase());
+ const col=re=>H.findIndex(h=>re.test(h));
+ const cN=col(/^stt$/),cD=col(/ngày|date/),cT=col(/nội dung|chủ đề|bài học|buổi học|topic|việc|task|module|học gì/),cP=col(/phần|môn|nhóm|giai đoạn|chứng chỉ|section|course/),cM=col(/phút|thời lượng|thời gian|duration|giờ học|số giờ/),cTi=col(/^giờ$|giờ bắt đầu|^time$|bắt đầu/);
+ const plan=[];
+ for(const r of rows.slice(hi+1)){if(!r)continue;const n=+r[cN];if(!n)continue;const txt=r.filter(x=>x!=null).join(' ');if(!/quickbooks|qbo|xero|portfolio/i.test(txt))continue;
+  const t=String((cT>=0?r[cT]:null)||txt).trim();const part=/xero/i.test(txt)?'Xero':/portfolio/i.test(txt)&&!/quickbooks|qbo/i.test(t)?'Portfolio':/quickbooks|qbo/i.test(txt)?'QuickBooks Online':'Portfolio';
+  let dur=cM>=0?+r[cM]||0:0;if(cM>=0&&/giờ/.test(H[cM])&&dur&&dur<10)dur=Math.round(dur*60);
+  let time='';if(cTi>=0&&r[cTi]!=null){const v=r[cTi];if(typeof v==='number'&&v<1){const m=Math.round(v*1440);time=pad(Math.floor(m/60))+':'+pad(m%60)}else{const m=String(v).match(/(\d{1,2})[:h](\d{2})?/);if(m)time=pad(m[1])+':'+(m[2]||'00')}}
+  plan.push({n,part,t,d:cD>=0?toDate(r[cD]):'',time,dur:dur||60,done:''})}
+ if(!plan.length)throw new Error('Sheet Lịch học không có buổi nào ghi QuickBooks, Xero hay portfolio');
+ const S=O.S(),c=O.courses().find(x=>x.id==='QBX');if(!c)throw new Error('Không thấy thẻ QuickBooks và Xero');
+ const old={};for(const p of c.plan||[])old[p.n]=p.done;for(const p of plan)p.done=old[p.n]||'';
+ c.plan=plan;c.planSrc=(file.name||'file lộ trình')+', sheet Lịch học';
+ const me=(O.me()||{}).id;let cal=0;
+ for(const p of plan){if(!p.d)continue;const id='qbx-lh-'+p.n;const it={id,who:me,kind:'task',title:p.t,area:'Tự học',course:'QBX',sub:p.part,date:p.d,time:p.time||'',dur:p.dur,rep:{t:'none'},note:'Lịch học STT '+p.n};
+  const i=S.items.findIndex(x=>x.id===id);if(i<0)S.items.push(it);else S.items[i]=Object.assign(S.items[i],it);cal++}
+ O.save('goals','items');return{n:plan.length,cal,first:plan[0].n,last:plan[plan.length-1].n};
+};
 O.M.imp={};
 })(window.OXY);
