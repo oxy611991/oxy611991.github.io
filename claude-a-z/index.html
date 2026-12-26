@@ -157,7 +157,7 @@ main{padding:clamp(20px,3vw,40px) max(3vw,16px) 80px}
 .lang button{font:inherit;font-size:13.5px;font-weight:800;min-height:36px;min-width:44px;padding:4px 12px;border:0;background:transparent;color:var(--ink);cursor:pointer}
 .lang button[aria-pressed=true]{background:var(--yel);color:var(--yink)}
 .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.gbtn{font:inherit;font-size:13.5px;font-weight:800;min-height:36px;padding:4px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.homebtn{display:inline-flex;align-items:center;text-decoration:none}.brand{color:inherit}.gbtn{font:inherit;font-size:13.5px;font-weight:800;min-height:36px;padding:4px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .lbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .mlist li{display:block;padding:0;background:none}
 .mlist .mrow{display:grid;grid-template-columns:3.8em minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;background:var(--slate);width:100%;text-align:left;border:2px solid transparent;font:inherit;color:inherit;cursor:pointer;transition:border-color .15s,transform .15s}
@@ -216,7 +216,7 @@ footer.cp{text-align:center;font-size:13.5px;color:var(--soft);padding:22px 16px
 <body>
 
 <section id="land">
- <div class="lbar"><span class="brand"><span class="lg oxylogo" role="img" aria-label="Logo OXY_YOUR BREATH"></span><span>OXY_YOUR BREATH<small data-en="Learn Claude with Oxy">Học Claude cùng Oxy</small></span></span><div class="tools"><div class="lang" role="group" aria-label="Ngôn ngữ · Language"><button type="button" data-lang="vi" aria-pressed="true">VI</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><button type="button" class="gbtn" data-gopen="-1" data-en="Glossary">Thuật ngữ</button></div></div>
+ <div class="lbar"><a class="brand" href="https://oxy611991.github.io/" title="Về trang chủ"><span class="lg oxylogo" role="img" aria-label="Logo OXY_YOUR BREATH"></span><span>OXY_YOUR BREATH<small data-en="Learn Claude with Oxy">Học Claude cùng Oxy</small></span></a><div class="tools"><a class="gbtn homebtn" href="https://oxy611991.github.io/" data-en="🏠 Home">🏠 Trang chủ</a><div class="lang" role="group" aria-label="Ngôn ngữ · Language"><button type="button" data-lang="vi" aria-pressed="true">VI</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><button type="button" class="gbtn" data-gopen="-1" data-en="Glossary">Thuật ngữ</button></div></div>
  <div class="lwrap">
   <div>
    <div class="kick" data-en="A free self-study guide for complete beginners">Tài liệu tự học chia sẻ miễn phí cho người mới bắt đầu</div>
@@ -249,8 +249,8 @@ footer.cp{text-align:center;font-size:13.5px;color:var(--soft);padding:22px 16px
 
 <section id="course">
  <div class="top">
-  <span class="brand"><span class="lg oxylogo" role="img" aria-label="Logo OXY_YOUR BREATH"></span><span data-en="Mastering Claude<small>OXY_YOUR BREATH</small>">Làm chủ Claude<small>OXY_YOUR BREATH</small></span></span>
-  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end"><span class="small soft" id="ptxt"></span><div class="pbar"><i id="pfill"></i></div><div class="tools"><div class="lang" role="group" aria-label="Ngôn ngữ · Language"><button type="button" data-lang="vi" aria-pressed="true">VI</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><button type="button" class="gbtn" data-gopen="-1" data-en="Glossary">Thuật ngữ</button></div></div>
+  <a class="brand" href="https://oxy611991.github.io/" title="Về trang chủ"><span class="lg oxylogo" role="img" aria-label="Logo OXY_YOUR BREATH"></span><span data-en="Mastering Claude<small>OXY_YOUR BREATH</small>">Làm chủ Claude<small>OXY_YOUR BREATH</small></span></a>
+  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end"><span class="small soft" id="ptxt"></span><div class="pbar"><i id="pfill"></i></div><div class="tools"><a class="gbtn homebtn" href="https://oxy611991.github.io/" data-en="🏠 Home">🏠 Trang chủ</a><div class="lang" role="group" aria-label="Ngôn ngữ · Language"><button type="button" data-lang="vi" aria-pressed="true">VI</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><button type="button" class="gbtn" data-gopen="-1" data-en="Glossary">Thuật ngữ</button></div></div>
  </div>
  <div class="shell">
   <aside><div class="mods" id="mods"></div><p class="small soft" style="margin-top:14px" id="hello"></p><div class="follow sm"><p class="ft" data-en="📌 Follow @oxy_yourbreath for more free lessons">📌 Theo dõi @oxy_yourbreath để nhận thêm bài học miễn phí</p><div class="fls"><a class="fl fl-yt" href="https://youtube.com/@oxy_yourbreath?sub_confirmation=1" target="_blank" rel="noopener">▶ YouTube</a><a class="fl fl-tt" href="https://tiktok.com/@oxy_yourbreath" target="_blank" rel="noopener">🎵 TikTok</a><a class="fl fl-fb" href="https://www.facebook.com/OxyYourBreath/" target="_blank" rel="noopener">📘 Facebook</a><a class="fl fl-shop" href="https://oxy611991.github.io/shop/" target="_blank" rel="noopener">🛍 Shop</a><a class="fl fl-blog" href="https://oxy611991.github.io/" target="_blank" rel="noopener">🌐 Blog tự học</a></div></div><button class="btn" type="button" id="home" style="width:100%" data-en="Back to start page">Về trang đầu</button></aside>
