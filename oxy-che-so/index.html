@@ -142,8 +142,9 @@ const STATS="https://script.google.com/macros/s/AKfycbzZwJZ4WQpErOQMnB2Qsm0UrVa5
 const APP="oxycheso";
 // Ten su kien gui email dang ky nhan ban moi ve web app thong ke. Neu trang ToolVideo dang dung ten khac, sua dung 1 cho nay.
 const SU_KIEN_NHAN_TIN="subscribe";
-function logEv(ev,extra,big){try{const d=JSON.stringify(Object.assign({ev:ev,course:APP,app:APP,page:location.pathname,ref:document.referrer,ts:new Date().toISOString()},extra||{}));
- if(!big&&navigator.sendBeacon)navigator.sendBeacon(STATS,d);else fetch(STATS,{method:'POST',mode:'no-cors',body:d})}catch(e){}}
+function sid_(){let s='';try{s=localStorage.getItem('oxy_sid')||'';if(!s){s=Math.random().toString(36).slice(2,10)+Date.now().toString(36).slice(-4);localStorage.setItem('oxy_sid',s)}}catch(e){s='x'+Math.random().toString(36).slice(2,10)}return s}
+function logEv(ev,extra,big){try{const d=JSON.stringify(Object.assign({sid:sid_(),ev:ev,course:APP,app:APP,lang:(navigator.language||'vi').slice(0,2)==='vi'?'vi':'en',ua:/Mobi|Android|iPhone/i.test(navigator.userAgent)?'mobile':'desktop',page:location.pathname,ref:document.referrer.slice(0,120),ts:new Date().toISOString()},extra||{}));
+ if(!big&&navigator.sendBeacon&&navigator.sendBeacon(STATS,new Blob([d],{type:'text/plain'})))return;fetch(STATS,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:d}).catch(()=>{})}catch(e){}}
 function toast(t){const x=document.getElementById('toast');x.textContent=t;x.style.display='block';clearTimeout(x._t);x._t=setTimeout(()=>x.style.display='none',2600)}
 const KEY=APP+'_guide_done',secs=[...document.querySelectorAll('main section[id]')];
 let done={};try{done=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
