@@ -1,11 +1,17 @@
 {
  "app": "oxycheso",
  "ten": "Che dữ liệu trước khi đưa AI",
- "phien_ban": "1.0",
- "ngay": "2026-12-24",
+ "phien_ban": "1.1",
+ "ngay": "2026-12-27",
  "link": "https://oxy611991.github.io/oxy-che-so/Oxy_Che_So_ban_chia_se.zip",
  "trang": "https://oxy611991.github.io/oxy-che-so/",
  "lich_su": [
+  {
+   "phien_ban": "1.1",
+   "ngay": "2026-12-27",
+   "thay_doi": "Không lộ dữ liệu khi chụp màn hình: dòng gốc ở bước xem trước, mẫu giá trị và kết quả khôi phục được rút gọn hoặc ẩn, bấm Hiện để soát (tự ẩn sau 30 giây). File ra đặt tên trung tính DU_LIEU_DA_CHE và FILE_KHOA, tên sheet đổi thành Sheet1, Sheet2, tên thật cất trong file khóa và trả lại khi khôi phục. Tên người trong cột nội dung, diễn giải mà không có ở cột họ tên cũng được thay bằng mã và tô vàng để soát. File dữ liệu mẫu dùng số lộ rõ là giả.",
+   "ghi_chu_ngan": []
+  },
   {
    "phien_ban": "1.0",
    "ngay": "2026-12-24",
