@@ -1,11 +1,21 @@
 {
  "app": "toolvideo",
  "ten": "ToolVideo",
- "phien_ban": "1.24.1",
- "ngay": "2026-12-25",
- "link": "https://oxy611991.github.io/toolvideo/ban-moi/a876e9df8376f3d5/ToolVideo-1.24.1.zip",
+ "phien_ban": "1.27",
+ "ngay": "2026-12-27",
+ "link": "https://oxy611991.github.io/toolvideo/ban-moi/2624d06ace8a9095/ToolVideo-1.27.zip",
  "trang": "https://oxy611991.github.io/toolvideo/",
  "lich_su": [
+  {
+   "phien_ban": "1.27",
+   "ngay": "2026-12-27",
+   "thay_doi": "Ghép nhiều lần quay cùng nội dung thành 1 video, tự chọn câu nói tốt nhất; mục Riêng tư trong Kiểm tra trước khi đăng tự tìm và làm mờ số CCCD, điện thoại, tài khoản trên hình; chạy không còn bị treo cửa sổ đen.",
+   "ghi_chu_ngan": [
+    "Ghép 2 lần quay cùng nội dung thành 1 video, app tự chọn câu nói tốt nhất, bạn duyệt lại được",
+    "Mục Riêng tư: tự tìm số CCCD, điện thoại, tài khoản trên video và ảnh bìa, bấm Tự che để làm mờ",
+    "Không còn bị treo cửa sổ đen khi chạy file .bat, FFmpeg đứng lâu thì tự dừng và làm video sau"
+   ]
+  },
   {
    "phien_ban": "1.24.1",
    "ngay": "2026-12-25",
