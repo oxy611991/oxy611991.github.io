@@ -10,7 +10,11 @@
    "phien_ban": "1.1",
    "ngay": "2026-12-27",
    "thay_doi": "Không lộ dữ liệu khi chụp màn hình: dòng gốc ở bước xem trước, mẫu giá trị và kết quả khôi phục được rút gọn hoặc ẩn, bấm Hiện để soát (tự ẩn sau 30 giây). File ra đặt tên trung tính DU_LIEU_DA_CHE và FILE_KHOA, tên sheet đổi thành Sheet1, Sheet2, tên thật cất trong file khóa và trả lại khi khôi phục. Tên người trong cột nội dung, diễn giải mà không có ở cột họ tên cũng được thay bằng mã và tô vàng để soát. File dữ liệu mẫu dùng số lộ rõ là giả.",
-   "ghi_chu_ngan": []
+   "ghi_chu_ngan": [
+    "Chụp màn hình không còn lộ dữ liệu: dòng gốc và kết quả được rút gọn, bấm Hiện để soát, tự ẩn sau 30 giây",
+    "File xuất ra có tên trung tính, tên sheet được đổi rồi tự trả lại khi khôi phục",
+    "Tự nhận ra họ tên lạ trong cột nội dung để che luôn"
+   ]
   },
   {
    "phien_ban": "1.0",

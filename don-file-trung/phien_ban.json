@@ -10,13 +10,21 @@
    "phien_ban": "1.4",
    "ngay": "2026-12-27",
    "thay_doi": "Bước 3/4 so ảnh gần giống: đọc ảnh song song ở tiến trình riêng nên nhanh hơn, có báo thời gian còn lại; ảnh hỏng, ảnh HEIC lạ hay ảnh quá lớn chỉ bị bỏ qua, app không còn tự tắt; kết quả lưu dần nên dừng giữa chừng thì lần sau quét tiếp rất nhanh.",
-   "ghi_chu_ngan": []
+   "ghi_chu_ngan": [
+    "Bước 3/4 (so ảnh gần giống) nhanh hơn nhiều, có báo thời gian còn lại",
+    "Ảnh hỏng hay ảnh quá lớn chỉ bị bỏ qua, app không còn tự tắt",
+    "Dừng giữa chừng thì lần quét sau chạy tiếp từ chỗ cũ"
+   ]
   },
   {
    "phien_ban": "1.3",
    "ngay": "2026-12-27",
    "thay_doi": "Hộp hỏi của Windows khi file quá lớn so với Thùng rác hiện lên trước cửa sổ app, không còn bị khuất làm app như đứng im; báo trước file từ 4 GB trở lên; thanh dưới cùng nhắc bấm nút đỏ sau khi tick chọn; ô Kết quả dọn dẹp ghi rõ lý do file không chuyển được.",
-   "ghi_chu_ngan": []
+   "ghi_chu_ngan": [
+    "Tick chọn xong bấm nút đỏ để chuyển vào Thùng rác, thanh dưới cùng có nhắc",
+    "Báo trước file từ 4 GB trở lên",
+    "Ghi rõ lý do nếu file không chuyển được"
+   ]
   },
   {
    "phien_ban": "1.2",
