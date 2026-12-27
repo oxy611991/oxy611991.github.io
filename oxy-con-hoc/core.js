@@ -56,7 +56,7 @@ const AREAS=['Công việc chính','Thuế','Hộ kinh doanh','Nội dung và k�
 const HABITS=[ // 4 thói quen mặc định cho mỗi con
  ['📚 Đọc sách 15 đến 30 phút','Tiếng Việt',20],['✏️ Chép 1 thành ngữ, tục ngữ','Tiếng Việt',5],
  ['🔢 2 bài toán trình bày đủ bước','Toán',15],['🌏 Viết tiếng Anh mỗi ngày','Tiếng Anh',10,'Viết']];
-const CHANNELS=['Oxy','Yejinhand','Breathe & Learn','DA3 ngôn tình','Shopee Affiliate'];
+const CHANNELS=['Kênh chính','Kênh tiếng Anh','Fanpage','Kênh truyện','Shop'];
 O.K={COLORS,SUBJ,SKILLS,AREAS,HABITS,CHANNELS};
 /* các môn tự học mặc định */
 O.DEFC=[

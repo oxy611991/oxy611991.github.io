@@ -129,7 +129,7 @@ const MA_BI_MAT = ''; // để trống: mã riêng tự tạo ở trang Cấu h�
 const HAM_LICH = ['guiBaoCaoSang', 'guiBaoCaoToi'];
 const MAT = { 'Telegram: mã bot (token)': 'TG_TOKEN', 'Notion: mã tích hợp (secret)': 'NOTION_TOKEN', 'YouTube: khóa API (tùy chọn)': 'YT_KEY' };
 const CFG = [
-  ['Tên gọi trong báo cáo', 'Chị', 'Ví dụ: Chị, Hellen. Báo cáo mở đầu bằng "Chào ..."'],
+  ['Tên gọi trong báo cáo', 'Chị', 'Ví dụ: Chị, Lan. Báo cáo mở đầu bằng "Chào ..."'],
   ['Giờ gửi buổi sáng (0 đến 23)', '7', 'Bot gửi báo cáo mỗi sáng vào giờ này, giờ Việt Nam'],
   ['Giờ gửi buổi tối (trống = không gửi)', '', 'Ví dụ 21: nhắc việc chưa xong hôm nay và việc ngày mai'],
   ['Gửi email (Có hoặc Không)', 'Có', 'Email đi từ chính tài khoản Google này, miễn phí'],
@@ -397,7 +397,7 @@ function kenhSheet_() {
   const sh = ss_().getSheetByName('Kênh');
   if (sh) return sh;
   const s = sh_('Kênh', ['Kênh', 'Nền tảng', 'YouTube: @tên kênh hoặc mã kênh', 'Người theo dõi', 'Tổng lượt xem', 'Số video', 'Cập nhật', 'Ghi chú']);
-  [['Oxy Your Breath', 'YouTube', '@oxy_yourbreath'], ['Oxy Your Breath', 'TikTok', ''], ['Breathe & Learn', 'YouTube', ''], ['Yejinhand', 'Facebook', ''], ['Shopee Affiliate', 'Facebook Reels', '']]
+  [['Kênh chính', 'YouTube', ''], ['Kênh chính', 'TikTok', ''], ['Kênh tiếng Anh', 'YouTube', ''], ['Fanpage', 'Facebook', ''], ['Shop', 'Facebook Reels', '']]
     .forEach(function (r) { s.appendRow([r[0], r[1], r[2], '', '', '', '', r[1] === 'YouTube' ? 'Có khóa API thì tự cập nhật' : 'Gõ số tay khi cần']); });
   s.setColumnWidths(1, 8, 170);
   return s;
@@ -613,7 +613,7 @@ function vCong(el){
  const S=O.S(),c=S.settings.cong=S.settings.cong||{};c.hide=c.hide||[];c.links=c.links||[];
  const okU=u=>/^https:\/\/[^\s"'<>]+$/i.test(u);
  el.innerHTML=`<p class="small mut" style="margin-bottom:10px">Các link ở đây chỉ lưu trong máy này và file sao lưu, không nằm trong mã trang web.</p>
- <div class="card flat stack"><h3>Lời chào</h3><label class="f"><span>Tên gọi trong lời chào (ví dụ: chị Hellen)</span><input type="text" id="cl" maxlength="30" value="${esc(c.call||'')}" placeholder="${esc(O.callName?O.callName():'')}"></label><p class="tiny mut">Để trống thì dùng tên ở Người trong nhà.</p></div>
+ <div class="card flat stack"><h3>Lời chào</h3><label class="f"><span>Tên gọi trong lời chào (ví dụ: chị Lan)</span><input type="text" id="cl" maxlength="30" value="${esc(c.call||'')}" placeholder="${esc(O.callName?O.callName():'')}"></label><p class="tiny mut">Để trống thì dùng tên ở Người trong nhà.</p></div>
  <div class="card flat stack" style="margin-top:12px"><h3>Các ô trên Cổng</h3><div class="list">${(O.congTiles||[]).map(([k,t])=>`<label class="it" style="cursor:pointer;min-height:48px"><input type="checkbox" data-tl="${k}" ${c.hide.includes(k)?'':'checked'} style="width:22px;height:22px"><div class="bd"><div class="ti">${t}</div></div></label>`).join('')}</div></div>
  <div class="card flat stack" style="margin-top:12px"><h3>Link Notion Work System</h3><label class="f"><span>Dán link trang Notion</span><input type="url" id="nl" value="${esc(c.notion||'')}" placeholder="https://www.notion.so/..."></label><p class="small" id="nr"></p></div>
  <div class="card flat stack" style="margin-top:12px"><h3>Link riêng của mình</h3><p class="small mut">Ví dụ Google Sheet báo cáo, trang Shopee Affiliate, YouTube Studio. Mỗi link thành một ô trên Cổng.</p>
@@ -671,7 +671,7 @@ function demo(){
  b.notes={[kid.id+'|'+addD(t,-1)]:'Con tự đọc hết truyện The Lost Sock, cười to ở trang cuối.'};
  if(!O.SHARE){
   b.videos=[{id:U(),ch:'Oxy',title:'Vì sao mình không ép con học thêm',idea:'Chuyện thật buổi chiều đón con',shoot:addD(t,-5),voice:true,cap:true,plan:addD(t,-2),post:addD(t,-2),tt:true,fb:true,yt:false,v24:'1200',v7:'3400',v30:'',note:''},
-   {id:U(),ch:'Breathe & Learn',title:'Morning routine for busy moms',idea:'',shoot:addD(t,-1),voice:false,cap:false,plan:addD(t,3),post:'',tt:false,fb:false,yt:false,v24:'',v7:'',v30:'',note:''}];
+   {id:U(),ch:'Kênh tiếng Anh',title:'Morning routine for busy moms',idea:'',shoot:addD(t,-1),voice:false,cap:false,plan:addD(t,3),post:'',tt:false,fb:false,yt:false,v24:'',v7:'',v30:'',note:''}];
   b.ideas=[{id:U(),t:'Một ngày tự học của mẹ đi làm',ch:'Oxy',fmt:'Short 9x16'},{id:U(),t:'5 câu hỏi giúp con tự kể chuyện ở lớp',ch:'Oxy',fmt:'Bài ảnh 4x5'}];
   b.money=[{id:U(),t:'in',a:15000000,c:'Lương',d:t.slice(0,8)+'05',n:''},{id:U(),t:'out',a:3500000,c:'Ăn uống',d:t,n:''},{id:U(),t:'out',a:1800000,c:'Học của con',d:t,n:'Học phí tháng'}];
   b.mocks=[{id:U(),course:'IELTS',d:addD(t,-7),part:'Listening',score:6.5,note:'Cambridge 18'},{id:U(),course:'IELTS',d:addD(t,-7),part:'Reading',score:7,note:''},{id:U(),course:'IELTS',d:addD(t,-6),part:'Writing',score:6,note:''},{id:U(),course:'IELTS',d:addD(t,-6),part:'Speaking',score:6.5,note:''}];
