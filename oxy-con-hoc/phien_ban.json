@@ -1,11 +1,27 @@
 {
  "app": "oxyconhoc",
  "ten": "Oxy: Con học mỗi ngày",
- "phien_ban": "1.1.0",
- "ngay": "2026-12-25",
+ "phien_ban": "1.3.3",
+ "ngay": "2026-12-28",
  "link": "https://oxy611991.github.io/oxy-con-hoc/",
  "trang": "https://oxy611991.github.io/oxy-con-hoc/huong-dan/",
  "lich_su": [
+  {
+   "phien_ban": "1.3.3",
+   "ngay": "2026-12-28",
+   "thay_doi": "Sửa giao diện trên iPhone đời cũ (chưa lên iOS 17.5): ở chế độ tối, bảng Sửa việc, Thêm việc và thanh trên cùng không còn trong suốt làm chữ chồng lên nhau; màu nền, viền có màu thay thế cho máy không hỗ trợ trộn màu.",
+   "ghi_chu_ngan": [
+    "Sửa lỗi chữ chồng lên nhau ở chế độ tối trên iPhone đời cũ."
+   ]
+  },
+  {
+   "phien_ban": "1.3.1",
+   "ngay": "2026-12-27",
+   "thay_doi": "Bỏ tên kênh riêng khỏi dữ liệu mẫu, làm mờ dữ liệu gốc trong ảnh minh hoạ; thống kê lượt dùng ghi nhận đúng.",
+   "ghi_chu_ngan": [
+    "Bảo vệ riêng tư và sửa thống kê lượt dùng."
+   ]
+  },
   {
    "phien_ban": "1.1.0",
    "ngay": "2026-12-25",

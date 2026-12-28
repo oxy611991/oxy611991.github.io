@@ -64,7 +64,7 @@ figure.ph img{max-width:330px;width:100%}@media(max-width:640px){.two{grid-templ
 <h1>Hướng dẫn Oxy: Con học mỗi ngày</h1><div class="sub">App miễn phí cho bố mẹ: lịch học, việc hằng ngày, 4 thói quen, tiếng Anh, sổ từ vựng và truyện đọc cho con</div></div>
 <div class="hact"><a href="https://oxy611991.github.io/">← Trang chủ tự học</a><a class="btn" href="https://oxy611991.github.io/oxy-con-hoc/">Mở app</a></div></div></header>
 <main>
-<div class="dl"><div class="t"><b>Oxy: Con học mỗi ngày · bản 1.0.0 (24/12/2026)</b><br>Dùng ngay trên trình duyệt, cài ra màn hình chính như một app. Miễn phí, không cần tài khoản.</div><a class="btn g" href="https://oxy611991.github.io/oxy-con-hoc/" data-dl data-msg="Đang mở app. Xem mục Mở app để cài ra màn hình chính.">Mở app ngay</a><a class="btn" href="huong-dan-oxy-con-hoc.pdf" data-dl data-msg="Đang tải bản PDF">Tải hướng dẫn PDF</a></div>
+<div class="dl"><div class="t"><b>Oxy: Con học mỗi ngày · bản <span id="pb_so">1.3.3</span> (<span id="pb_ngay">28/12/2026</span>)</b><br>Dùng ngay trên trình duyệt, cài ra màn hình chính như một app. Miễn phí, không cần tài khoản.</div><a class="btn g" href="https://oxy611991.github.io/oxy-con-hoc/" data-dl data-msg="Đang mở app. Xem mục Mở app để cài ra màn hình chính.">Mở app ngay</a><a class="btn" href="huong-dan-oxy-con-hoc.pdf" data-dl data-msg="Đang tải bản PDF">Tải hướng dẫn PDF</a></div>
 <div class="sub2"><b>Nhận bản mới đầu tiên · Get the new version first</b><br>Con học mỗi ngày sẽ còn được cập nhật. Để lại email, khi có bản mới mình gửi link tải về cho bạn. Không bắt buộc: không điền vẫn tải bình thường.
 <form class="nhan"><input type="email" placeholder="Email của bạn" aria-label="Email"><button class="btn g" type="submit">Nhận tin · Notify me</button>
 <label style="width:100%"><input type="checkbox" checked> Mình đồng ý nhận email báo bản mới của Con học mỗi ngày. Chỉ dùng email này để báo bản mới, không gửi quảng cáo.</label></form><small class="kq"></small></div>
@@ -184,4 +184,4 @@ for(const f of document.querySelectorAll('form.nhan')){f.onsubmit=e=>{e.preventD
  logEv(SU_KIEN_NHAN_TIN,{email:m,optin:true},true);o.textContent='✅ Đã đăng ký! Khi có bản mới, mình gửi link tải về email này. Bỏ nhận tin chỉ cần 1 lần bấm trong email.';f.reset()}}
 function cp(b){var t=b.parentNode.textContent.replace(/^(Chép|Đã chép)\s*/,"");navigator.clipboard.writeText(t).then(function(){b.textContent="Đã chép";setTimeout(function(){b.textContent="Chép"},1500)},function(){toast('Trình duyệt chặn chép, hãy chép tay')})}
 logEv('view');
-</script></body></html>
+</script><script>/* luôn hiện bản mới nhất */fetch("../phien_ban.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{const n=(j.ngay||"").split("-");document.getElementById("pb_so").textContent=j.phien_ban;if(n.length==3)document.getElementById("pb_ngay").textContent=n[2]+"/"+n[1]+"/"+n[0]}).catch(()=>{});</script></body></html>
