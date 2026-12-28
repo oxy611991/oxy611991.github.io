@@ -30,12 +30,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--soft:light-dark(#4a5560,#a9b3bd);
---slate:light-dark(#eef1f4,#1a2027);--line:light-dark(#d5dbe1,#2c343d);--yel:#3DAA35;--yink:#101418;
---card:light-dark(#ffffff,#161c22);--code:light-dark(#f4f6f8,#0c1014);
---ok:light-dark(#d6f2dc,#1b3d25);--bad:light-dark(#ffd9cf,#4a2219);
---c1:light-dark(#ffe58a,#5a4a10);--c2:light-dark(#cfe6ff,#173450);--c3:light-dark(#d6f2dc,#1b3d25);--c4:light-dark(#ffd9cf,#4a2219);--c5:light-dark(#e6dcff,#2e2450);--c6:light-dark(#e2e6ea,#2a3138)}
+--bg:#ffffff;--ink:#101418;--soft:#4a5560;
+--slate:#eef1f4;--line:#d5dbe1;--yel:#3DAA35;--yink:#101418;
+--card:#ffffff;--code:#f4f6f8;
+--ok:#d6f2dc;--bad:#ffd9cf;
+--c1:#ffe58a;--c2:#cfe6ff;--c3:#d6f2dc;--c4:#ffd9cf;--c5:#e6dcff;--c6:#e2e6ea}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101418;--ink:#eef1f4;--soft:#a9b3bd;--slate:#1a2027;--line:#2c343d;--card:#161c22;--code:#0c1014;--ok:#1b3d25;--bad:#4a2219;--c1:#5a4a10;--c2:#173450;--c3:#1b3d25;--c4:#4a2219;--c5:#2e2450;--c6:#2a3138}}
+:root[data-theme=dark]{--bg:#101418;--ink:#eef1f4;--soft:#a9b3bd;--slate:#1a2027;--line:#2c343d;--card:#161c22;--code:#0c1014;--ok:#1b3d25;--bad:#4a2219;--c1:#5a4a10;--c2:#173450;--c3:#1b3d25;--c4:#4a2219;--c5:#2e2450;--c6:#2a3138}
+
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
