@@ -1,19 +1,76 @@
 {
  "app": "toolvideo",
  "ten": "ToolVideo",
- "phien_ban": "1.27",
- "ngay": "2026-12-27",
- "link": "https://oxy611991.github.io/toolvideo/ban-moi/2624d06ace8a9095/ToolVideo-1.27.zip",
+ "phien_ban": "1.29.2",
+ "ngay": "2026-12-29",
+ "link": "https://oxy611991.github.io/toolvideo/ban-moi/a019bba49b9c8056/ToolVideo-1.29.2.zip",
  "trang": "https://oxy611991.github.io/toolvideo/",
  "lich_su": [
   {
+   "phien_ban": "1.29.2",
+   "ngay": "2026-12-29",
+   "thay_doi": "Bản chia sẻ mới, gộp các cải tiến từ 1.27 đến 1.29.2. Chỉ cần key Pixabay để tìm video và ảnh (Pexels đang tạm dừng cấp key mới; ai đã có key Pexels thì vẫn dán vào được, không có cũng không sao). Ghi rõ trong bảng Chọn phong cách: Không phong cách là giữ clip như bạn quay và TẮT tiếng hiệu ứng (không vút khi chuyển cảnh, không pop, không ting); muốn video sinh động hơn thì chọn Tự chọn hoặc 1 phong cách. Mọi video dài và ngắn đều kết bằng video follow của kênh bạn: kênh có video follow (khoảng 3 giây) thì nối video đó, chưa có thì app tự làm 3 giây từ logo, tên kênh, màu nhấn của kênh bạn (nền logo, logo tròn, ô tên kênh, con trỏ bấm Follow thành Following, tiếng bấm nhẹ), đúng khổ 9:16 hay 16:9. Cài đặt > Logo các kênh: mỗi kênh 1 dòng có logo (Đổi logo, app tự xoá nền, Xem trên video) và video follow (Đổi follow, Xem). Bỏ màn kết trong Chỉnh sửa video thì không nối. Không đổi màu, logo vẫn góc dưới bên phải.",
+   "ghi_chu_ngan": [
+    "Chỉ cần key Pixabay để tìm video, ảnh. Pexels đang tạm dừng cấp key mới, không có cũng không sao.",
+    "Mọi video dài và ngắn kết bằng video follow của kênh bạn; chưa có thì app tự làm 3 giây từ logo và tên kênh.",
+    "Cài đặt > Logo các kênh: đổi logo, đổi video follow và xem thử trên video.",
+    "Ghi rõ: Không phong cách là giữ clip như bạn quay và tắt tiếng vút, pop, ting. Muốn video sinh động hơn thì chọn Tự chọn hoặc 1 phong cách."
+   ]
+  },
+  {
+   "phien_ban": "1.29.1",
+   "ngay": "2026-12-28",
+   "thay_doi": "Caption không còn chữ mẫu: thư mục video chép từ 1_DAU_VAO\\_MAU_... còn nguyên chữ mẫu trong video.json (English title, Tiêu đề tiếng Việt...) thì app nhận ra, bỏ qua khi viết caption và tự viết từ clip; khối CẦN XEM LẠI ghi ô nào còn chữ mẫu. Caption xong mà còn chữ mẫu thì app viết lại, vẫn còn thì Kiểm tra trước khi đăng báo đèn Đỏ. Tiếng: giới hạn đỉnh chặt hơn, video xuất xong còn đỉnh trên -0,3 dB thì app tự hạ tiếng cả video, hình giữ nguyên.",
+   "ghi_chu_ngan": [
+    "Caption không còn chữ mẫu khi bạn chép thư mục _MAU_; tiếng không còn bị rè ở đỉnh."
+   ]
+  },
+  {
+   "phien_ban": "1.29",
+   "ngay": "2026-12-28",
+   "thay_doi": "Video hoạt hình tiếng Anh: video dài mở đầu 15 đến 30 giây vào thẳng câu chuyện, thẻ tiêu đề có logo kênh, phần kết có câu mời đăng ký tự nhiên; short có câu móc to trên đầu và cảnh kết lặp lại câu móc. Mỗi video chỉ 1 kiểu phụ đề in trên hình (hộp tối chữ vàng, chữ trắng viền đen, hoặc không in); file .srt cho YouTube tên Phu_de_YouTube_<tên video>.srt nên trình xem video không tự bật chồng lên. Sticker vẽ tay theo lời (Ít, Vừa, Nhiều). Dựng nhanh hơn khoảng 3 lần: máy quay vẽ bằng OpenCV, nhiều lõi máy cùng vẽ (tắt ở ô Dựng bằng nhiều lõi máy). Hoạt hình luôn xuất 1080p.",
+   "ghi_chu_ngan": [
+    "Hoạt hình tiếng Anh: mở đầu vào thẳng câu chuyện, chọn 1 kiểu phụ đề, sticker vẽ tay theo lời, dựng nhanh hơn khoảng 3 lần."
+   ]
+  },
+  {
+   "phien_ban": "1.28",
+   "ngay": "2026-12-28",
+   "thay_doi": "Mọi video đều qua hậu kỳ như chỉnh trên CapCut: khử nhiễu nhẹ, cân sáng (cảnh đã sáng thì không làm sáng thêm), làm nét theo độ mờ app tự đo của từng clip. Ô Giữ nguyên màu gốc trong app tắt sẵn; tick lại nếu muốn giữ y nguyên. Không còn đứng hình: clip ngắn hơn lời đọc thì đoạn cuối chạy xuôi ngược và phóng chậm; ảnh tĩnh được đẩy và lia chậm. Điện ảnh và Trailer điện ảnh làm lại (màu xanh cam, hiện dần từ đen, hạt phim, viền tối). Sticker tự đặt theo lời nói (đẹp: lấp lánh; yêu: trái tim; bất ngờ: tia sét; quan trọng: ngôi sao...), tránh mặt người, tối đa 6 cái mỗi video, kèm tiếng hợp với từng sticker; bạn đặt sticker tay trong Chỉnh sửa thì app không tự đặt.",
+   "ghi_chu_ngan": [
+    "Mọi video có hậu kỳ như CapCut (khử nhiễu, cân sáng, làm nét); muốn giữ y nguyên thì tick Giữ nguyên màu gốc.",
+    "Không còn đứng hình ở cuối clip; sticker tự đặt theo lời nói, kèm tiếng hợp với sticker."
+   ]
+  },
+  {
    "phien_ban": "1.27",
    "ngay": "2026-12-27",
-   "thay_doi": "Ghép nhiều lần quay cùng nội dung thành 1 video, tự chọn câu nói tốt nhất; mục Riêng tư trong Kiểm tra trước khi đăng tự tìm và làm mờ số CCCD, điện thoại, tài khoản trên hình; chạy không còn bị treo cửa sổ đen.",
+   "thay_doi": "Ghép nhiều lần quay cùng nội dung thành 1 video (mục Từ video có sẵn, nút 🎬 Ghép các lần quay, hoặc bỏ các lần quay vào thư mục con lan_quay của video): app nghe từng clip, ghép câu giống nhau, chấm nói rõ, vấp, ờ ừm, hình rung, mờ, tối rồi chọn bản tốt hơn cho từng câu; có bảng duyệt để đổi bản, đổi thứ tự, bỏ câu; clip gốc không bị sửa hay xoá. Kiểm tra trước khi đăng có thêm mục Riêng tư: thấy số CCCD, điện thoại, tài khoản, thẻ, email, biển số, ngày sinh trên video và ảnh bìa thì đèn Đỏ; nút 🛡 Tự che làm mờ đúng ô đó. Mẫu video làm lại cho hấp dẫn: tiếng theo sự kiện (gửi tin, tin đến, gõ phím, pop, tim đập...), thẻ tin nhắn hiện lần lượt, người que có quần áo màu và biểu tượng cảm xúc, chữ tránh vùng nút TikTok, Reels. Chạy không treo: bỏ chcp ở các file .bat, FFmpeg 10 phút không ra dữ liệu thì dừng lệnh đó rồi làm video sau.",
    "ghi_chu_ngan": [
-    "Ghép 2 lần quay cùng nội dung thành 1 video, app tự chọn câu nói tốt nhất, bạn duyệt lại được",
-    "Mục Riêng tư: tự tìm số CCCD, điện thoại, tài khoản trên video và ảnh bìa, bấm Tự che để làm mờ",
-    "Không còn bị treo cửa sổ đen khi chạy file .bat, FFmpeg đứng lâu thì tự dừng và làm video sau"
+    "Nút mới 🎬 Ghép các lần quay: app chọn câu nói tốt nhất từ nhiều lần quay rồi ghép thành 1 clip.",
+    "Kiểm tra trước khi đăng có mục Riêng tư: báo số CCCD, điện thoại, tài khoản trên hình, nút Tự che làm mờ.",
+    "Mẫu video sinh động hơn: tiếng theo sự kiện, tin nhắn hiện lần lượt, người que có quần áo màu."
+   ]
+  },
+  {
+   "phien_ban": "1.26",
+   "ngay": "2026-12-28",
+   "thay_doi": "Sửa lỗi Video hoạt hình tiếng Anh bấm Viết kịch bản báo \"Không kết nối được Gemini (cần mạng): ... Read timed out. (read timeout=180)\". Nguyên nhân: app nhờ Gemini viết cả kịch bản 8 phút (khoảng 1.100 từ và 60 cảnh) trong 1 lần, chờ tối đa 180 giây; Gemini bản miễn phí viết lâu hơn thế nên quá giờ, app dừng luôn, không thử lại, không đổi mô hình. Nay: video từ 5 phút trở lên app viết theo từng phần (lập dàn ý trước, rồi viết lần lượt từng phần khoảng 150 đến 190 từ, 8 phút là 7 phần), mỗi lần gọi ngắn nên không quá giờ; nhận câu trả lời kiểu dòng chảy (Gemini viết tới đâu app nhận tới đó, chỉ báo quá giờ khi Gemini im hẳn 150 giây); tự thử lại khi quá giờ, mạng chập chờn, Google bận (500, 503) hay giới hạn lượt mỗi phút (429), chờ tăng dần 5, 15, 30 giây; mô hình chính cứ chậm mãi thì tự chuyển sang mô hình nhẹ hơn (flash-lite); tắt bớt phần suy nghĩ của mô hình để chữ về nhanh. Phần đã viết được giữ lại: lỗi giữa chừng (vd hết lượt), bấm Viết kịch bản lần nữa là app viết tiếp từ phần đang dở, không viết lại từ đầu. Dòng báo dưới cửa sổ nói đúng thời gian (8 phút thường mất 2 đến 6 phút) và đang làm bước nào: Bước 3/8, đang viết phần 2/7, Gemini đã viết bao nhiêu chữ, đã chờ bao lâu, đang thử lại sau mấy giây. Bấm Huỷ là dừng gọi Gemini. Lỗi cuối cùng ghi rõ bằng tiếng Việt: mất mạng, key sai, hết lượt miễn phí hôm nay, hay Google đang quá tải. Cách gọi Gemini mới này dùng chung cho Gợi ý ý tưởng, Ý tưởng → Video, caption, dịch chữ trên hình. Kênh của video hoạt hình: ghi \"kenh\" trong video.json, hoặc ô \"hh_kenh\" trong config.json; không ghi thì dùng kênh trong Cài đặt (logo kênh đó, góc dưới bên phải). Các mục khác giữ nguyên, không đổi màu.",
+   "ghi_chu_ngan": [
+    "Hoạt hình tiếng Anh: viết kịch bản dài không còn lỗi chờ Gemini quá lâu."
+   ]
+  },
+  {
+   "phien_ban": "1.25",
+   "ngay": "2026-12-26",
+   "thay_doi": "Mới ✔ Kiểm tra trước khi đăng. Mỗi video xuất xong app tự chấm 3 điểm /100 kèm đèn Xanh (đăng được), Vàng (nên sửa), Đỏ (sửa xong mới đăng): Bản quyền, Khả năng kiếm tiền, Tối ưu tiếp cận; bấm nút ✔ Kiểm tra trước khi đăng (hàng nút của mọi mục và khung Xem trước bên phải) để chấm lại video đã xong. Danh sách video có cột 3 đèn BQ, KT, TC (bấm để mở báo cáo), video đèn Đỏ hiện \"Đèn đỏ: sửa trước khi đăng\". Mỗi video có KIEM_TRA_TRUOC_KHI_DANG.html và .txt: điểm, từng chỗ cần sửa kèm giây, cách sửa, nguồn chính sách, nút Mở chỗ này trong Chỉnh sửa (mở đúng tab, đúng giây khi app đang mở). Trang tổng 2_THANH_PHAM\\BAO_CAO_KIEM_TRA.html: mọi video kiểm tra trong 7 ngày, lọc theo kênh và màu đèn. Bản quyền: sổ nguồn từng hình, clip, nhạc, âm thanh, font, giọng (Pexels, Pixabay qua API, clip của bạn, nhạc tự soạn, nhac_nen\\AN_TOAN); clip, nhạc chưa rõ nguồn là Đỏ; nhạc AN_TOAN thiếu file giấy phép là Vàng; logo thương hiệu trong clip Pexels ở video review là Vàng, Pixabay là Đỏ (theo Pixabay Content License); mặt người nhìn rõ trong clip Pexels, Pixabay ở video quảng bá, sức khoẻ, giọng AI là Vàng, chính trị là Đỏ; clip không phải của bạn mà chỉ cắt ghép lại là Đỏ, thiếu Cre là Vàng; ghi mô hình AI và giấy phép (Kokoro, VieNeu, FLUX.2 klein: Apache-2.0) và khi nào phải bật nhãn AI. Kiếm tiền: phần nội dung của bạn (clip, giọng, chữ, ý riêng) dưới 30% là Vàng, dưới 15% hoặc chỉ hình trên mạng cộng giọng AI là Đỏ; gộp bước chống hàng loạt; 1 mẫu dùng quá 3 video một tuần, mở đầu, nhịp cảnh, bố cục chữ giống video cùng mẫu là Vàng; chữ dễ bị hạn chế quảng cáo (lời tục, bạo lực, chất kích thích, chủ đề nhạy cảm, hứa hẹn tiền, sức khoẻ) là Vàng kèm câu cần sửa; nhắc chọn ô Dành cho trẻ em; ghi đủ điều kiện từng nền tảng (TikTok Creator Rewards trên 1 phút, YouTube Shorts tối đa 3 phút, Facebook Reels); link Shopee ở TikTok hoặc thiếu nhãn [Quảng cáo] là Đỏ. Tiếp cận: 3 giây đầu có câu móc, không màn trống; tiêu đề dưới 100 ký tự, từ khoá ở đầu, viết kiểu câu, không trùng video trước; số hashtag; ảnh bìa có chữ to, không đè logo; phụ đề và file .srt (app nay ghi .srt cạnh video có phụ đề); chữ không nằm vùng nút TikTok, Reels; -14 LUFS, đỉnh dưới -1 dB (app nay giới hạn -1,5 dB), không im quá 2 giây; đúng 9:16 hoặc 16:9, không viền đen, không rung, không đứng hình; có lời mời theo dõi và video kết. Chỉ dùng công cụ miễn phí trên máy (FFmpeg, OpenCV, RapidOCR), app không đăng, không gửi gì lên mạng, không dùng mẹo lách bản quyền. Tắt bằng \"kiem_tra_truoc_dang\": false. Các mục, cài đặt, video cũ giữ nguyên, không đổi màu, logo vẫn góc dưới bên phải.",
+   "ghi_chu_ngan": [
+    "Mới: Kiểm tra trước khi đăng. Mỗi video xuất xong có 3 điểm Bản quyền, Kiếm tiền, Tiếp cận kèm đèn Xanh, Vàng, Đỏ.",
+    "Báo từng chỗ cần sửa ở giây nào, cách sửa thế nào, có nút mở đúng chỗ trong cửa sổ Chỉnh sửa.",
+    "Sổ nguồn cho từng hình, clip, nhạc: nhạc chưa rõ nguồn, clip tải từ mạng chưa ghi nguồn được báo đèn Đỏ.",
+    "Xem phần nội dung của chính bạn, chữ dễ bị hạn chế quảng cáo, link Shopee và nhãn [Quảng cáo].",
+    "Kiểm tra 3 giây đầu, tiêu đề, hashtag, ảnh bìa, phụ đề, vùng nút bấm TikTok, Reels, âm lượng.",
+    "Trang tổng các video trong 7 ngày, lọc theo kênh và màu đèn; video có phụ đề nay kèm file .srt."
    ]
   },
   {
